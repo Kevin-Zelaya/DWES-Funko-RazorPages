@@ -11,7 +11,7 @@ public interface ICategoryService
     /// </summary>
     /// <param name="ct">Token de cancelación.</param>
     /// <returns>Lista de categorías o un error de dominio.</returns>
-    Task<Result<List<CategoryDto>, DomainError>> GetAllCategoriesAsync(CancellationToken ct);
+    Task<Result<List<CategoryDto>, DomainError>> GetAllCategoriesAsync(CancellationToken ct = default);
 
     /// <summary>
     /// Obtiene una categoría por su nombre.
