@@ -1,0 +1,23 @@
+info:
+  name: UPDATE_CATEGORY_FUNKO
+  type: http
+  seq: 11
+
+http:
+  method: PATCH
+  url: http://{{host}}:{{port}}/api/funkos/1/category
+  body:
+    type: json
+    data: |-
+      {
+        "CategoryId": "e823IW7x_iC",
+        "rowversion": {{rowVersionf2}}
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

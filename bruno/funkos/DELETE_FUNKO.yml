@@ -1,0 +1,28 @@
+info:
+  name: DELETE_FUNKO
+  type: http
+  seq: 6
+
+http:
+  method: DELETE
+  url: http://{{host}}:{{port}}/api/funkos/1
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: tests
+      code: |-
+        test("El código de estado debe ser 200 o 204", function() {
+            expect(res.status).to.be.oneOf([200, 204]);
+        });
+
+        test("La petición debe eliminar correctamente el Funko", function() {
+            expect(res.status).to.be.oneOf([200, 204]);
+        });
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

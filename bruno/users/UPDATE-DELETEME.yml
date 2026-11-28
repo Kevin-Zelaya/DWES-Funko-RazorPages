@@ -1,0 +1,28 @@
+info:
+  name: UPDATE-DELETEME
+  type: http
+  seq: 11
+
+http:
+  method: DELETE
+  url: http://{{host}}:{{port}}/api/users/2
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: tests
+      code: |-
+        test("El código de estado debe ser 204 OK", function() {
+            expect(res.status).to.equal(204);
+        });
+
+        test("La respuesta debe confirmar la eliminación", function() {
+            expect(res.status).to.be.oneOf([200, 204]);
+        });
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

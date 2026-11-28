@@ -1,0 +1,31 @@
+info:
+  name: UPDATE-ROLE
+  type: http
+  seq: 9
+
+http:
+  method: PATCH
+  url: http://{{host}}:{{port}}/api/users/2/role
+  body:
+    type: json
+    data: '"USER"'
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: tests
+      code: |-
+        test("El código de estado debe ser 200", function() {
+            expect(res.status).to.equal(200);
+        });
+
+        test("El rol del usuario debe ser USER", function() {
+            expect(res.body.role).to.equal("USER");
+        });
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

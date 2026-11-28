@@ -1,0 +1,27 @@
+info:
+  name: UPDATE_FUNKO
+  type: http
+  seq: 5
+
+http:
+  method: PUT
+  url: http://{{host}}:{{port}}/api/funkos/1
+  body:
+    type: json
+    data: |-
+      {
+        "id": 1,
+        "name": "Gata sapo",
+        "franchise": "Marvel",
+        "number": 123,
+        "exclusive": false,
+        "rowVersion": {{rowVersionf1}}
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
