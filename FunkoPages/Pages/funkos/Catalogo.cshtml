@@ -1,0 +1,102 @@
+﻿@page "~/"
+@model FunkoPages.Pages.funkos.CatalogoModel
+@{
+
+}
+
+<div class="fluid-container">
+    <!-- Header -->
+    <header class="d-flex flex-column text-center">
+        <h1>Funko App</h1>
+        <h2>Catalogo</h2>
+    </header>
+    <!-- Cuerpo de la página -->
+    <main class="col">
+        <!-- === Menu de filtrado y busqueda === -->
+        <form method="get" class="row">
+            <fieldset class="input-group col">
+                <span class="input-group-text">🔎</span>
+                <input type="text" class="form-control" asp-for="nombre">
+            </fieldset>
+            <fieldset class="form-floating col">
+                <select class="form-select" id="categoriasselect" asp-for="categoriaId">
+                    <option value="">-- Categoría --</option>
+                    @{
+                        foreach(var categoria in Model.Categorias)
+                        {
+                            <option value="@categoria.Id">
+                                @categoria.Name
+                            </option>
+                        }
+                    }
+                </select>
+            </fieldset>
+            <fieldset class="form-floating col">
+                <select class="form-select" id="proveedoresselect" asp-for="proveedorId">
+                    <option value="">-- Proveedor --</option>
+                    @{
+                        foreach(var proveedor in Model.Proveedores)
+                        {
+                            <option value="@proveedor.Id">
+                                @proveedor.Name
+                            </option>
+                        }
+                    }
+                </select>
+            </fieldset>
+            <div class="col-md-2 d-flex gap-2">
+                <button type="submit" class="btn btn-primary">
+                    Buscar
+                </button>
+
+                <a asp-page="/" class="btn btn-secondary">
+                    Limpiar
+                </a>
+            </div>
+        </form>
+
+        <!-- === Lista de funkos === -->
+
+        <div class="row justify-content-center p-4 gy-3">
+            <button type="button"
+                    class="btn btn-primary btn-lg shadow position-fixed bottom-0 end-0 m-4 d-flex justify-content-center align-items-center"
+                    style="z-index: 1030; width: 55px; height: 55px; border-radius: 50%;">
+
+                <span class="fs-3">+</span>
+
+            </button>
+            @{
+                foreach(var funko in Model.Funkos)
+                {
+                    
+                    <div class="col-lg-3 col-md-4 col-xs-12">
+                
+                        <div class="card" >
+                            <img src="http://localhost:5135@(funko.Image)" class="card-img-top" alt="Product Image">
+                            <div class="card-body">
+                                <h5 class="card-title">@funko.Name</h5>
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="h5 mb-0">@funko.Price €</span>
+                                    <div>
+                                        <small class="text-muted">@funko.Category.Name</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-footer d-flex justify-content-between bg-light">
+                                <button class="btn btn-warning btn-sm">Add to Cart</button>
+                                <button class="btn text-bg-danger btn-sm">Add to Cart</button>
+                            </div>
+                        </div>
+
+                    </div>
+
+                }
+            }
+
+            
+        </div>
+    </main>
+
+</div>
+

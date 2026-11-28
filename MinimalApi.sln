@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinimalApi", "FunkoApi\Mini
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Funko.tests", "Funko.tests\Funko.tests.csproj", "{715DDCFA-3B52-4F9A-8036-4B26026B4663}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FunkoPages", "FunkoPages\FunkoPages.csproj", "{3C03FA55-80BB-4D23-818F-A5ACEB9B2826}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -41,6 +43,18 @@ Global
 		{715DDCFA-3B52-4F9A-8036-4B26026B4663}.Release|x64.Build.0 = Release|Any CPU
 		{715DDCFA-3B52-4F9A-8036-4B26026B4663}.Release|x86.ActiveCfg = Release|Any CPU
 		{715DDCFA-3B52-4F9A-8036-4B26026B4663}.Release|x86.Build.0 = Release|Any CPU
+		{3C03FA55-80BB-4D23-818F-A5ACEB9B2826}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C03FA55-80BB-4D23-818F-A5ACEB9B2826}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C03FA55-80BB-4D23-818F-A5ACEB9B2826}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{3C03FA55-80BB-4D23-818F-A5ACEB9B2826}.Debug|x64.Build.0 = Debug|Any CPU
+		{3C03FA55-80BB-4D23-818F-A5ACEB9B2826}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{3C03FA55-80BB-4D23-818F-A5ACEB9B2826}.Debug|x86.Build.0 = Debug|Any CPU
+		{3C03FA55-80BB-4D23-818F-A5ACEB9B2826}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C03FA55-80BB-4D23-818F-A5ACEB9B2826}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C03FA55-80BB-4D23-818F-A5ACEB9B2826}.Release|x64.ActiveCfg = Release|Any CPU
+		{3C03FA55-80BB-4D23-818F-A5ACEB9B2826}.Release|x64.Build.0 = Release|Any CPU
+		{3C03FA55-80BB-4D23-818F-A5ACEB9B2826}.Release|x86.ActiveCfg = Release|Any CPU
+		{3C03FA55-80BB-4D23-818F-A5ACEB9B2826}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
