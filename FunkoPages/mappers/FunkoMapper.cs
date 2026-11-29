@@ -124,5 +124,16 @@ public static class FunkoMapper
         CreatedAt: entity.CreatedAt,
         LastLoginAt: entity.LastLoginAt
     );    
+
+    public static FunkoCreateRequestDto ToCreate(this FunkoViewModel model) => new FunkoCreateRequestDto
+    (
+        Name: model.Name,
+        CategoryId: model.CategoryId,
+        SupplierId: model.SupplierId,
+        Franchise: model.Franchise,
+        Number: model.Number,
+        Price: model.Price,
+        Exclusive: true
+    );
     
 }

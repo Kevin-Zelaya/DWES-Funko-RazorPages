@@ -1,3 +1,4 @@
+using FluentValidation;
 using Microsoft.Extensions.Options;
 using MinimalApi.Services.Email;
 using Serilog;
@@ -40,6 +41,8 @@ builder.Services
     .AddStorage()
     .AddSignalR();
 
+
+builder.Services.AddValidatorsFromAssemblyContaining<FunkoValidator>();
 var app = builder.Build();
 
 var apiConfig = app.Services
