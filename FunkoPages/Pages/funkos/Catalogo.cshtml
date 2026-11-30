@@ -69,7 +69,7 @@
                     <div class="col-lg-3 col-md-4 col-xs-12">
                 
                         <div class="card shadow" >
-                            <img src="http://localhost:5135@(funko.Image)" class="card-img-top" alt="Product Image">
+                            <img src="http://localhost:5135@(funko.Image)" class="card-img-top w-100 h-100" alt="Product Image" style="max-height: 200px;">
                             <div class="card-body">
                                 <h5 class="card-title">@funko.Name</h5>
                                 <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
@@ -81,8 +81,12 @@
                                 </div>
                             </div>
                             <div class="card-footer d-flex justify-content-between bg-light">
-                                <button class="btn btn-warning btn-sm">Actualizar</button>
-                                <button class="btn text-bg-danger btn-sm">Eliminar</button>
+                                <button asp-page="/" asp-route-id="@funko.Id" class="btn btn-warning btn-sm">
+                                    <a asp-page="/funkos/Update" asp-route-id="@funko.Id">Editar</a>
+                                </button>
+                                <button class="btn text-bg-danger btn-sm">
+                                    <a asp-page="/funkos/Delete" asp-route-id="@funko.Id">Eliminar</a>
+                                </button>
                             </div>
                         </div>
 

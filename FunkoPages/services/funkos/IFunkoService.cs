@@ -17,7 +17,7 @@ public interface IFunkoService
     /// <param name="id">Id del funko a obtener</param>
     /// <param name="ct">Token de cancelación</param>
     /// <returns>Funko solicitado</returns>
-    Task<Result<FunkoDto, DomainError>> GetFunkoByIdAsync(long id, CancellationToken ct);
+    Task<Result<FunkoDto, DomainError>> GetFunkoByIdAsync(long id, CancellationToken ct = default);
     /// <summary>
     /// Actualizar funko mediante
     /// dto de actualización
@@ -85,5 +85,7 @@ public interface IFunkoService
     /// <param name="ct">Token de cancelación</param>
     /// <returns>Funko restaurada</returns>
     public Task<Result<FunkoDto, DomainError>> UpdateImageFromFunkoAsync(long id, IFormFile file, CancellationToken ct = default);
+
+    Task<Result<FunkoDto, DomainError>> UpdateFunkoCompleteAsync(long id, FunkoUpdateCompleteRequestDto request, CancellationToken ct = default);
 
 }

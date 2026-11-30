@@ -111,4 +111,6 @@ public interface IFunkoRepository
     /// <param name="ct">token de cancelación</param>
     /// <returns> Lista sin filtrar de funkos </returns>
     Task<Funko?> RestoreFunkoAsync(long id, CancellationToken ct);
+
+    Task<Funko?> UpdateFunkoCompleteAsync(long id, FunkoUpdateCompleteRequestDto funko, CancellationToken ct = default);
 }

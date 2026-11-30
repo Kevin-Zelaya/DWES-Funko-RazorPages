@@ -135,5 +135,27 @@ public static class FunkoMapper
         Price: model.Price,
         Exclusive: true
     );
+   public static FunkoViewModel ToViewModel(this FunkoDto funko) => new()
+    {
+        Id = funko.Id,
+        Name = funko.Name,
+        CategoryId = funko.Category.Id,
+        SupplierId = funko.Supplier.Id,
+        Franchise = funko.Franchise,
+        Number = funko.Number,
+        Price = funko.Price,
+        ImageUrl = funko.Image,
+        RowVersion = funko.RowVersion
+    };
+    public static FunkoUpdateCompleteRequestDto ToUpdateCompleteRequest(this FunkoViewModel funko) => new(
+            funko.Name,
+            funko.Franchise,
+            funko.Number,
+            funko.Price,
+            funko.CategoryId,
+            funko.SupplierId,
+            funko.RowVersion
+        );
+
     
 }
