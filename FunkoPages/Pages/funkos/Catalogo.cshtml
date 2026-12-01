@@ -12,15 +12,17 @@
         </h2>
     </header>
     <!-- Cuerpo de la página -->
-    <main class="col">
+    <main>
 
         <!-- === Menu de filtrado y busqueda === -->
-        <form method="get" class="row">
-            <fieldset class="input-group col">
-                <span class="input-group-text">🔎</span>
-                <input type="text" class="form-control" asp-for="nombre">
-            </fieldset>
-            <fieldset class="form-floating col">
+        <form method="get" class="row gy-4">
+            <div class="col-12 col-md-9 col-xl-5">
+                <fieldset class="input-group" style="height: 100%;">
+                    <span class="input-group-text">🔎</span>
+                    <input type="text" class="form-control" asp-for="nombre">
+                </fieldset>
+            </div>
+            <fieldset class="form-floating col-md-3 col-xl-2">
                 <select class="form-select" id="categoriasselect" asp-for="categoriaId">
                     <option value="">-- Categoría --</option>
                     @{
@@ -33,7 +35,7 @@
                     }
                 </select>
             </fieldset>
-            <fieldset class="form-floating col">
+            <fieldset class="form-floating col-md-3 col-xl-2">
                 <select class="form-select" id="proveedoresselect" asp-for="proveedorId">
                     <option value="">-- Proveedor --</option>
                     @{
@@ -46,7 +48,14 @@
                     }
                 </select>
             </fieldset>
-            <div class="col-md-2 d-flex gap-2">
+            <fieldset class="form-floating col-md-3 col-xl-2">
+                <select class="form-select" id="proveedoresselect" asp-for="ordenar">
+                    <option value="">-- Ordenar por --</option>
+                    <option value="Nombre">Nombre</option>
+                    <option value="Precio">Precio</option>
+                </select>
+            </fieldset>
+            <div class="col-md-1 d-flex ">
                 <button type="submit" class="btn btn-primary">
                     Buscar
                 </button>
@@ -54,21 +63,19 @@
         </form>
 
         <!-- === Lista de funkos === -->
-
-        <div class="row justify-content-center p-4 gy-3">
-            <a asp-page="/funkos/Crear"
+         <a asp-page="/funkos/Crear"
                 class="btn btn-primary btn-lg shadow position-fixed bottom-0 end-0 m-4 d-flex justify-content-center align-items-center fs-3"
                 style="z-index: 1030; width: 55px; height: 55px; border-radius: 50%;"
                 aria-label="Crear Funko">
                     +
             </a>
+        <div class="row p-4 g-3">
+           
             @{
                 foreach(var funko in Model.Funkos)
                 {
-                    
-                    <div class="col-lg-3 col-md-4 col-xs-12">
-                
-                        <div class="card shadow" >
+                    <div class="col-12 col-md-4 col-lg-3">
+                        <div class="card shadow">
                             <img src="http://localhost:5135@(funko.Image)" class="card-img-top w-100 h-100" alt="Product Image" style="max-height: 200px;">
                             <div class="card-body">
                                 <h5 class="card-title">@funko.Name</h5>
@@ -89,15 +96,9 @@
                                 </button>
                             </div>
                         </div>
-
                     </div>
-
                 }
             }
-
-            
         </div>
     </main>
-
 </div>
-

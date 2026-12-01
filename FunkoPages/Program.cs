@@ -5,15 +5,15 @@ using Serilog;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
-builder.Services.AddRazorPages();
-
 // ======= Logger de Serilog =============
 Console.OutputEncoding = System.Text.Encoding.UTF8;
 
 Log.Logger = new LoggerConfiguration()
     .MinimumLevel.Information()
     .MinimumLevel.Override("Microsoft", Serilog.Events.LogEventLevel.Warning)
+    .MinimumLevel.Override("Microsoft.AspNetCore", Serilog.Events.LogEventLevel.Warning)
+    .MinimumLevel.Override("Microsoft.AspNetCore.Mvc.RazorPages", Serilog.Events.LogEventLevel.Warning)
+    .MinimumLevel.Override("Microsoft.AspNetCore.Routing", Serilog.Events.LogEventLevel.Warning)
     .MinimumLevel.Override("System", Serilog.Events.LogEventLevel.Warning)
     .WriteTo.Console(
         outputTemplate: "[{Timestamp:HH:mm:ss} {Level:u3}] {Message:lj}{NewLine}{Exception}")
@@ -24,6 +24,11 @@ Log.Logger = new LoggerConfiguration()
         outputTemplate: "{Timestamp:yyyy-MM-dd HH:mm:ss.fff} [{Level:u3}] {Message:lj}{NewLine}{Exception}")
     .CreateLogger();
 
+// Sustituir los proveedores predeterminados por Serilog
+builder.Logging.ClearProviders();
+builder.Host.UseSerilog();
+// Add services to the container.
+builder.Services.AddRazorPages();
 Log.Information("Iniciando aplicación...");
 
 // ======= Configuración tipada ==========
@@ -89,7 +94,7 @@ Console.WriteLine("==============================================");
 Console.ResetColor();
 
 Console.WriteLine($"  Entorno:          {app.Environment.EnvironmentName}");
-Console.WriteLine($"  Swagger:          http://localhost:5205/swagger");
+Console.WriteLine($"  Swagger:          http://localhost:5135");
 Console.WriteLine($"  Reconstruir Db:   {(apiConfig.shouldRecreateDb ? "Sí" : "No")}");
 
 Console.ForegroundColor = ConsoleColor.Blue;

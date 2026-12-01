@@ -32,9 +32,17 @@
                     </li>
                     <li class="nav-item">
                         <a class="nav-link px-3" asp-page="/Privacy">
-                            <i class="bi bi-shield-lock me-1"></i> Privacidad
+                            <i class="bi bi-shield-lock me-1"></i> Presentación
                         </a>
                     </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-3" data-bs-toggle="modal" data-bs-target="#exampleModal" asp-page="/Privacy">
+                            <i class="bi bi-shield-lock me-1"></i> Github
+                        </a>
+                    </li>
+                    
+                    
+
                 </ul>
             </div>
         </div>
@@ -43,12 +51,18 @@
     <div class="container">
         @if (TempData["Exito"] is string exito)
         {
-            <div class="aviso aviso--ok" data-testid="mensaje-exito">@exito</div>
+            <div class="alert alert-success d-flex justify-content-between" Role="alert">
+                <strong>Success!</strong> @exito
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+            </div>
         }
 
         @if (TempData["Error"] is string error)
         {
-            <div class="aviso aviso--mal" data-testid="mensaje-error">@error</div>
+            <div class="alert alert-danger d-flex justify-content-between" Role="alert">
+                <span><strong>Danger!</strong> @error</span>
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+            </div>
         }
 
         <main role="main" class="pb-3">
@@ -67,5 +81,52 @@
     <script src="~/js/site.js" asp-append-version="true"></script>
 
     @await RenderSectionAsync("Scripts", required: false)
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title" id="exampleModalLabel">Modal title</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+            
+                <div class="modal-body p-2">
+          <div class="list-group list-group-flush rounded-2">
+            
+            <!-- Cuenta 1 (Activa) -->
+            <a href="https://github.com/Kevin-Zelaya" target="_blank" class="list-group-item list-group-item-action border-0 rounded-2 d-flex align-items-center justify-content-between p-2 account-item active-account">
+              <div class="d-flex align-items-center gap-3">
+                <img src="https://avatars.githubusercontent.com/u/106230809?v=4&size=64" alt="Avatar" class="rounded-circle border" width="36" height="36">
+                <div class="lh-sm">
+                  <div class="fw-semibold fs-6">Kevin-Zelaya</div>
+                </div>
+              </div>
+            </a>
+
+            <!-- Cuenta 2 -->
+            <a href="https://github.com/Burda3" target="_blank" class="list-group-item list-group-item-action border-0 rounded-2 d-flex align-items-center justify-content-between p-2 account-item">
+              <div class="d-flex align-items-center gap-3">
+                <img src="https://avatars.githubusercontent.com/u/205297651?v=4" alt="Avatar" class="rounded-circle border" width="36" height="36">
+                <div class="lh-sm">
+                  <div class="fw-semibold fs-6">Burda3</div>
+                </div>
+              </div>
+            </a>
+
+
+          </div>
+        </div>
+
+
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save changes</button>
+        </div>
+        </div>
+    </div>
+    </div>
 </body>
 </html>

@@ -1,8 +1,312 @@
-﻿@page
+﻿
+@page
 @model PrivacyModel
 @{
-    ViewData["Title"] = "Privacy Policy";
+    ViewData["Title"] = "Sobre el proyecto";
 }
-<h1>@ViewData["Title"]</h1>
 
-<p>Use this page to detail your site's privacy policy.</p>
+<div class="container py-4">
+
+    <!-- CABECERA -->
+    <header class="text-center bg-body-tertiary rounded-3 p-5 mb-5">
+        <span class="badge text-bg-primary mb-3">Proyecto DWES</span>
+
+        <h1 class="display-4 fw-bold">Funko RazorPages</h1>
+
+        <p class="lead text-body-secondary mx-auto mb-4" style="max-width: 700px;">
+            Aplicación web para la gestión de un catálogo de Funkos,
+            desarrollada utilizando tecnologías del ecosistema .NET.
+        </p>
+    </header>
+
+
+    <!-- QUÉ HEMOS HECHO -->
+    <section id="proyecto" class="mb-5">
+
+        <h2 class="fw-bold mb-3">¿Qué hemos hecho?</h2>
+
+        <p class="text-body-secondary">
+            Implementamos una aplicación web que nos permite gestionar el catalogo de funkos desarrollado en la practica anterior, utilizando Razor Pages para la interfaz.
+        </p>
+
+        <p class="text-body-secondary">
+            Para este caso, los hacemos mediante la reutilización de los servicios, clases y repositorios ya implementados en la práctica anterior, adaptándolos a las necesidades de la nueva aplicación web.
+        </p>
+
+        <div class="row g-3 mt-4">
+
+            <div class="col-12 col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <span class="badge text-bg-primary mb-2">01</span>
+                        <h5 class="card-title fw-bold">Gestión de Funkos</h5>
+                        <p class="card-text text-body-secondary">
+                            Crear, consultar, modificar y eliminar
+                            productos del catálogo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <span class="badge text-bg-success mb-2">02</span>
+                        <h5 class="card-title fw-bold">Gestión de datos</h5>
+                        <p class="card-text text-body-secondary">
+                            Organización de la información mediante
+                            categorías, proveedores y ordenación.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4 ">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <span class="badge text-bg-info mb-2">03</span>
+                        <h5 class="card-title fw-bold">Interfaz web</h5>
+                        <p class="card-text text-body-secondary">
+                            Diseño de una interfaz responsive para
+                            facilitar la administración del catálogo con clases bootstrap.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <hr class="my-5">
+
+
+    <!-- DIAGRAMAS -->
+    <section id="diagramas" class="mb-5">
+
+        <div class="text-center mb-4">
+            <h2 class="fw-bold">Diagramas de la aplicación</h2>
+            <p class="text-body-secondary">
+                Una visión general de cómo está organizado y cómo
+                se comunican sus componentes.
+            </p>
+        </div>
+
+        <div id="carouselDiagramas" class="carousel slide"
+             data-bs-ride="false">
+
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselDiagramas"
+                        data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Diagrama 1"></button>
+
+                <button type="button" data-bs-target="#carouselDiagramas"
+                        data-bs-slide-to="1"
+                        aria-label="Diagrama 2"></button>
+
+                <button type="button" data-bs-target="#carouselDiagramas"
+                        data-bs-slide-to="2"
+                        aria-label="Diagrama 3"></button>
+            </div>
+
+            <div class="carousel-inner">
+
+                <!-- DIAGRAMA 1 -->
+                <div class="carousel-item active">
+                    <div class="card shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <h5 class="fw-bold">Arquitectura general</h5>
+
+                            <div class="ratio ratio-16x9 bg-body-tertiary rounded">
+                                <div class="d-flex justify-content-center align-items-center">
+                                    <div class="text-center">
+                                        <img src="http://localhost:5135/uploads/diagramas/estructura.jpg" alt="Arquitectura general" class="img-fluid">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <p class="text-body-secondary mt-3 mb-0">
+                                Organización de los principales componentes
+                                de la aplicación.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DIAGRAMA 2 -->
+                <div class="carousel-item">
+                    <div class="card shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <h5 class="fw-bold">Secuencia de creación</h5>
+
+                            <div class="ratio ratio-16x9 bg-body-tertiary rounded">
+                                <div class="d-flex justify-content-center align-items-center">
+                                    <div class="text-center">
+                                        <img src="http://localhost:5135/uploads/diagramas/create.jpg" style="width: 100%; height: 100%;" alt="Arquitectura general">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <p class="text-body-secondary mt-3 mb-0">
+                               Secuencia de un create
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DIAGRAMA 3 -->
+                <div class="carousel-item">
+                    <div class="card shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <h5 class="fw-bold">Secuencia de consulta</h5>
+
+                            <div class="ratio ratio-16x9 bg-body-tertiary rounded">
+                                <div class="d-flex justify-content-center align-items-center">
+                                    <div class="text-center">
+                                        <img src="http://localhost:5135/uploads/diagramas/consultar.jpg" style="width: 100%; height: 100%;" alt="Arquitectura general">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <p class="text-body-secondary mt-3 mb-0">
+                                Recorrido de las operaciones principales
+                                dentro de la aplicación.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button"
+                    data-bs-target="#carouselDiagramas" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-dark rounded-circle"
+                      aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+
+            <button class="carousel-control-next" type="button"
+                    data-bs-target="#carouselDiagramas" data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-dark rounded-circle"
+                      aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+
+        </div>
+    </section>
+
+
+    <hr class="my-5">
+
+
+    <!-- TECNOLOGÍAS -->
+    <section id="tecnologias" class="mb-5">
+
+        <h2 class="fw-bold mb-3">Tecnologías utilizadas</h2>
+
+        <p class="text-body-secondary mb-4">
+            Estas son algunas de las principales tecnologías
+            empleadas durante el desarrollo.
+        </p>
+
+        <div class="row g-3">
+
+            <div class="col-12 col-md-6">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="fw-bold">ASP.NET Core</h5>
+                        <p class="text-body-secondary mb-0">
+                            Framework utilizado para desarrollar
+                            la aplicación web y la API.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Razor Pages</h5>
+                        <p class="text-body-secondary mb-0">
+                            Tecnología utilizada para construir
+                            las páginas y gestionar la interfaz.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Entity Framework Core</h5>
+                        <p class="text-body-secondary mb-0">
+                            ORM utilizado para trabajar con la
+                            base de datos desde C#.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Bootstrap</h5>
+                        <p class="text-body-secondary mb-0">
+                            Framework CSS utilizado para diseñar
+                            una interfaz responsive.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <hr class="my-5">
+
+
+    <!-- FUNCIONALIDADES -->
+    <section id="funcionalidades" class="mb-5">
+
+        <h2 class="fw-bold mb-3">Funcionalidades principales</h2>
+
+        <div class="list-group shadow-sm">
+
+            <div class="list-group-item p-3">
+                <h6 class="fw-bold mb-1">Catálogo de productos</h6>
+                <p class="text-body-secondary mb-0">
+                    Consulta y visualización de los Funkos disponibles.
+                </p>
+            </div>
+
+            <div class="list-group-item p-3">
+                <h6 class="fw-bold mb-1">Búsqueda y filtrado</h6>
+                <p class="text-body-secondary mb-0">
+                    Búsqueda por nombre, categoría y proveedor,
+                    además de opciones de ordenación.
+                </p>
+            </div>
+
+            <div class="list-group-item p-3">
+                <h6 class="fw-bold mb-1">Administración</h6>
+                <p class="text-body-secondary mb-0">
+                    Formularios para crear, editar y eliminar productos.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CONCLUSIÓN -->
+    <section class="mb-4">
+        <div class="alert alert-primary p-4 mb-0">
+            <h4 class="alert-heading fw-bold">Conclusión</h4>
+            <p class="mb-0">
+                Misma estructura de la práctica anterior, pero con una interfaz web para la gestión del catálogo de Funkos. Lo que nos permite entender la reutilización de codigo y la integracion de servidores y clientes en una misma aplicación. Además de la integración de Razor Pages para la creación de la interfaz web.
+            </p>
+        </div>
+    </section>
+
+</div>

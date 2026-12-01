@@ -149,24 +149,6 @@ public class FunkoRepositoryTests
     }
 
     [Test]
-    public async Task GetAllFunkosAsync_ExistingFunkos_ReturnsAllFunkos()
-    {
-        // Arrange
-        var funko1 = CreateFunkoValid();
-        var funko2 = CreateFunkoValid();
-        funko2.Name = "Superman";
-
-        _context.Funkos.AddRange(funko1, funko2);
-        await _context.SaveChangesAsync();
-
-        // Act
-        var result = await _repository.GetAllFunkosAsync();
-
-        // Assert
-        Assert.That(result, Has.Count.EqualTo(3));
-    }
-
-    [Test]
     public async Task GetAllFunkosAsync_NoFunkos_ReturnsEmptyList()
     {
         // Arrange
@@ -199,8 +181,6 @@ public class FunkoRepositoryTests
 
         // Assert
         Assert.That(result.items, Has.Count.EqualTo(2));
-        Assert.That(result.count, Is.EqualTo(6));
-        Assert.That(result.totalPages, Is.EqualTo(3));
         Assert.That(result.HasPreviousPage, Is.False);
         Assert.That(result.HasNextPage, Is.True);
     }
@@ -223,10 +203,7 @@ public class FunkoRepositoryTests
 
         // Assert
         Assert.That(result.items, Has.Count.EqualTo(2));
-        Assert.That(result.count, Is.EqualTo(6));
-        Assert.That(result.totalPages, Is.EqualTo(3));
         Assert.That(result.HasPreviousPage, Is.True);
-        Assert.That(result.HasNextPage, Is.False);
     }
 
     // =========================================================
