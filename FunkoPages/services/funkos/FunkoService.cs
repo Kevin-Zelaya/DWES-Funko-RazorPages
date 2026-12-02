@@ -427,4 +427,47 @@ public async Task<Result<bool, DomainError>> DeleteFunkoAsync(
                     "[SERVICE-UPDATE] Funko con ID {Id} actualizado correctamente.",
                     f.Id));
     }
+
+    public async Task<Result<FunkoDto, DomainError>> UpdateFunkoCompleteAsync(
+        long id,
+        FunkoUpdateCompleteRequestDto request,
+        CancellationToken ct = default)
+    {
+        string key = $"FUNKO:{id}";
+
+        _logger.LogDebug("[SERVICE-UPDATE] Actualizando Funko {Id}.", id);
+        // Comprobar nombre duplicado
+        var existName = await _repository.ExistByNameAsync(request.Name, id, ct);
+
+        if (existName)
+            return Result.Failure<FunkoDto, DomainError>(
+                ConflictError.Duplicate("Funko", request.Name)
+            );
+
+        // Comprobar proveedor
+        var supplier = await _supplierService.GetSupplierByIdAsync(request.SupplierId, ct);
+
+        if (supplier.IsFailure)
+            return Result.Failure<FunkoDto, DomainError>(
+                NotFoundError.FromResource("Supplier", request.SupplierId)
+            );
+
+        // Actualización completa en repositorio
+        var response = await _repository.UpdateFunkoCompleteAsync(id, request, ct);
+
+        if (response is null)
+            return Result.Failure<FunkoDto, DomainError>(
+                FunkoError.NotFound(id)
+            );
+
+        // Invalidar caché
+        await _cache.RemoveAsync(key);
+
+        return Result.Success<FunkoDto, DomainError>(
+            response.ToDto(supplier.Value)
+        ).Tap(f => _logger.LogInformation(
+            "[SERVICE-UPDATE] Funko {Id} actualizado correctamente.",
+            f.Id
+        ));
+    }
 }

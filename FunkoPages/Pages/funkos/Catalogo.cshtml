@@ -6,19 +6,23 @@
 
 <div class="fluid-container">
     <!-- Header -->
-    <header class="d-flex flex-column text-center">
-        <h1>Funko App</h1>
-        <h2>Catalogo</h2>
+    <header class="text-center py-4 mb-3">
+        <h2 class="display-5 fw-semibold text-dark mb-0">
+            Crear Funko
+        </h2>
     </header>
     <!-- Cuerpo de la página -->
-    <main class="col">
+    <main>
+
         <!-- === Menu de filtrado y busqueda === -->
-        <form method="get" class="row">
-            <fieldset class="input-group col">
-                <span class="input-group-text">🔎</span>
-                <input type="text" class="form-control" asp-for="nombre">
-            </fieldset>
-            <fieldset class="form-floating col">
+        <form method="get" class="row gy-4">
+            <div class="col-12 col-md-9 col-xl-5">
+                <fieldset class="input-group" style="height: 100%;">
+                    <span class="input-group-text">🔎</span>
+                    <input type="text" class="form-control" asp-for="nombre">
+                </fieldset>
+            </div>
+            <fieldset class="form-floating col-md-3 col-xl-2">
                 <select class="form-select" id="categoriasselect" asp-for="categoriaId">
                     <option value="">-- Categoría --</option>
                     @{
@@ -31,7 +35,7 @@
                     }
                 </select>
             </fieldset>
-            <fieldset class="form-floating col">
+            <fieldset class="form-floating col-md-3 col-xl-2">
                 <select class="form-select" id="proveedoresselect" asp-for="proveedorId">
                     <option value="">-- Proveedor --</option>
                     @{
@@ -44,35 +48,35 @@
                     }
                 </select>
             </fieldset>
-            <div class="col-md-2 d-flex gap-2">
+            <fieldset class="form-floating col-md-3 col-xl-2">
+                <select class="form-select" id="proveedoresselect" asp-for="ordenar">
+                    <option value="">-- Ordenar por --</option>
+                    <option value="Nombre">Nombre</option>
+                    <option value="Precio">Precio</option>
+                </select>
+            </fieldset>
+            <div class="col-md-1 d-flex ">
                 <button type="submit" class="btn btn-primary">
                     Buscar
                 </button>
-
-                <a asp-page="/" class="btn btn-secondary">
-                    Limpiar
-                </a>
             </div>
         </form>
 
         <!-- === Lista de funkos === -->
-
-        <div class="row justify-content-center p-4 gy-3">
-            <button type="button"
-                    class="btn btn-primary btn-lg shadow position-fixed bottom-0 end-0 m-4 d-flex justify-content-center align-items-center"
-                    style="z-index: 1030; width: 55px; height: 55px; border-radius: 50%;">
-
-                <span class="fs-3">+</span>
-
-            </button>
+         <a asp-page="/funkos/Crear"
+                class="btn btn-primary btn-lg shadow position-fixed bottom-0 end-0 m-4 d-flex justify-content-center align-items-center fs-3"
+                style="z-index: 1030; width: 55px; height: 55px; border-radius: 50%;"
+                aria-label="Crear Funko">
+                    +
+            </a>
+        <div class="row p-4 g-3">
+           
             @{
                 foreach(var funko in Model.Funkos)
                 {
-                    
-                    <div class="col-lg-3 col-md-4 col-xs-12">
-                
-                        <div class="card" >
-                            <img src="http://localhost:5135@(funko.Image)" class="card-img-top" alt="Product Image">
+                    <div class="col-12 col-md-4 col-lg-3">
+                        <div class="card shadow">
+                            <img src="http://localhost:5135@(funko.Image)" class="card-img-top w-100 h-100" alt="Product Image" style="max-height: 200px;">
                             <div class="card-body">
                                 <h5 class="card-title">@funko.Name</h5>
                                 <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
@@ -84,19 +88,17 @@
                                 </div>
                             </div>
                             <div class="card-footer d-flex justify-content-between bg-light">
-                                <button class="btn btn-warning btn-sm">Add to Cart</button>
-                                <button class="btn text-bg-danger btn-sm">Add to Cart</button>
+                                <button asp-page="/" asp-route-id="@funko.Id" class="btn btn-warning btn-sm">
+                                    <a asp-page="/funkos/Update" asp-route-id="@funko.Id">Editar</a>
+                                </button>
+                                <button class="btn text-bg-danger btn-sm">
+                                    <a asp-page="/funkos/Delete" asp-route-id="@funko.Id">Eliminar</a>
+                                </button>
                             </div>
                         </div>
-
                     </div>
-
                 }
             }
-
-            
         </div>
     </main>
-
 </div>
-

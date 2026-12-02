@@ -1,0 +1,29 @@
+﻿@page
+@model FunkoPages.Pages.funkos.CrearModel
+@{
+    ViewData["Title"] = "Nuevo funko";
+}
+
+<div class="fluid-container">
+    <!-- Header -->
+    <header class="text-center py-4 mb-3">
+        <h2 class="display-5 fw-semibold text-dark mb-0">
+            Crear Funko
+        </h2>
+    </header>
+    <main class="col">
+        <div asp-validation-summary="All" class="resumen-errores" data-testid="resumen-errores"></div>
+
+
+        <form class="row g-3 needs-validation" method="post" enctype="multipart/form-data" data-testid="formulario-crear">
+
+            <partial name="shared/_FormularioFunko" for="Formulario" />
+
+            <div class="acciones">
+                <button type="submit" class="boton boton--principal" data-testid="boton-guardar">Guardar</button>
+                <a class="enlace" asp-page="/Productos/Index">Volver al catálogo</a>
+            </div>
+        </form>
+
+    </main>
+</div>

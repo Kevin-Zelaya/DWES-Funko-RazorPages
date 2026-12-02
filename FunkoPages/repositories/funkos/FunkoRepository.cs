@@ -245,6 +245,51 @@ public class FunkoRepository(
         return true;
     }
 
+    /// <inheritdoc cref="IFunkoRepository.UpdateFunkoCompleteAsync(long, FunkoUpdateCompleteRequestDto, CancellationToken)"/>
+    public async Task<Funko?> UpdateFunkoCompleteAsync(
+        long id,
+        FunkoUpdateCompleteRequestDto funko,
+        CancellationToken ct = default)
+    {
+        var response = await _context.Funkos
+            .Include(f => f.Category)
+            .FirstOrDefaultAsync(f => f.Id == id, ct);
+
+        if (response is null)
+            return null;
+
+        response.Name = funko.Name;
+        response.Franchise = funko.Franchise;
+        response.Number = funko.Number;
+        response.Price = funko.Price;
+        response.CategoryId = funko.CategoryId;
+        response.SupplierId = funko.SupplierId;
+        response.UpdatedAt = DateTime.UtcNow;
+
+        try
+        {
+            _context.Entry(response)
+                .Property(f => f.RowVersion)
+                .OriginalValue = funko.RowVersion;
+
+            await _context.SaveChangesAsync(ct);
+
+            await _context.Entry(response)
+                .Reference(f => f.Category)
+                .LoadAsync();
+        }
+        catch (DbUpdateConcurrencyException)
+        {
+            Log.Error(
+                "[REPOSITORY-UPDATE] Error de concurrencia al actualizar el Funko con ID {Id}",
+                id
+            );
+            throw;
+        }
+
+        return response;
+    }
+
     
     // =========================================================
     // DELETE / RESTORE

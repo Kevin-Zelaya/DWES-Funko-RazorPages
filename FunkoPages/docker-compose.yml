@@ -44,19 +44,7 @@ services:
       timeout: 5s
       retries: 5
 
-  cassandra:
-    image: cassandra:latest
-    container_name: funko-cassandra
-    restart: unless-stopped
-    ports:
-      - "9042:9042"
-    environment:
-      - CASSANDRA_CLUSTER_NAME=FunkoCluster
-    volumes:
-      - cassandra_data:/var/lib/cassandra
-
 volumes:
   postgres_data:
   redis_data:
   mongo_data:
-  cassandra_data:

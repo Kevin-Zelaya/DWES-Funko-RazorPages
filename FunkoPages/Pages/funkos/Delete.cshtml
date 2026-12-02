@@ -1,0 +1,46 @@
+﻿@page "{id:long}"
+@model FunkoPages.Pages.funkos.DeleteModel
+@{
+    ViewData["Title"] = "Eliminar funko";
+}
+
+<div class="fluid-container">
+    <!-- Header -->
+    <header class="text-center py-4 mb-3">
+        <h2 class="display-5 fw-semibold text-dark mb-0">
+            Eliminar Funko
+        </h2>
+    </header>
+    <main class="col">
+        <div asp-validation-summary="All" class="resumen-errores" data-testid="resumen-errores"></div>
+
+
+        <form id="" class="row g-3 needs-validation" method="post" data-testid="formulario-crear">
+
+            <partial name="shared/_FormularioFunko" for="Formulario" />
+            <input type="hidden" asp-for="Formulario.Id" />
+            <input type="hidden" asp-for="Formulario.RowVersion" />
+            <div class="acciones">
+                <button id="submit" type="submit" class="boton boton--principal" data-testid="boton-guardar">Eliminar</button>
+                <a class="enlace" asp-page="/Productos/Index">Volver al catálogo</a>
+            </div>
+        </form>
+
+    </main>
+    <script>
+        var button = document.getElementById("submit")
+        button.addEventListener("click", (event)=> {
+            if (!confirm("¿Deseas eliminar este Funko?")) {
+                event.preventDefault();
+
+                }
+        })
+        document.querySelectorAll("input:not([type='hidden'])").forEach(input => {
+            input.readOnly = true;
+        });
+
+        document.querySelectorAll("select").forEach(select => {
+            select.disabled = true;
+        });
+    </script> 
+</div>

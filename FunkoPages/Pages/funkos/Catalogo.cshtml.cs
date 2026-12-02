@@ -15,6 +15,8 @@ namespace FunkoPages.Pages.funkos
         public string? proveedorId {get; set;}
         [BindProperty(SupportsGet = true)]
         public string? categoriaId {get; set;}
+        [BindProperty(SupportsGet = true)]
+        public string? ordenar {get; set;} 
         public IReadOnlyList<FunkoDto> Funkos {get; private set;} = [];
         public IReadOnlyList<CategoryDto> Categorias {get; private set;} = [];
         public IReadOnlyList<SupplierDto> Proveedores {get; private set;} = [];
@@ -42,6 +44,22 @@ namespace FunkoPages.Pages.funkos
             {
                 query = query.Where(f => f.Category.Id == categoriaId);
             }
+            Console.WriteLine(ordenar+"--------------------");
+
+            // Ordenación
+            switch (ordenar)
+            {
+                case "Nombre":
+                    query = query.OrderBy(f => f.Name);
+                    break;
+                case "Precio":
+                    query = query.OrderBy(f => f.Price);
+                    break;
+                default:
+                    break;
+            }
+                    
+
             Funkos = query.ToList();
             Categorias = cResponse.Value;
             Proveedores = sresponse.Result.Value;

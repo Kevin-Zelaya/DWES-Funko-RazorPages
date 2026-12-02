@@ -18,6 +18,12 @@ public static class StorageInitializationExtensions
                 {
                     foreach (var file in storageDirectory.GetFiles("*", SearchOption.AllDirectories))
                     {
+                         if (file.FullName.Contains(
+                        Path.DirectorySeparatorChar + "diagramas" + Path.DirectorySeparatorChar,
+                        StringComparison.OrdinalIgnoreCase))
+                    {
+                        continue;
+                    }
                         if (file.Name != "default.png")
                             file.Delete();
                     }

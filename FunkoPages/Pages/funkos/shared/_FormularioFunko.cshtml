@@ -1,0 +1,66 @@
+﻿
+@model FunkoViewModel
+
+<div class="col-md-6">
+    <label asp-for="Name" class="form-label"></label>
+    <input asp-for="Name" class="form-control" placeholder="Ej: Kenro" data-testid="nombre">
+    <span asp-validation-for="Name" class="text-danger" data-testid="error-nombre"></span>
+</div>
+
+<div class="col-md-6">
+    <label asp-for="Franchise" class="form-label"></label>
+    <input asp-for="Franchise" class="form-control" placeholder="Ej: Marvel Comics" data-testid="franquicia">
+    <span asp-validation-for="Franchise" class="text-danger" data-testid="error-franquicia"></span>
+</div>
+
+<div class="col-md-6">
+    <label asp-for="Number" class="form-label"></label>
+    <input asp-for="Number" type="number" class="form-control" min="1" data-testid="numero">
+    <span asp-validation-for="Number" class="text-danger" data-testid="error-numero"></span>
+</div>
+
+<div class="col-md-6">
+    <label asp-for="Price" class="form-label"></label>
+    <input asp-for="Price" type="number" class="form-control" min="0.01" step="0.01" placeholder="0.00" data-testid="precio">
+    <span asp-validation-for="Price" class="text-danger" data-testid="error-precio"></span>
+</div>
+
+<div class="col-md-6">
+    <label asp-for="CategoryId" class="form-label"></label>
+    <select asp-for="CategoryId" class="form-select" data-testid="categoria">
+        <option value="">-- categoría --</option>
+        @foreach (var category in Model.Categories)
+        {
+            <option value="@category.Id">@category.Name</option>
+        }
+    </select>
+    <span asp-validation-for="CategoryId" class="text-danger" data-testid="error-categoria"></span>
+</div>
+
+<div class="col-md-6">
+    <label asp-for="SupplierId" class="form-label"></label>
+    <select asp-for="SupplierId" class="form-select" data-testid="proveedor">
+        <option value="">-- proveedor --</option>
+        @foreach (var supplier in Model.Suppliers)
+        {
+            <option value="@supplier.Id">@supplier.Name</option>
+        }
+    </select>
+    <span asp-validation-for="SupplierId" class="text-danger" data-testid="error-proveedor"></span>
+</div>
+
+@if (!string.IsNullOrWhiteSpace(Model.ImageUrl))
+{
+    <div class="col-12">
+        <label class="form-label">Imagen actual</label>
+        <div>
+            <img src="@Model.ImageUrl" alt="Imagen del Funko" class="img-thumbnail" style="max-width: 180px;">
+        </div>
+    </div>
+}
+
+<div class="col-12">
+    <label asp-for="ImageFile" class="form-label"></label>
+    <input asp-for="ImageFile" type="file" class="form-control" accept=".jpg,.jpeg,.png,.webp" data-testid="imagen">
+    <span asp-validation-for="ImageFile" class="text-danger" data-testid="error-imagen"></span>
+</div>

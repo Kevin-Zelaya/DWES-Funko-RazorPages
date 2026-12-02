@@ -115,14 +115,37 @@ public static class FunkoMapper
     // Suppliers
     // =========================================================
 
-    public static UserDto ToDto(this User entity) => new UserDto(
-        Id: entity.Id,
-        Username: entity.Username,
-        Email: entity.Email,
-        Role: entity.Role.ToString(),
-        IsDeleted: entity.IsDeleted,
-        CreatedAt: entity.CreatedAt,
-        LastLoginAt: entity.LastLoginAt
-    );    
+    public static FunkoCreateRequestDto ToCreate(this FunkoViewModel model) => new FunkoCreateRequestDto
+    (
+        Name: model.Name,
+        CategoryId: model.CategoryId,
+        SupplierId: model.SupplierId,
+        Franchise: model.Franchise,
+        Number: model.Number,
+        Price: model.Price,
+        Exclusive: true
+    );
+   public static FunkoViewModel ToViewModel(this FunkoDto funko) => new()
+    {
+        Id = funko.Id,
+        Name = funko.Name,
+        CategoryId = funko.Category.Id,
+        SupplierId = funko.Supplier.Id,
+        Franchise = funko.Franchise,
+        Number = funko.Number,
+        Price = funko.Price,
+        ImageUrl = funko.Image,
+        RowVersion = funko.RowVersion
+    };
+    public static FunkoUpdateCompleteRequestDto ToUpdateCompleteRequest(this FunkoViewModel funko) => new(
+            funko.Name,
+            funko.Franchise,
+            funko.Number,
+            funko.Price,
+            funko.CategoryId,
+            funko.SupplierId,
+            funko.RowVersion
+        );
+
     
 }
