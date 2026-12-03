@@ -86,19 +86,36 @@ public class FileSystemStorageService : IStorageService, IScoped
 
     }
 
-    public Task<Result<bool, DomainError>> DeleteFileAsync(string filename)
+   public Task<Result<bool, DomainError>> DeleteFileAsync(string filename)
     {
-        if (string.IsNullOrEmpty(filename))
+        if (string.IsNullOrWhiteSpace(filename))
             return Task.FromResult(Result.Success<bool, DomainError>(true));
-
+        if(filename.StartsWith("/uploads/funkos/default.png", StringComparison.OrdinalIgnoreCase))
+            return Task.FromResult(Result.Success<bool, DomainError>(true));
+    
         try
         {
-            var fullPath = GetFullPath(filename);
+            var cleanPath = filename.TrimStart('/', '\\');
+            
+            // Sergio arreglé esto por que no hacia borrado
+            if (cleanPath.StartsWith("uploads/", StringComparison.OrdinalIgnoreCase) ||
+                cleanPath.StartsWith("uploads\\", StringComparison.OrdinalIgnoreCase))
+            {
+                cleanPath = cleanPath.Substring("uploads/".Length);
+            }
+
+            var fullPath = GetFullPath(cleanPath);
+
             if (File.Exists(fullPath))
             {
                 File.Delete(fullPath);
-                _logger.LogInformation("Archivo eliminado: {Filename}", filename);
+                _logger.LogInformation("Archivo eliminado correctamente: {FullPath}", fullPath);
             }
+            else
+            {
+                _logger.LogWarning("No se encontró el archivo para eliminar en: {FullPath}", fullPath);
+            }
+
             return Task.FromResult(Result.Success<bool, DomainError>(true));
         }
         catch (Exception ex)

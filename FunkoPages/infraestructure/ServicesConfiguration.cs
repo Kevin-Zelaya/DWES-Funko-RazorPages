@@ -10,6 +10,7 @@ public static class ServicesConfiguration
         services.AddScoped<ISupplierService, SupplierService>();
         services.AddScoped<ICategoryService, CategoryService>();
         services.AddScoped<ICache, RedisCache>();
+        services.AddScoped<ICartService, CartService>();
         Log.Information("Servicios configurados correctamente.");
         return services;
     }

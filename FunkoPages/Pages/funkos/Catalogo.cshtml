@@ -71,7 +71,10 @@
             </a>
         <div class="row p-4 g-3">
            
-            @{
+            @if(Model.Funkos.Count == 0){
+                <h1>No hay funkos disponibles</h1>
+            }
+            else{
                 foreach(var funko in Model.Funkos)
                 {
                     <div class="col-12 col-md-4 col-lg-3">
