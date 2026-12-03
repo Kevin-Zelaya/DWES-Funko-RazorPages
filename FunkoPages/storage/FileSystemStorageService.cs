@@ -90,11 +90,13 @@ public class FileSystemStorageService : IStorageService, IScoped
     {
         if (string.IsNullOrWhiteSpace(filename))
             return Task.FromResult(Result.Success<bool, DomainError>(true));
-
+        if(filename.StartsWith("/uploads/funkos/default.png", StringComparison.OrdinalIgnoreCase))
+            return Task.FromResult(Result.Success<bool, DomainError>(true));
+    
         try
         {
             var cleanPath = filename.TrimStart('/', '\\');
-
+            
             // Sergio arreglé esto por que no hacia borrado
             if (cleanPath.StartsWith("uploads/", StringComparison.OrdinalIgnoreCase) ||
                 cleanPath.StartsWith("uploads\\", StringComparison.OrdinalIgnoreCase))

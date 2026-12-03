@@ -555,3 +555,171 @@ System.InvalidOperationException: The 'Microsoft.AspNetCore.Mvc.ViewFeatures.Inf
 2026-12-02 19:28:18.601 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
 2026-12-02 19:28:18.607 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
 2026-12-02 19:28:18.623 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-02 22:32:29.007 [INF] Iniciando aplicación...
+2026-12-02 22:32:29.042 [INF] Registrando repositorios...
+2026-12-02 22:32:29.043 [INF] Repositorios registrados correctamente.
+2026-12-02 22:32:29.046 [INF] Configurando la base de datos...
+2026-12-02 22:32:29.061 [INF] Bases de datos configurada correctamente.
+2026-12-02 22:32:29.064 [INF] Configurando la conexión a Redis...
+2026-12-02 22:32:29.195 [INF] Conexión a Redis configurada correctamente.
+2026-12-02 22:32:29.196 [INF] Configurando servicios...
+2026-12-02 22:32:29.197 [INF] Servicios configurados correctamente.
+2026-12-02 22:32:29.198 [INF] Configurando el almacenamiento de archivos...
+2026-12-02 22:32:29.198 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-02 22:32:30.532 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-02 22:32:30.536 [INF] [DESARROLLO] Preparando directorio de almacenamiento: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-02 22:32:30.541 [INF] Contenido del directorio borrado
+2026-12-02 22:32:31.008 [INF] [POSTGRES] Base de datos recreada.
+2026-12-02 22:32:31.229 [INF] [MONGO] Base de datos recreada.
+2026-12-02 22:32:31.235 [INF] [REDIS] Caché vaciada
+2026-12-02 22:32:34.049 [WRN] Failed to determine the https port for redirect.
+2026-12-02 22:32:34.132 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-02 22:32:34.664 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-02 22:32:34.675 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-02 22:32:34.679 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-02 22:32:34.688 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-02 22:32:46.813 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-02 22:32:46.815 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-02 22:32:46.817 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-02 22:32:46.819 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-02 22:32:49.069 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-02 22:32:49.071 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-02 22:32:49.076 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-02 22:32:49.079 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-02 22:34:26.333 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-02 22:34:26.334 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-02 22:34:26.338 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-02 22:34:26.341 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-02 22:39:45.141 [INF] Iniciando aplicación...
+2026-12-02 22:39:45.172 [INF] Registrando repositorios...
+2026-12-02 22:39:45.173 [INF] Repositorios registrados correctamente.
+2026-12-02 22:39:45.176 [INF] Configurando la base de datos...
+2026-12-02 22:39:45.190 [INF] Bases de datos configurada correctamente.
+2026-12-02 22:39:45.193 [INF] Configurando la conexión a Redis...
+2026-12-02 22:39:45.352 [INF] Conexión a Redis configurada correctamente.
+2026-12-02 22:39:45.353 [INF] Configurando servicios...
+2026-12-02 22:39:45.354 [INF] Servicios configurados correctamente.
+2026-12-02 22:39:45.355 [INF] Configurando el almacenamiento de archivos...
+2026-12-02 22:39:45.356 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-02 22:39:46.519 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-02 22:39:46.524 [INF] [DESARROLLO] Preparando directorio de almacenamiento: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-02 22:39:46.526 [INF] Contenido del directorio borrado
+2026-12-02 22:39:46.799 [INF] [POSTGRES] Base de datos recreada.
+2026-12-02 22:39:47.008 [INF] [MONGO] Base de datos recreada.
+2026-12-02 22:39:47.015 [INF] [REDIS] Caché vaciada
+2026-12-02 22:39:57.569 [WRN] Failed to determine the https port for redirect.
+2026-12-02 22:39:57.629 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-02 22:39:58.131 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-02 22:39:58.142 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-02 22:39:58.146 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-02 22:39:58.159 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-02 22:40:00.673 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado correctamente.
+2026-12-02 22:40:00.675 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-02 22:40:00.695 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-02 22:40:00.698 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-02 22:40:03.188 [INF] [SERVICE-DELETE] Funko con ID 6 eliminado correctamente.
+2026-12-02 22:40:03.199 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-02 22:40:03.200 [INF] [SERVICE-GETALL] Se recuperaron 9 Funkos.
+2026-12-02 22:40:03.204 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-02 22:40:03.207 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-02 23:20:19.447 [INF] Iniciando aplicación...
+2026-12-02 23:20:19.481 [INF] Registrando repositorios...
+2026-12-02 23:20:19.483 [INF] Repositorios registrados correctamente.
+2026-12-02 23:20:19.485 [INF] Configurando la base de datos...
+2026-12-02 23:20:19.499 [INF] Bases de datos configurada correctamente.
+2026-12-02 23:20:19.502 [INF] Configurando la conexión a Redis...
+2026-12-02 23:20:19.617 [INF] Conexión a Redis configurada correctamente.
+2026-12-02 23:20:19.618 [INF] Configurando servicios...
+2026-12-02 23:20:19.618 [INF] Servicios configurados correctamente.
+2026-12-02 23:20:19.619 [INF] Configurando el almacenamiento de archivos...
+2026-12-02 23:20:19.620 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-02 23:20:20.805 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-02 23:20:20.810 [INF] [DESARROLLO] Preparando directorio de almacenamiento: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-02 23:20:20.816 [INF] Contenido del directorio borrado
+2026-12-02 23:20:21.250 [INF] [POSTGRES] Base de datos recreada.
+2026-12-02 23:20:21.475 [INF] [MONGO] Base de datos recreada.
+2026-12-02 23:20:21.485 [INF] [REDIS] Caché vaciada
+2026-12-02 23:20:26.256 [WRN] Failed to determine the https port for redirect.
+2026-12-02 23:20:26.341 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-02 23:20:26.889 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-02 23:20:26.899 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-02 23:20:26.904 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-02 23:20:26.913 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-02 23:20:32.968 [ERR] Excepción no manejada. ErrorId: 03ee252a
+System.InvalidOperationException: Unable to resolve service for type 'ICartService' while attempting to activate 'FunkoPages.Pages.funkos.CarritoModel'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at lambda_method168(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.DefaultPageModelFactoryProvider.<>c__DisplayClass3_0.<CreateModelFactory>b__0(PageContext pageContext)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.CreateInstance()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GlobalExceptionHandler.InvokeAsync(HttpContext context) in F:\DWES-FunkoApi - RazorPages\FunkoPages\middleware\GlobalExceptionHandler.cs:line 15
+2026-12-02 23:23:15.818 [INF] Iniciando aplicación...
+2026-12-02 23:23:15.850 [INF] Registrando repositorios...
+2026-12-02 23:23:15.852 [INF] Repositorios registrados correctamente.
+2026-12-02 23:23:15.854 [INF] Configurando la base de datos...
+2026-12-02 23:23:15.867 [INF] Bases de datos configurada correctamente.
+2026-12-02 23:23:15.870 [INF] Configurando la conexión a Redis...
+2026-12-02 23:23:15.975 [INF] Conexión a Redis configurada correctamente.
+2026-12-02 23:23:15.976 [INF] Configurando servicios...
+2026-12-02 23:23:15.976 [INF] Servicios configurados correctamente.
+2026-12-02 23:23:15.977 [INF] Configurando el almacenamiento de archivos...
+2026-12-02 23:23:15.977 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-02 23:23:17.155 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-02 23:23:17.159 [INF] [DESARROLLO] Preparando directorio de almacenamiento: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-02 23:23:17.162 [INF] Contenido del directorio borrado
+2026-12-02 23:23:17.563 [INF] [POSTGRES] Base de datos recreada.
+2026-12-02 23:23:17.780 [INF] [MONGO] Base de datos recreada.
+2026-12-02 23:23:17.790 [INF] [REDIS] Caché vaciada
+2026-12-02 23:24:15.084 [WRN] Failed to determine the https port for redirect.
+2026-12-02 23:24:15.151 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-02 23:24:15.155 [ERR] Excepción no manejada. ErrorId: 15a1bb3e
+System.InvalidOperationException: Session has not been configured for this application or request.
+   at Microsoft.AspNetCore.Http.DefaultHttpContext.get_Session()
+   at CartService.get_Session() in F:\DWES-FunkoApi - RazorPages\FunkoPages\services\cart\CartService.cs:line 11
+   at CartService.GetLines() in F:\DWES-FunkoApi - RazorPages\FunkoPages\services\cart\CartService.cs:line 17
+   at FunkoPages.Pages.funkos.CarritoModel.OnGet() in F:\DWES-FunkoApi - RazorPages\FunkoPages\Pages\funkos\Carrito.cshtml.cs:line 14
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.VoidHandlerMethod.Execute(Object receiver, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeHandlerMethodAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeNextPageFilterAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Rethrow(PageHandlerExecutedContext context)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GlobalExceptionHandler.InvokeAsync(HttpContext context) in F:\DWES-FunkoApi - RazorPages\FunkoPages\middleware\GlobalExceptionHandler.cs:line 15
+2026-12-02 23:30:31.263 [INF] Iniciando aplicación...
+2026-12-02 23:30:31.292 [INF] Registrando repositorios...
+2026-12-02 23:30:31.293 [INF] Repositorios registrados correctamente.
+2026-12-02 23:30:31.297 [INF] Configurando la base de datos...
+2026-12-02 23:30:31.311 [INF] Bases de datos configurada correctamente.
+2026-12-02 23:30:31.314 [INF] Configurando la conexión a Redis...
+2026-12-02 23:30:31.426 [INF] Conexión a Redis configurada correctamente.
+2026-12-02 23:30:31.427 [INF] Configurando servicios...
+2026-12-02 23:30:31.428 [INF] Servicios configurados correctamente.
+2026-12-02 23:30:31.429 [INF] Configurando el almacenamiento de archivos...
+2026-12-02 23:30:31.430 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-02 23:30:32.648 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-02 23:30:32.653 [INF] [DESARROLLO] Preparando directorio de almacenamiento: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-02 23:30:32.655 [INF] Contenido del directorio borrado
+2026-12-02 23:30:32.955 [INF] [POSTGRES] Base de datos recreada.
+2026-12-02 23:30:33.182 [INF] [MONGO] Base de datos recreada.
+2026-12-02 23:30:33.189 [INF] [REDIS] Caché vaciada
+2026-12-02 23:30:39.785 [WRN] Failed to determine the https port for redirect.
+2026-12-02 23:30:39.856 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-02 23:30:47.031 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-02 23:30:47.039 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-02 23:30:47.045 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-02 23:30:47.060 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
