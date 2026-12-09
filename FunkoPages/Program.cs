@@ -1,4 +1,6 @@
+
 using FluentValidation;
+using FunkoPages.Shared.Infrastructures;
 using Microsoft.Extensions.Options;
 using MinimalApi.Services.Email;
 using Serilog;
@@ -27,13 +29,14 @@ Log.Logger = new LoggerConfiguration()
 // Sustituir los proveedores predeterminados por Serilog
 builder.Logging.ClearProviders();
 builder.Host.UseSerilog();
-// Add services to the container.
+
+// ======= Razor Pages ==========
 builder.Services.AddRazorPages();
-Log.Information("Iniciando aplicación...");
 
 // ======= Configuración tipada ==========
 builder.Services.Configure<ApiConfig>(
     builder.Configuration.GetSection("Api"));
+
 builder.Services.Configure<SmtpSettings>(
     builder.Configuration.GetSection("Smtp"));
 
@@ -41,53 +44,72 @@ builder.Services.Configure<SmtpSettings>(
 builder.Services
     .AddRepositories()
     .AddDatabases(builder.Configuration)
+    .AddIdentityConfig()
     .AddRedisConnection(builder.Configuration)
     .AddServices()
     .AddStorage()
     .AddSessionState(".AspNetCore.Session.RazorPages")
+    .AddOutputCacheConfig()
+    .AddResponseCompressionConfig()
     .AddSignalR();
 
-
 builder.Services.AddValidatorsFromAssemblyContaining<FunkoValidator>();
+
 var app = builder.Build();
 
 var apiConfig = app.Services
     .GetRequiredService<IOptions<ApiConfig>>()
     .Value;
 
-
-// Inicializar bases de datos
+// ======= Inicialización de bases de datos ==========
 await app.InitializeDatabasesAsync();
 
 if (apiConfig.shouldRecreateDb)
 {
-    // Inicialización del servicio storage
     app.InitializeStorage(true);
-
-    // Inicialización de Mongo y PostgreSQL
     await app.RecreateDatabasesAsync();
 }
 
-// Configure the HTTP request pipeline.
+// Crear roles siempre después de inicializar o recrear la BD
+await RoleSeeder.SeedAsync(app.Services);
+await AdminSeeder.SeedAsync(app.Services);
+
+// ======= Pipeline HTTP ==========
 if (!app.Environment.IsDevelopment())
 {
     app.UseExceptionHandler("/Error");
-    // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
     app.UseHsts();
 }
-app.UseSession();
+
 app.UseHttpsRedirection();
 
-// Permite lectura de archivos estáticos
+app.UseResponseCompressionConfig();
+// Archivos estáticos
 app.UseStaticFiles();
-app.UseGlobalExceptionHandler();
 
 app.UseRouting();
 
+// outpucaché
+app.UseOutputCacheConfig();
+// Sesión
+app.UseSession();
+
+// Autenticación Identity
+app.UseAuthentication();
+
+// Autorización por roles
+app.UseAuthorization();
+
+// Gestión global de excepciones
+app.UseGlobalExceptionHandler();
+
+// ======= Endpoints ==========
 app.MapStaticAssets();
+
 app.MapRazorPages()
    .WithStaticAssets();
 
+// ======= Información de inicio ==========
 Console.ForegroundColor = ConsoleColor.Blue;
 Console.WriteLine("==============================================");
 Console.WriteLine("              FUNKO API                      ");

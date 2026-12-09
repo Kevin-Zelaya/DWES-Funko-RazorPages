@@ -8,7 +8,7 @@
     <!-- Header -->
     <header class="text-center py-4 mb-3">
         <h2 class="display-5 fw-semibold text-dark mb-0">
-            Crear Funko
+            Catálogo
         </h2>
     </header>
     <!-- Cuerpo de la página -->
@@ -63,17 +63,40 @@
         </form>
 
         <!-- === Lista de funkos === -->
-         <a asp-page="/funkos/Crear"
-                class="btn btn-primary btn-lg shadow position-fixed bottom-0 end-0 m-4 d-flex justify-content-center align-items-center fs-3"
+         @if (User.IsInRole("admin"))
+{
+            <a asp-page="/funkos/Crear"
+                class="btn btn-primary btn-lg shadow position-fixed bottom-0 end-0 m-4
+                        d-flex justify-content-center align-items-center fs-3"
                 style="z-index: 1030; width: 55px; height: 55px; border-radius: 50%;"
                 aria-label="Crear Funko">
                     +
             </a>
+        }
         <div class="row p-4 g-3">
            
-            @if(Model.Funkos.Count == 0){
-                <h1>No hay funkos disponibles</h1>
-            }
+            @if (Model.Funkos.Count == 0)
+                {
+                    <div class="col-12">
+                        <div class="text-center py-5 my-4 bg-light rounded-4 shadow-sm">
+                            <i class="bi bi-search display-3 text-secondary mb-3"></i>
+
+                            <h3 class="fw-semibold text-dark">
+                                ¡Vaya! No hemos encontrado ningún Funko
+                            </h3>
+
+                            <p class="text-muted mb-4">
+                                No hay productos que coincidan con tu búsqueda.
+                                Prueba a cambiar los filtros o buscar otro nombre.
+                            </p>
+
+                            <a asp-page="./Catalogo" class="btn btn-primary px-4">
+                                <i class="bi bi-arrow-counterclockwise"></i>
+                                Ver todos los Funkos
+                            </a>
+                        </div>
+                    </div>
+                }
             else{
                 foreach(var funko in Model.Funkos)
                 {
@@ -90,13 +113,45 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="card-footer d-flex justify-content-between bg-light">
-                                <button asp-page="/" asp-route-id="@funko.Id" class="btn btn-warning btn-sm">
-                                    <a asp-page="/funkos/Update" asp-route-id="@funko.Id">Editar</a>
-                                </button>
-                                <button class="btn text-bg-danger btn-sm">
-                                    <a asp-page="/funkos/Delete" asp-route-id="@funko.Id">Eliminar</a>
-                                </button>
+                            <div class="card-footer d-flex justify-content-between align-items-center bg-light">
+                                <a asp-page="/funkos/Details"
+                                asp-route-id="@funko.Id"
+                                class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-eye"></i> Ver detalles
+                                </a>
+
+                                @if (User.IsInRole("admin"))
+                                {
+                                    <div class="d-flex gap-2">
+                                        <a asp-page="/funkos/Update"
+                                        asp-route-id="@funko.Id"
+                                        class="btn btn-warning btn-sm">
+                                            <i class="bi bi-pencil"></i> Editar
+                                        </a>
+
+                                        <a asp-page="/funkos/Delete"
+                                        asp-route-id="@funko.Id"
+                                        class="btn btn-danger btn-sm">
+                                            <i class="bi bi-trash"></i> Eliminar
+                                        </a>
+                                    </div>
+                                }
+                                else if (User.IsInRole("user"))
+                                {
+                                    <form method="post" asp-page-handler="AddToCart">
+                                        <input type="hidden" name="funkoId" value="@funko.Id" />
+
+                                        <button type="submit" class="btn btn-primary btn-sm">
+                                            <i class="bi bi-cart-plus"></i> Añadir
+                                        </button>
+                                    </form>
+                                }
+                                else
+                                {
+                                    <a asp-page="/Account/Login" class="btn btn-primary btn-sm">
+                                        <i class="bi bi-box-arrow-in-right"></i> Comprar
+                                    </a>
+                                }
                             </div>
                         </div>
                     </div>

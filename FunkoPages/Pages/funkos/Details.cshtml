@@ -1,0 +1,89 @@
+﻿@page
+@model DetailsModel
+
+@{
+    ViewData["Title"] = "Detalles del Funko";
+}
+
+<div class="container py-5">
+    <div class="card border-0 shadow-sm">
+        <div class="row g-0">
+            <div class="col-md-5">
+                <img src="@Model.Funko.Image"
+                     class="img-fluid rounded-start"
+                     alt="@Model.Funko.Name" />
+            </div>
+
+            <div class="col-md-7">
+                <div class="card-body p-4">
+                    <h1 class="card-title">@Model.Funko.Name</h1>
+
+                    <p class="text-muted">
+                        @Model.Funko.Franchise
+                    </p>
+
+                    <h3 class="text-primary">
+                        @Model.Funko.Price.ToString("C")
+                    </h3>
+
+                    <hr />
+
+                    <p><strong>Número:</strong> @Model.Funko.Number</p>
+                    <p><strong>Categoría:</strong> @Model.Funko.Category.Name</p>
+                    <p><strong>Proveedor:</strong> @Model.Funko.Supplier.Name</p>
+
+                    <p class="text-muted mt-3">
+                        <i class="bi bi-eye"></i>
+                        <strong>Visitas:</strong> @Model.Funko.VisitsNumber
+                    </p>
+
+                    <div class="mt-4 d-flex flex-wrap gap-2">
+
+                        @if (User.IsInRole("admin"))
+                        {
+                            <a asp-page="./Update"
+                            asp-route-id="@Model.Funko.Id"
+                            class="btn btn-warning">
+                                <i class="bi bi-pencil"></i>
+                                Editar
+                            </a>
+
+                            <a asp-page="./Delete"
+                            asp-route-id="@Model.Funko.Id"
+                            class="btn btn-danger">
+                                <i class="bi bi-trash"></i>
+                                Eliminar
+                            </a>
+                        }
+                        else if (User.IsInRole("user"))
+                        {
+                            <form method="post" asp-page-handler="AddToCart">
+                                <input type="hidden" name="funkoId" value="@Model.Funko.Id" />
+
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="bi bi-cart-plus"></i>
+                                    Añadir al carrito
+                                </button>
+                            </form>
+                        }
+                        else
+                        {
+                            <a asp-page="/Account/Login"
+                            class="btn btn-primary">
+                                <i class="bi bi-box-arrow-in-right"></i>
+                                Iniciar sesión para comprar
+                            </a>
+                        }
+
+                        <a asp-page="./Catalogo"
+                        class="btn btn-outline-secondary">
+                            <i class="bi bi-arrow-left"></i>
+                            Volver al catálogo
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

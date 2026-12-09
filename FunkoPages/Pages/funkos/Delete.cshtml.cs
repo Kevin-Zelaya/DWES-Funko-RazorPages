@@ -1,9 +1,11 @@
 using FluentValidation;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
 namespace FunkoPages.Pages.funkos
 {
+    [Authorize(Roles = "admin")]
     public class DeleteModel(
         IFunkoService _funkoService,
     ISupplierService _supplierService,

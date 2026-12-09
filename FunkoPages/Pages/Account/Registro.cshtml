@@ -1,0 +1,177 @@
+﻿
+@page
+@model RegistroModel
+
+@{
+    ViewData["Title"] = "Crear cuenta";
+}
+
+<div class="container py-5">
+
+    <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-5">
+
+            <div class="text-center mb-4">
+                <i class="bi bi-person-plus display-1 text-primary"></i>
+
+                <h1 class="fw-bold mt-3">Crear cuenta</h1>
+
+                <p class="text-secondary">
+                    Regístrate para disfrutar de FunkoPages.
+                </p>
+            </div>
+
+            <div class="card border-0 shadow-sm">
+                <div class="card-body p-4 p-md-5">
+
+                    <div asp-validation-summary="All"
+                         class="alert alert-danger d-none"
+                         role="alert"
+                         data-testid="resumen-errores">
+                    </div>
+
+                    <form method="post">
+
+                        <!-- Correo electrónico -->
+                        <div class="mb-3">
+                            <label asp-for="Input.Email"
+                                   class="form-label fw-semibold">
+                                Correo electrónico
+                            </label>
+
+                            <input asp-for="Input.Email"
+                                   class="form-control form-control-lg"
+                                   placeholder="ejemplo@correo.com"
+                                   autocomplete="email" />
+
+                            <span asp-validation-for="Input.Email"
+                                  class="text-danger small"></span>
+                        </div>
+
+                        <!-- Contraseña -->
+                        <div class="mb-3">
+                            <label asp-for="Input.Password"
+                                   class="form-label fw-semibold">
+                                Contraseña
+                            </label>
+
+                            <div class="input-group input-group-lg">
+                                <input asp-for="Input.Password"
+                                       type="password"
+                                       id="passwordInput"
+                                       class="form-control"
+                                       placeholder="Crea una contraseña"
+                                       autocomplete="new-password" />
+
+                                <button class="btn btn-outline-secondary"
+                                        type="button"
+                                        id="togglePassword"
+                                        aria-label="Mostrar contraseña">
+                                    <i class="bi bi-eye" id="passwordIcon">👁️</i>
+                                </button>
+                            </div>
+
+                            <span asp-validation-for="Input.Password"
+                                  class="text-danger small"></span>
+                        </div>
+
+                        <!-- Confirmar contraseña -->
+                        <div class="mb-4">
+                            <label asp-for="Input.ConfirmPassword"
+                                   class="form-label fw-semibold">
+                                Confirmar contraseña
+                            </label>
+
+                            <div class="input-group input-group-lg">
+                                <input asp-for="Input.ConfirmPassword"
+                                       type="password"
+                                       id="confirmPasswordInput"
+                                       class="form-control"
+                                       placeholder="Repite tu contraseña"
+                                       autocomplete="new-password" />
+
+                                <button class="btn btn-outline-secondary"
+                                        type="button"
+                                        id="toggleConfirmPassword"
+                                        aria-label="Mostrar confirmación">
+                                    <i class="bi bi-eye"
+                                       id="confirmPasswordIcon">👁️</i>
+                                </button>
+                            </div>
+
+                            <span asp-validation-for="Input.ConfirmPassword"
+                                  class="text-danger small"></span>
+                        </div>
+
+                        <!-- Acciones -->
+                        <div class="d-grid gap-3">
+
+                            <button type="submit"
+                                    class="btn btn-primary btn-lg">
+                                <i class="bi bi-person-plus me-2"></i>
+                                Crear cuenta
+                            </button>
+
+                            <div class="text-center">
+                                <span class="text-secondary small">
+                                    ¿Ya tienes una cuenta?
+                                </span>
+
+                                <a asp-page="/Account/Login"
+                                   class="text-decoration-none fw-semibold">
+                                    Iniciar sesión
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+
+            <p class="text-center text-secondary small mt-4">
+                <i class="bi bi-shield-lock me-1"></i>
+                Tus datos están protegidos.
+            </p>
+
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        function configurarVisibilidadPassword(inputId, buttonId, iconId) {
+            const input = document.getElementById(inputId);
+            const button = document.getElementById(buttonId);
+            const icon = document.getElementById(iconId);
+
+            button.addEventListener("click", () => {
+                const mostrar = input.type === "password";
+
+                input.type = mostrar ? "text" : "password";
+
+                icon.classList.toggle("bi-eye", !mostrar);
+                icon.classList.toggle("bi-eye-slash", mostrar);
+
+                button.setAttribute(
+                    "aria-label",
+                    mostrar ? "Ocultar contraseña" : "Mostrar contraseña"
+                );
+            });
+        }
+
+        configurarVisibilidadPassword(
+            "passwordInput",
+            "togglePassword",
+            "passwordIcon"
+        );
+
+        configurarVisibilidadPassword(
+            "confirmPasswordInput",
+            "toggleConfirmPassword",
+            "confirmPasswordIcon"
+        );
+    </script>
+}

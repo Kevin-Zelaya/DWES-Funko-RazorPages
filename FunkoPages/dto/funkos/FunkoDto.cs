@@ -19,8 +19,8 @@ public record FunkoDto(
     double Price,
     string? Image,
     SupplierDto Supplier,
-    uint RowVersion
-
+    uint RowVersion,
+    int VisitsNumber
 );
 
 

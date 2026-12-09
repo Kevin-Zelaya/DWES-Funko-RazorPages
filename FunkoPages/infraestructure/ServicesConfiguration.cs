@@ -11,6 +11,7 @@ public static class ServicesConfiguration
         services.AddScoped<ICategoryService, CategoryService>();
         services.AddScoped<ICache, RedisCache>();
         services.AddScoped<ICartService, CartService>();
+        services.AddScoped<IAuthService, AuthService>();
         Log.Information("Servicios configurados correctamente.");
         return services;
     }

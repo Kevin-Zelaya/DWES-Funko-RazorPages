@@ -86,6 +86,21 @@ public interface IFunkoService
     /// <returns>Funko restaurada</returns>
     public Task<Result<FunkoDto, DomainError>> UpdateImageFromFunkoAsync(long id, IFormFile file, CancellationToken ct = default);
 
+    /// <summary>
+    /// Actualizar completamente un Funko a partir de su id.
+    /// </summary>
+    /// <param name="id">Identificador del Funko.</param>
+    /// <param name="request">Datos necesarios para actualizar el Funko.</param>
+    /// <param name="ct">Token de cancelación.</param>
+    /// <returns>Funko actualizado.</returns>
     Task<Result<FunkoDto, DomainError>> UpdateFunkoCompleteAsync(long id, FunkoUpdateCompleteRequestDto request, CancellationToken ct = default);
+
+    /// <summary>
+    /// Incrementar el contador de visitas de un Funko a partir de su id.
+    /// </summary>
+    /// <param name="id">Identificador del Funko.</param>
+    /// <param name="ct">Token de cancelación.</param>
+    /// <returns>True si se ha incrementado correctamente.</returns>
+    Task<Result<bool, DomainError>> IncrementarVisitasAsync(long id, CancellationToken ct = default);
 
 }

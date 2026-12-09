@@ -44,15 +44,15 @@ public abstract class MongoContextConfiguration
             
             entity.HasData(
                 new Supplier { Id = "6aee3ce4035ea0d4b4a44432", Name = "Funko Europe", IsDeleted = false },
-                new Supplier { Id = ObjectId.GenerateNewId().ToString(), Name = "Collector Store", IsDeleted = false },
-                new Supplier { Id = ObjectId.GenerateNewId().ToString(), Name = "Pop In A Box", IsDeleted = false },
-                new Supplier { Id = ObjectId.GenerateNewId().ToString(), Name = "Entertainment Earth", IsDeleted = false },
-                new Supplier { Id = ObjectId.GenerateNewId().ToString(), Name = "BigBadToyStore", IsDeleted = false },
-                new Supplier { Id = ObjectId.GenerateNewId().ToString(), Name = "Amazon Collectibles", IsDeleted = false },
-                new Supplier { Id = ObjectId.GenerateNewId().ToString(), Name = "Geek Store", IsDeleted = false },
-                new Supplier { Id = ObjectId.GenerateNewId().ToString(), Name = "Comic World", IsDeleted = false },
-                new Supplier { Id = ObjectId.GenerateNewId().ToString(), Name = "Pop Culture Shop", IsDeleted = false },
-                new Supplier { Id = ObjectId.GenerateNewId().ToString(), Name = "Collector's Corner", IsDeleted = false }
+                new Supplier { Id = "6aee3ce4035ea0d4b4a44433", Name = "Collector Store", IsDeleted = false },
+                new Supplier { Id = "6aee3ce4035ea0d4b4a44434", Name = "Pop In A Box", IsDeleted = false },
+                new Supplier { Id = "6aee3ce4035ea0d4b4a44435", Name = "Entertainment Earth", IsDeleted = false },
+                new Supplier { Id = "6aee3ce4035ea0d4b4a44436", Name = "BigBadToyStore", IsDeleted = false },
+                new Supplier { Id = "6aee3ce4035ea0d4b4a44437", Name = "Amazon Collectibles", IsDeleted = false },
+                new Supplier { Id = "6aee3ce4035ea0d4b4a44438", Name = "Geek Store", IsDeleted = false },
+                new Supplier { Id = "6aee3ce4035ea0d4b4a44439", Name = "Comic World", IsDeleted = false },
+                new Supplier { Id = "6aee3ce4035ea0d4b4a44440", Name = "Pop Culture Shop", IsDeleted = false },
+                new Supplier { Id = "6aee3ce4035ea0d4b4a44441", Name = "Collector's Corner", IsDeleted = false }
             );
         });
     }

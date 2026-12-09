@@ -54,17 +54,17 @@ public class FunkoService(
         long id,
         CancellationToken ct)
     {
-        // Llave para buscar en caché
-        string key = $"FUNKO:{id}";
-        _logger.LogDebug(
-            "[SERVICE-GET] Buscando Funko con ID {Id}.", id);
+        // // Llave para buscar en caché
+        // string key = $"FUNKO:{id}";
+        // _logger.LogDebug(
+        //     "[SERVICE-GET] Buscando Funko con ID {Id}.", id);
 
-        // 1. Buscar en caché
-        var cached = await _cache.GetTAsync<FunkoDto>(key);
-        if(cached is not null)
-            return Result.Success<FunkoDto, DomainError>(cached) // Devuelve un Result<FunkoDto, DomainError>
-                .Tap(funkoDto => _logger.LogInformation(
-                    "[SERVICE-GET] Funko con ID {Id} recuperado correctamente desde la cache.", id));
+        // // 1. Buscar en caché
+        // var cached = await _cache.GetTAsync<FunkoDto>(key);
+        // if(cached is not null)
+        //     return Result.Success<FunkoDto, DomainError>(cached) // Devuelve un Result<FunkoDto, DomainError>
+        //         .Tap(funkoDto => _logger.LogInformation(
+        //             "[SERVICE-GET] Funko con ID {Id} recuperado correctamente desde la cache.", id));
         // buscar en la bd
         var response = await _repository.GetFunkoByIdAsync(id, ct);
         if(response is null)
@@ -80,8 +80,8 @@ public class FunkoService(
             .Map(response.ToDto)
             .Tap(f => _logger.LogInformation("[SERVICE-GET] Funko con ID {Id} recuperado correctamente.", id));
         // Agregar a la caché
-        try{await _cache.SetAsync(key, toReturn.Value);}
-        catch(Exception ex){_logger.LogWarning(ex, "No se pudo guardar el funko {id} en la cache", id);}
+        // try{await _cache.SetAsync(key, toReturn.Value);}
+        // catch(Exception ex){_logger.LogWarning(ex, "No se pudo guardar el funko {id} en la cache", id);}
         // Retornar
         return toReturn;
                 
@@ -469,5 +469,14 @@ public async Task<Result<bool, DomainError>> DeleteFunkoAsync(
             "[SERVICE-UPDATE] Funko {Id} actualizado correctamente.",
             f.Id
         ));
+    }
+    public async Task<Result<bool, DomainError>> IncrementarVisitasAsync(
+        long id,
+        CancellationToken ct = default)
+    {
+        Console.WriteLine("MODIFICANDP");
+        await _repository.IncrementarVisitasAsync(id);
+        Console.WriteLine("modificado");
+        return Result.Success<bool, DomainError>(true);
     }
 }

@@ -1,0 +1,23 @@
+﻿
+@page
+@model AccessDeniedModel
+
+@{
+    ViewData["Title"] = "Acceso denegado";
+}
+
+<h1 class="titulo">Acceso denegado</h1>
+
+<div class="aviso aviso--mal">
+    No tienes permisos para acceder a esta sección.
+</div>
+
+<p>
+    <a class="enlace" asp-page="/Funkos/Catalogo">
+        Volver al catálogo
+    </a>
+
+    <a class="enlace" asp-page="/Account/MiCuenta">
+        Mi cuenta
+    </a>
+</p>

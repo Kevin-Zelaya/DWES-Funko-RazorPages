@@ -1,0 +1,207 @@
+﻿
+@page
+@model MiCuentaModel
+
+@{
+    ViewData["Title"] = "Mi cuenta";
+}
+
+<div class="container py-5">
+
+    <div class="mb-4">
+        <h1 class="display-5 fw-bold">
+            <i class="bi bi-person-circle me-2"></i>
+            Mi cuenta
+        </h1>
+        <p class="text-secondary">
+            Consulta y administra la información de tu cuenta.
+        </p>
+    </div>
+
+    @if (TempData["Exito"] is string exito)
+    {
+        <div class="alert alert-success alert-dismissible fade show"
+             role="alert">
+            <i class="bi bi-check-circle-fill me-2"></i>
+            @exito
+            <button type="button" class="btn-close"
+                    data-bs-dismiss="alert"
+                    aria-label="Cerrar"></button>
+        </div>
+    }
+
+    <div class="row g-4">
+
+        <!-- Información de la cuenta -->
+        <div class="col-12 col-lg-7">
+            <div class="card border-0 shadow-sm h-100">
+
+                <div class="card-header bg-white py-3">
+                    <h5 class="mb-0 fw-semibold">
+                        <i class="bi bi-person-vcard me-2"></i>
+                        Información personal
+                    </h5>
+                </div>
+
+                <div class="card-body p-4">
+
+                    <div class="mb-4">
+                        <label class="form-label text-secondary">
+                            Nombre de usuario
+                        </label>
+                        <p class="fw-semibold mb-0">
+                            @Model.Usuario?.UserName
+                        </p>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label text-secondary">
+                            Correo electrónico
+                        </label>
+                        <p class="fw-semibold mb-0">
+                            @Model.Usuario?.Email
+                        </p>
+                    </div>
+
+                    <div>
+                        <label class="form-label text-secondary">
+                            Fecha de registro
+                        </label>
+                        <p class="fw-semibold mb-0">
+                            @Model.Usuario?.CreatedAt.ToLocalTime().ToString("dd/MM/yyyy")
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Seguridad -->
+        <div class="col-12 col-lg-5">
+            <div class="card border-0 shadow-sm h-100">
+
+                <div class="card-header bg-white py-3">
+                    <h5 class="mb-0 fw-semibold">
+                        <i class="bi bi-shield-lock me-2"></i>
+                        Seguridad
+                    </h5>
+                </div>
+
+                <div class="card-body p-4">
+
+                    <h6 class="fw-semibold">Cambiar contraseña</h6>
+
+                    <p class="text-secondary small">
+                        Actualiza tu contraseña para mantener segura tu cuenta.
+                    </p>
+
+                    <button class="btn btn-outline-primary w-100"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#formularioPassword"
+                            aria-expanded="false"
+                            aria-controls="formularioPassword">
+                        <i class="bi bi-key me-2"></i>
+                        Cambiar contraseña
+                    </button>
+
+                    <div class="collapse mt-4" id="formularioPassword">
+
+                        <hr />
+
+                        <form method="post" asp-page-handler="CambiarPassword">
+
+                            <div asp-validation-summary="All"
+                                 class="text-danger small mb-3">
+                            </div>
+
+                            <div class="mb-3">
+                                <label asp-for="PasswordActual"
+                                       class="form-label">
+                                    Contraseña actual
+                                </label>
+
+                                <input asp-for="PasswordActual"
+                                       type="password"
+                                       class="form-control"
+                                       autocomplete="current-password"
+                                       placeholder="Contraseña actual" />
+
+                                <span asp-validation-for="PasswordActual"
+                                      class="text-danger small"></span>
+                            </div>
+
+                            <div class="mb-3">
+                                <label asp-for="PasswordNueva"
+                                       class="form-label">
+                                    Nueva contraseña
+                                </label>
+
+                                <input asp-for="PasswordNueva"
+                                       type="password"
+                                       class="form-control"
+                                       autocomplete="new-password"
+                                       placeholder="Nueva contraseña" />
+
+                                <span asp-validation-for="PasswordNueva"
+                                      class="text-danger small"></span>
+                            </div>
+
+                            <div class="mb-3">
+                                <label asp-for="ConfirmarPassword"
+                                       class="form-label">
+                                    Confirmar contraseña
+                                </label>
+
+                                <input asp-for="ConfirmarPassword"
+                                       type="password"
+                                       class="form-control"
+                                       autocomplete="new-password"
+                                       placeholder="Repite la nueva contraseña" />
+
+                                <span asp-validation-for="ConfirmarPassword"
+                                      class="text-danger small"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary w-100">
+                                <i class="bi bi-check-lg me-2"></i>
+                                Guardar contraseña
+                            </button>
+
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Cerrar sesión -->
+        <div class="col-12">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body p-4 d-flex justify-content-between
+                            align-items-center flex-wrap gap-3">
+
+                    <div>
+                        <h6 class="fw-semibold mb-1">Cerrar sesión</h6>
+                        <p class="text-secondary small mb-0">
+                            Cierra tu sesión en FunkoPages.
+                        </p>
+                    </div>
+
+                    <form method="post" asp-page="/Account/Salir">
+                        <button type="submit" class="btn btn-outline-danger">
+                            <i class="bi bi-box-arrow-right me-2"></i>
+                            Cerrar sesión
+                        </button>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
