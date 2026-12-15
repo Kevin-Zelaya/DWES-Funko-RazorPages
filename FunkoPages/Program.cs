@@ -53,7 +53,7 @@ builder.Services
     .AddStorage()
     .AddSessionState(".AspNetCore.Session.RazorPages")
     .AddOutputCacheConfig()
-    // .AddResponseCompressionConfig()
+    .AddResponseCompressionConfig()
     .AddAppLocalization();
 // Configuración para los dataanotations
 builder.Services.Configure<MvcDataAnnotationsLocalizationOptions>(options =>
@@ -89,7 +89,7 @@ if (!app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
-//app.UseResponseCompressionConfig();
+app.UseResponseCompressionConfig();
 // Archivos estáticos
 app.UseAppLocalization();
 app.UseStaticFiles();
