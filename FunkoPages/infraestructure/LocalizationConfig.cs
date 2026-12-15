@@ -13,7 +13,8 @@ public static class LocalizationConfig
             var cultures = new[]
             {
                 new CultureInfo("es-ES"),
-                new CultureInfo("en-US")
+                new CultureInfo("en-US"),
+                new CultureInfo("de-DE")
             };
 
             options.DefaultRequestCulture = new RequestCulture("es-ES");

@@ -1110,3 +1110,20 @@ ORDER BY "MigrationId";
 2026-12-15 13:34:34.022 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
 2026-12-15 13:34:34.047 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
 2026-12-15 13:34:34.096 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 13:48:17.162 [INF] Registrando repositorios...
+2026-12-15 13:48:17.185 [INF] Repositorios registrados correctamente.
+2026-12-15 13:48:17.188 [INF] Configurando la base de datos...
+2026-12-15 13:48:17.198 [INF] Bases de datos configuradas correctamente.
+2026-12-15 13:48:17.209 [INF] Configurando la conexión a Redis...
+2026-12-15 13:48:17.295 [INF] Conexión a Redis configurada correctamente.
+2026-12-15 13:48:17.296 [INF] Configurando servicios...
+2026-12-15 13:48:17.296 [INF] Servicios configurados correctamente.
+2026-12-15 13:48:17.297 [INF] Configurando el almacenamiento de archivos...
+2026-12-15 13:48:17.297 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-15 13:48:18.433 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-15 13:48:22.164 [WRN] Failed to determine the https port for redirect.
+2026-12-15 13:48:25.378 [INF] Storage service inicializado en: C:\Users\sergi\Desktop\Asignaturas-Daw\Entorno-Servicio\DWES-Funko-RazorPages\FunkoPages\wwwroot\uploads
+2026-12-15 13:48:26.215 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 13:48:26.273 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 13:48:26.297 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 13:48:26.343 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
