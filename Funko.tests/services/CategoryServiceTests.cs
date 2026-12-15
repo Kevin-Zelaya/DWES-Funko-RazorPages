@@ -9,7 +9,6 @@ public class CategoryServiceTests
 {
     private Mock<ICategoryRepository> _repository = null!;
     private Mock<ILogger<CategoryService>> _logger = null!;
-    private Mock<INotificationService> _notificationService = null!;
     private Mock<ICache> _cache = null!;
     private CategoryService _service = null!;
 
@@ -18,14 +17,12 @@ public class CategoryServiceTests
     {
         _repository = new Mock<ICategoryRepository>();
         _logger = new Mock<ILogger<CategoryService>>();
-        _notificationService = new Mock<INotificationService>();
         _cache = new Mock<ICache>();
 
         _service = new CategoryService(
             _repository.Object,
             _logger.Object,
-            _cache.Object,
-            _notificationService.Object
+            _cache.Object
         );
     }
 

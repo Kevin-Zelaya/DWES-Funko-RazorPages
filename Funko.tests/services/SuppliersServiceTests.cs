@@ -8,7 +8,6 @@ public class SupplierServiceTests
 {
     private Mock<ISupplierRepository> _repository = null!;
     private Mock<ILogger<SupplierService>> _logger = null!;
-    private Mock<INotificationService> _notificationService = null!;
     private Mock<ICache> _cache = null!;
     private SupplierService _service = null!;
 
@@ -17,14 +16,12 @@ public class SupplierServiceTests
     {
         _repository = new Mock<ISupplierRepository>();
         _logger = new Mock<ILogger<SupplierService>>();
-        _notificationService = new Mock<INotificationService>();
         _cache = new Mock<ICache>();
 
         _service = new SupplierService(
             _repository.Object,
             _logger.Object,
-            _cache.Object,
-            _notificationService.Object
+            _cache.Object
         );
     }
 

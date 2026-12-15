@@ -14,9 +14,6 @@ public class FunkoServiceTests
     private Mock<IStorageService> _storageService = null!;
     private Mock<ILogger<FunkoService>> _logger = null!;
     private Mock<ICache> _cache = null!;
-    private Mock<IFunkoPriceHistoryService> _historyService = null!;
-    private Mock<IEmailQueueService> _emailQueue = null!;
-    private Mock<INotificationService> _notificationService = null!;
 
     private FunkoService _service = null!;
 
@@ -34,9 +31,6 @@ public class FunkoServiceTests
         _storageService = new Mock<IStorageService>();
         _logger = new Mock<ILogger<FunkoService>>();
         _cache = new Mock<ICache>();
-        _historyService = new Mock<IFunkoPriceHistoryService>();
-        _emailQueue = new Mock<IEmailQueueService>();
-        _notificationService = new Mock<INotificationService>();
 
         _service = new FunkoService(
             _repository.Object,
@@ -44,10 +38,7 @@ public class FunkoServiceTests
             _categoryService.Object,
             _storageService.Object,
             _logger.Object,
-            _cache.Object,
-            _historyService.Object,
-            _emailQueue.Object,
-            _notificationService.Object
+            _cache.Object
         );
 
         _supplier = new SupplierDto("supplier-1", "Proveedor", 1);
@@ -108,15 +99,6 @@ public class FunkoServiceTests
         _repository
             .Setup(x => x.CreateFunkoAsync(It.IsAny<Funko>(), It.IsAny<CancellationToken>()))
             .ReturnsAsync(_funko);
-
-        _historyService
-            .Setup(x => x.AddHistoryAsync(
-                _funko.Id,
-                (decimal)_funko.Price,
-                0,
-                It.IsAny<CancellationToken>()))
-            .ReturnsAsync(Result.Success<PriceHistoryModifiedResponse, DomainError>(
-                new PriceHistoryModifiedResponse("Historial añadido")));
 
         // Act
         var result = await _service.CreateFunkoAsync(request);
@@ -278,7 +260,6 @@ public class FunkoServiceTests
 
         // Assert
         Assert.That(result.IsSuccess, Is.True);
-        Assert.That(result.Value.currentPrice, Is.EqualTo(_funko.Price));
     }
 
     [Test]
@@ -299,21 +280,11 @@ public class FunkoServiceTests
                 It.IsAny<CancellationToken>()))
             .ReturnsAsync(true);
 
-        _historyService
-            .Setup(x => x.AddHistoryAsync(
-                _funko.Id,
-                (decimal)newPrice,
-                (decimal)_funko.Price,
-                It.IsAny<CancellationToken>()))
-            .ReturnsAsync(Result.Success<PriceHistoryModifiedResponse, DomainError>(
-                new PriceHistoryModifiedResponse("Historial añadido")));
-
         // Act
         var result = await _service.UpdatePriceAsync(_funko.Id, request);
 
         // Assert
         Assert.That(result.IsSuccess, Is.True);
-        Assert.That(result.Value.historyResponse.message, Is.EqualTo("Historial añadido"));
     }
 
     [Test]
@@ -400,17 +371,11 @@ public class FunkoServiceTests
             .Setup(x => x.DeleteFunkoAsync(_funko.Id, It.IsAny<CancellationToken>()))
             .ReturnsAsync(true);
 
-        _historyService
-            .Setup(x => x.DeleteHistoryAsync(_funko.Id, It.IsAny<CancellationToken>()))
-            .ReturnsAsync(Result.Success(
-                new PriceHistoryModifiedResponse("Historial eliminado")));
-
         // Act
         var result = await _service.DeleteFunkoAsync(_funko.Id);
 
         // Assert
         Assert.That(result.IsSuccess, Is.True);
-        Assert.That(result.Value.message, Is.EqualTo("Funko eliminado correctamente"));
     }
 
     [Test]
