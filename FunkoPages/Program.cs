@@ -1,12 +1,15 @@
 
 using FluentValidation;
 using FunkoPages.Shared.Infrastructures;
+using Microsoft.AspNetCore.Mvc.DataAnnotations;
 using Microsoft.Extensions.Options;
 using MinimalApi.Services.Email;
 using Serilog;
 
 var builder = WebApplication.CreateBuilder(args);
 
+Console.WriteLine($"ENTORNO: {builder.Environment.EnvironmentName}");
+Console.WriteLine($"CONEXIÓN: {builder.Configuration["DbConnections:Postgre:ConnectionStrings:DefaultConnection"]}");
 // ======= Logger de Serilog =============
 Console.OutputEncoding = System.Text.Encoding.UTF8;
 
@@ -50,8 +53,11 @@ builder.Services
     .AddStorage()
     .AddSessionState(".AspNetCore.Session.RazorPages")
     .AddOutputCacheConfig()
-    .AddResponseCompressionConfig()
-    .AddSignalR();
+    // .AddResponseCompressionConfig()
+    .AddAppLocalization();
+// Configuración para los dataanotations
+builder.Services.Configure<MvcDataAnnotationsLocalizationOptions>(options =>
+    options.DataAnnotationLocalizerProvider = (_, factory) => factory.Create(typeof(SharedResources)));
 
 builder.Services.AddValidatorsFromAssemblyContaining<FunkoValidator>();
 
@@ -83,8 +89,9 @@ if (!app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
-app.UseResponseCompressionConfig();
+//app.UseResponseCompressionConfig();
 // Archivos estáticos
+app.UseAppLocalization();
 app.UseStaticFiles();
 
 app.UseRouting();
@@ -104,10 +111,11 @@ app.UseAuthorization();
 app.UseGlobalExceptionHandler();
 
 // ======= Endpoints ==========
-app.MapStaticAssets();
+app.MapRazorPages();
+// app.MapStaticAssets();
 
-app.MapRazorPages()
-   .WithStaticAssets();
+// app.MapRazorPages()
+//    .WithStaticAssets();
 
 // ======= Información de inicio ==========
 Console.ForegroundColor = ConsoleColor.Blue;

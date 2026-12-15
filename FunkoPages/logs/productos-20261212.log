@@ -1,0 +1,271 @@
+2026-12-12 23:20:21.430 [INF] Registrando repositorios...
+2026-12-12 23:20:21.462 [INF] Repositorios registrados correctamente.
+2026-12-12 23:20:21.682 [INF] Configurando la base de datos...
+2026-12-12 23:20:21.696 [INF] Bases de datos configuradas correctamente.
+2026-12-12 23:20:21.851 [INF] Configurando la conexión a Redis...
+2026-12-12 23:20:21.982 [INF] Conexión a Redis configurada correctamente.
+2026-12-12 23:20:21.983 [INF] Configurando servicios...
+2026-12-12 23:20:21.984 [INF] Servicios configurados correctamente.
+2026-12-12 23:20:21.985 [INF] Configurando el almacenamiento de archivos...
+2026-12-12 23:20:21.986 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-12 23:20:23.394 [ERR] Failed executing DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-12-12 23:20:24.271 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-12 23:20:30.080 [WRN] Failed to determine the https port for redirect.
+2026-12-12 23:20:30.167 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-12 23:20:30.413 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:20:30.422 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-12 23:20:30.428 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:20:30.441 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-12 23:24:51.392 [INF] Registrando repositorios...
+2026-12-12 23:24:51.425 [INF] Repositorios registrados correctamente.
+2026-12-12 23:24:51.430 [INF] Configurando la base de datos...
+2026-12-12 23:24:51.443 [INF] Bases de datos configuradas correctamente.
+2026-12-12 23:24:51.455 [INF] Configurando la conexión a Redis...
+2026-12-12 23:24:51.569 [INF] Conexión a Redis configurada correctamente.
+2026-12-12 23:24:51.570 [INF] Configurando servicios...
+2026-12-12 23:24:51.571 [INF] Servicios configurados correctamente.
+2026-12-12 23:24:51.572 [INF] Configurando el almacenamiento de archivos...
+2026-12-12 23:24:51.572 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-12 23:24:52.933 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-12 23:25:04.414 [INF] Registrando repositorios...
+2026-12-12 23:25:04.442 [INF] Repositorios registrados correctamente.
+2026-12-12 23:25:04.447 [INF] Configurando la base de datos...
+2026-12-12 23:25:04.459 [INF] Bases de datos configuradas correctamente.
+2026-12-12 23:25:04.472 [INF] Configurando la conexión a Redis...
+2026-12-12 23:25:04.581 [INF] Conexión a Redis configurada correctamente.
+2026-12-12 23:25:04.582 [INF] Configurando servicios...
+2026-12-12 23:25:04.582 [INF] Servicios configurados correctamente.
+2026-12-12 23:25:04.582 [INF] Configurando el almacenamiento de archivos...
+2026-12-12 23:25:04.582 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-12 23:25:05.919 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-12 23:28:08.022 [INF] Registrando repositorios...
+2026-12-12 23:28:08.051 [INF] Repositorios registrados correctamente.
+2026-12-12 23:28:08.055 [INF] Configurando la base de datos...
+2026-12-12 23:28:08.071 [INF] Bases de datos configuradas correctamente.
+2026-12-12 23:28:08.084 [INF] Configurando la conexión a Redis...
+2026-12-12 23:28:08.193 [INF] Conexión a Redis configurada correctamente.
+2026-12-12 23:28:08.193 [INF] Configurando servicios...
+2026-12-12 23:28:08.194 [INF] Servicios configurados correctamente.
+2026-12-12 23:28:08.194 [INF] Configurando el almacenamiento de archivos...
+2026-12-12 23:28:08.194 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-12 23:28:09.574 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-12 23:28:12.300 [WRN] Failed to determine the https port for redirect.
+2026-12-12 23:28:12.389 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-12 23:28:12.694 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:28:12.704 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-12 23:28:12.708 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:28:12.716 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-12 23:28:12.840 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-12 23:28:40.846 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-12 23:30:48.730 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:30:48.731 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-12 23:30:48.733 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:30:48.735 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-12 23:30:48.741 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-12 23:31:23.178 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:31:23.179 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-12 23:31:23.182 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:31:23.183 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-12 23:31:23.221 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-12 23:31:45.742 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:31:45.742 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-12 23:31:45.744 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:31:45.745 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-12 23:31:45.774 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-12 23:31:56.489 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:31:56.489 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-12 23:31:56.491 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:31:56.493 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-12 23:31:56.518 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-12 23:33:38.932 [INF] Registrando repositorios...
+2026-12-12 23:33:38.963 [INF] Repositorios registrados correctamente.
+2026-12-12 23:33:38.968 [INF] Configurando la base de datos...
+2026-12-12 23:33:38.982 [INF] Bases de datos configuradas correctamente.
+2026-12-12 23:33:38.993 [INF] Configurando la conexión a Redis...
+2026-12-12 23:33:39.097 [INF] Conexión a Redis configurada correctamente.
+2026-12-12 23:33:39.097 [INF] Configurando servicios...
+2026-12-12 23:33:39.097 [INF] Servicios configurados correctamente.
+2026-12-12 23:33:39.098 [INF] Configurando el almacenamiento de archivos...
+2026-12-12 23:33:39.098 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-12 23:33:40.437 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-12 23:33:45.096 [WRN] Failed to determine the https port for redirect.
+2026-12-12 23:33:45.177 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-12 23:33:45.416 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:33:45.424 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-12 23:33:45.428 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:33:45.437 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-12 23:33:45.552 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-12 23:40:47.108 [INF] Registrando repositorios...
+2026-12-12 23:40:47.134 [INF] Repositorios registrados correctamente.
+2026-12-12 23:40:47.137 [INF] Configurando la base de datos...
+2026-12-12 23:40:47.148 [INF] Bases de datos configuradas correctamente.
+2026-12-12 23:40:47.159 [INF] Configurando la conexión a Redis...
+2026-12-12 23:40:47.270 [INF] Conexión a Redis configurada correctamente.
+2026-12-12 23:40:47.271 [INF] Configurando servicios...
+2026-12-12 23:40:47.271 [INF] Servicios configurados correctamente.
+2026-12-12 23:40:47.271 [INF] Configurando el almacenamiento de archivos...
+2026-12-12 23:40:47.271 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-12 23:40:48.542 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-12 23:40:49.321 [WRN] Failed to determine the https port for redirect.
+2026-12-12 23:40:49.398 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-12 23:40:49.636 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:40:49.644 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-12 23:40:49.647 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:40:49.656 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-12 23:40:49.771 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-12 23:40:50.723 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:40:50.724 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-12 23:40:50.726 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:40:50.727 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-12 23:40:50.734 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-12 23:46:18.057 [INF] Registrando repositorios...
+2026-12-12 23:46:18.089 [INF] Repositorios registrados correctamente.
+2026-12-12 23:46:18.093 [INF] Configurando la base de datos...
+2026-12-12 23:46:18.107 [INF] Bases de datos configuradas correctamente.
+2026-12-12 23:46:18.120 [INF] Configurando la conexión a Redis...
+2026-12-12 23:46:18.229 [INF] Conexión a Redis configurada correctamente.
+2026-12-12 23:46:18.229 [INF] Configurando servicios...
+2026-12-12 23:46:18.229 [INF] Servicios configurados correctamente.
+2026-12-12 23:46:18.229 [INF] Configurando el almacenamiento de archivos...
+2026-12-12 23:46:18.229 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-12 23:46:19.628 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-12 23:46:22.856 [WRN] Failed to determine the https port for redirect.
+2026-12-12 23:46:22.946 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-12 23:46:23.205 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:46:23.213 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-12 23:46:23.217 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:46:23.225 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-12 23:46:23.342 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-12 23:58:16.026 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:58:16.027 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-12 23:58:16.029 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:58:16.030 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-12 23:58:16.034 [ERR] Excepción no manejada. ErrorId: 430ae858
+System.InvalidOperationException: No service for type 'Microsoft.AspNetCore.Mvc.Localization.IHtmlLocalizer`1[SharedResources]' has been registered.
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorPagePropertyActivator.<>c__DisplayClass8_0.<CreateActivateInfo>b__2(ViewContext context)
+   at Microsoft.Extensions.Internal.PropertyActivator`1.Activate(Object instance, TContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorPagePropertyActivator.Activate(Object page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.DefaultPageFactoryProvider.<>c__DisplayClass4_0.<CreatePageFactory>b__0(PageContext pageContext, ViewContext viewContext)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeResultAsync(IActionResult result)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeNextResultFilterAsync[TFilter,TFilterAsync]()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GlobalExceptionHandler.InvokeAsync(HttpContext context)
+2026-12-12 23:58:17.330 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:58:17.330 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-12 23:58:17.331 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:58:17.332 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-12 23:58:17.333 [ERR] Excepción no manejada. ErrorId: 2827c67f
+System.InvalidOperationException: No service for type 'Microsoft.AspNetCore.Mvc.Localization.IHtmlLocalizer`1[SharedResources]' has been registered.
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorPagePropertyActivator.<>c__DisplayClass8_0.<CreateActivateInfo>b__2(ViewContext context)
+   at Microsoft.Extensions.Internal.PropertyActivator`1.Activate(Object instance, TContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorPagePropertyActivator.Activate(Object page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.DefaultPageFactoryProvider.<>c__DisplayClass4_0.<CreatePageFactory>b__0(PageContext pageContext, ViewContext viewContext)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeResultAsync(IActionResult result)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeNextResultFilterAsync[TFilter,TFilterAsync]()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GlobalExceptionHandler.InvokeAsync(HttpContext context)
+2026-12-12 23:58:17.764 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:58:17.765 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-12 23:58:17.766 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:58:17.768 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-12 23:58:17.768 [ERR] Excepción no manejada. ErrorId: 268edff6
+System.InvalidOperationException: No service for type 'Microsoft.AspNetCore.Mvc.Localization.IHtmlLocalizer`1[SharedResources]' has been registered.
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorPagePropertyActivator.<>c__DisplayClass8_0.<CreateActivateInfo>b__2(ViewContext context)
+   at Microsoft.Extensions.Internal.PropertyActivator`1.Activate(Object instance, TContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorPagePropertyActivator.Activate(Object page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.DefaultPageFactoryProvider.<>c__DisplayClass4_0.<CreatePageFactory>b__0(PageContext pageContext, ViewContext viewContext)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeResultAsync(IActionResult result)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeNextResultFilterAsync[TFilter,TFilterAsync]()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GlobalExceptionHandler.InvokeAsync(HttpContext context)
+2026-12-12 23:58:17.949 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:58:17.950 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-12 23:58:17.951 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:58:17.952 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-12 23:58:17.952 [ERR] Excepción no manejada. ErrorId: 79cca7a2
+System.InvalidOperationException: No service for type 'Microsoft.AspNetCore.Mvc.Localization.IHtmlLocalizer`1[SharedResources]' has been registered.
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorPagePropertyActivator.<>c__DisplayClass8_0.<CreateActivateInfo>b__2(ViewContext context)
+   at Microsoft.Extensions.Internal.PropertyActivator`1.Activate(Object instance, TContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorPagePropertyActivator.Activate(Object page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.DefaultPageFactoryProvider.<>c__DisplayClass4_0.<CreatePageFactory>b__0(PageContext pageContext, ViewContext viewContext)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeResultAsync(IActionResult result)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeNextResultFilterAsync[TFilter,TFilterAsync]()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GlobalExceptionHandler.InvokeAsync(HttpContext context)
+2026-12-12 23:58:22.395 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:58:22.396 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-12 23:58:22.397 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-12 23:58:22.399 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-12 23:58:22.399 [ERR] Excepción no manejada. ErrorId: 7c4dcf47
+System.InvalidOperationException: No service for type 'Microsoft.AspNetCore.Mvc.Localization.IHtmlLocalizer`1[SharedResources]' has been registered.
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorPagePropertyActivator.<>c__DisplayClass8_0.<CreateActivateInfo>b__2(ViewContext context)
+   at Microsoft.Extensions.Internal.PropertyActivator`1.Activate(Object instance, TContext context)
+   at Microsoft.AspNetCore.Mvc.Razor.RazorPagePropertyActivator.Activate(Object page, ViewContext context)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.DefaultPageFactoryProvider.<>c__DisplayClass4_0.<CreatePageFactory>b__0(PageContext pageContext, ViewContext viewContext)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeResultAsync(IActionResult result)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeNextResultFilterAsync[TFilter,TFilterAsync]()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GlobalExceptionHandler.InvokeAsync(HttpContext context)

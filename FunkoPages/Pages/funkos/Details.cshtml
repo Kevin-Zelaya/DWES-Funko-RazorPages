@@ -1,8 +1,12 @@
-﻿@page
+﻿
+@page
 @model DetailsModel
 
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResources> localizer
+
 @{
-    ViewData["Title"] = "Detalles del Funko";
+    ViewData["Title"] = localizer["titulodetallesfunko"];
 }
 
 <div class="container py-5">
@@ -28,13 +32,13 @@
 
                     <hr />
 
-                    <p><strong>Número:</strong> @Model.Funko.Number</p>
-                    <p><strong>Categoría:</strong> @Model.Funko.Category.Name</p>
-                    <p><strong>Proveedor:</strong> @Model.Funko.Supplier.Name</p>
+                    <p><strong>@localizer["numerofunko"]</strong> @Model.Funko.Number</p>
+                    <p><strong>@localizer["categoriafunko"]</strong> @Model.Funko.Category.Name</p>
+                    <p><strong>@localizer["proveedorfunko"]</strong> @Model.Funko.Supplier.Name</p>
 
                     <p class="text-muted mt-3">
                         <i class="bi bi-eye"></i>
-                        <strong>Visitas:</strong> @Model.Funko.VisitsNumber
+                        <strong>@localizer["visitasfunko"]</strong> @Model.Funko.VisitsNumber
                     </p>
 
                     <div class="mt-4 d-flex flex-wrap gap-2">
@@ -45,14 +49,14 @@
                             asp-route-id="@Model.Funko.Id"
                             class="btn btn-warning">
                                 <i class="bi bi-pencil"></i>
-                                Editar
+                                @localizer["editarfunkodetalles"]
                             </a>
 
                             <a asp-page="./Delete"
                             asp-route-id="@Model.Funko.Id"
                             class="btn btn-danger">
                                 <i class="bi bi-trash"></i>
-                                Eliminar
+                                @localizer["eliminarfunkodetalles"]
                             </a>
                         }
                         else if (User.IsInRole("user"))
@@ -62,7 +66,7 @@
 
                                 <button type="submit" class="btn btn-primary">
                                     <i class="bi bi-cart-plus"></i>
-                                    Añadir al carrito
+                                    @localizer["añadircarrito"]
                                 </button>
                             </form>
                         }
@@ -71,14 +75,14 @@
                             <a asp-page="/Account/Login"
                             class="btn btn-primary">
                                 <i class="bi bi-box-arrow-in-right"></i>
-                                Iniciar sesión para comprar
+                                @localizer["iniciarsesioncomprar"]
                             </a>
                         }
 
                         <a asp-page="./Catalogo"
                         class="btn btn-outline-secondary">
                             <i class="bi bi-arrow-left"></i>
-                            Volver al catálogo
+                            @localizer["volvercatalogo"]
                         </a>
 
                     </div>

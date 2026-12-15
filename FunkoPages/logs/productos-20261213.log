@@ -1,0 +1,1123 @@
+2026-12-13 00:03:55.280 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:03:55.285 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:03:55.287 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 00:03:55.289 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 00:03:55.347 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:04:39.921 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:04:39.922 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 00:04:39.926 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:04:39.928 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 00:04:39.963 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:07:04.913 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:07:04.914 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 00:07:04.915 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:07:04.916 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 00:07:04.955 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:07:05.789 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:07:05.789 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 00:07:05.790 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:07:05.791 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 00:07:05.793 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:15:21.704 [INF] Registrando repositorios...
+2026-12-13 00:15:21.730 [INF] Repositorios registrados correctamente.
+2026-12-13 00:15:21.734 [INF] Configurando la base de datos...
+2026-12-13 00:15:21.746 [INF] Bases de datos configuradas correctamente.
+2026-12-13 00:15:21.761 [INF] Configurando la conexión a Redis...
+2026-12-13 00:15:21.891 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 00:15:21.892 [INF] Configurando servicios...
+2026-12-13 00:15:21.892 [INF] Servicios configurados correctamente.
+2026-12-13 00:15:21.892 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 00:15:21.892 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 00:15:23.216 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 00:15:30.324 [WRN] Failed to determine the https port for redirect.
+2026-12-13 00:15:30.411 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 00:15:30.666 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:15:30.674 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 00:15:30.678 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:15:30.688 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 00:15:30.811 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:15:36.107 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:15:36.108 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 00:15:36.110 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:15:36.111 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 00:15:36.117 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:42:46.467 [INF] Registrando repositorios...
+2026-12-13 00:42:46.508 [INF] Repositorios registrados correctamente.
+2026-12-13 00:42:46.512 [INF] Configurando la base de datos...
+2026-12-13 00:42:46.527 [INF] Bases de datos configuradas correctamente.
+2026-12-13 00:42:46.538 [INF] Configurando la conexión a Redis...
+2026-12-13 00:42:46.651 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 00:42:46.651 [INF] Configurando servicios...
+2026-12-13 00:42:46.651 [INF] Servicios configurados correctamente.
+2026-12-13 00:42:46.651 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 00:42:46.651 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 00:42:48.084 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 00:42:51.597 [WRN] Failed to determine the https port for redirect.
+2026-12-13 00:42:51.697 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 00:42:51.960 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:42:51.969 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 00:42:51.974 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:42:51.983 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 00:42:52.109 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:46:59.105 [INF] Registrando repositorios...
+2026-12-13 00:46:59.132 [INF] Repositorios registrados correctamente.
+2026-12-13 00:46:59.136 [INF] Configurando la base de datos...
+2026-12-13 00:46:59.149 [INF] Bases de datos configuradas correctamente.
+2026-12-13 00:46:59.159 [INF] Configurando la conexión a Redis...
+2026-12-13 00:46:59.258 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 00:46:59.258 [INF] Configurando servicios...
+2026-12-13 00:46:59.258 [INF] Servicios configurados correctamente.
+2026-12-13 00:46:59.259 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 00:46:59.259 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 00:47:00.596 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 00:47:02.256 [WRN] Failed to determine the https port for redirect.
+2026-12-13 00:48:33.332 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 00:48:33.609 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:48:33.620 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 00:48:33.624 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:48:33.635 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 00:48:33.777 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:48:36.048 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:48:36.049 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 00:48:36.052 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:48:36.054 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 00:48:36.060 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:48:39.026 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:48:39.027 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 00:48:39.028 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:48:39.029 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 00:48:39.032 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:48:41.345 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:48:41.345 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 00:48:41.347 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:48:41.348 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 00:48:41.350 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:51:15.999 [INF] Registrando repositorios...
+2026-12-13 00:51:16.026 [INF] Repositorios registrados correctamente.
+2026-12-13 00:51:16.030 [INF] Configurando la base de datos...
+2026-12-13 00:51:16.044 [INF] Bases de datos configuradas correctamente.
+2026-12-13 00:51:16.057 [INF] Configurando la conexión a Redis...
+2026-12-13 00:51:16.173 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 00:51:16.173 [INF] Configurando servicios...
+2026-12-13 00:51:16.173 [INF] Servicios configurados correctamente.
+2026-12-13 00:51:16.173 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 00:51:16.173 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 00:51:17.509 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 00:51:21.189 [WRN] Failed to determine the https port for redirect.
+2026-12-13 00:51:21.262 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 00:51:21.511 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:51:21.519 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 00:51:21.523 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:51:21.532 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 00:51:21.715 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:51:23.496 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:51:23.497 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 00:51:23.499 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:51:23.501 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 00:51:23.509 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:51:28.685 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:51:28.686 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 00:51:28.688 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:51:28.689 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 00:51:28.692 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:51:31.107 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:51:31.107 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 00:51:31.109 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:51:31.111 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 00:51:31.112 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:52:15.857 [INF] Registrando repositorios...
+2026-12-13 00:52:15.883 [INF] Repositorios registrados correctamente.
+2026-12-13 00:52:15.887 [INF] Configurando la base de datos...
+2026-12-13 00:52:15.899 [INF] Bases de datos configuradas correctamente.
+2026-12-13 00:52:15.911 [INF] Configurando la conexión a Redis...
+2026-12-13 00:52:16.021 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 00:52:16.022 [INF] Configurando servicios...
+2026-12-13 00:52:16.022 [INF] Servicios configurados correctamente.
+2026-12-13 00:52:16.022 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 00:52:16.022 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 00:52:17.373 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 00:52:20.439 [WRN] Failed to determine the https port for redirect.
+2026-12-13 00:52:20.546 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 00:52:20.785 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:52:20.794 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 00:52:20.798 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:52:20.809 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 00:52:20.938 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:56:39.447 [INF] Registrando repositorios...
+2026-12-13 00:56:39.476 [INF] Repositorios registrados correctamente.
+2026-12-13 00:56:39.480 [INF] Configurando la base de datos...
+2026-12-13 00:56:39.491 [INF] Bases de datos configuradas correctamente.
+2026-12-13 00:56:39.503 [INF] Configurando la conexión a Redis...
+2026-12-13 00:56:39.619 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 00:56:39.619 [INF] Configurando servicios...
+2026-12-13 00:56:39.619 [INF] Servicios configurados correctamente.
+2026-12-13 00:56:39.619 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 00:56:39.619 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 00:56:40.950 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 00:56:47.363 [WRN] Failed to determine the https port for redirect.
+2026-12-13 00:56:47.468 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 00:56:47.706 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:56:47.713 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 00:56:47.717 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 00:56:47.726 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 00:56:47.848 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:56:53.673 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado correctamente.
+2026-12-13 00:56:53.675 [INF] [SERVICE-GET] Funko con ID 5 recuperado correctamente.
+2026-12-13 00:56:53.719 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:56:59.465 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 00:56:59.466 [INF] [SERVICE-GET] Funko con ID 5 recuperado correctamente.
+2026-12-13 00:56:59.470 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:57:00.319 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 00:57:00.319 [INF] [SERVICE-GET] Funko con ID 5 recuperado correctamente.
+2026-12-13 00:57:00.324 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:57:00.725 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 00:57:00.725 [INF] [SERVICE-GET] Funko con ID 5 recuperado correctamente.
+2026-12-13 00:57:00.728 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:57:00.870 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 00:57:00.870 [INF] [SERVICE-GET] Funko con ID 5 recuperado correctamente.
+2026-12-13 00:57:00.873 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:57:01.046 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 00:57:01.046 [INF] [SERVICE-GET] Funko con ID 5 recuperado correctamente.
+2026-12-13 00:57:01.052 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:57:01.188 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 00:57:01.189 [INF] [SERVICE-GET] Funko con ID 5 recuperado correctamente.
+2026-12-13 00:57:01.191 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 00:57:03.458 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:53:58.219 [INF] Registrando repositorios...
+2026-12-13 14:53:58.250 [INF] Repositorios registrados correctamente.
+2026-12-13 14:53:58.489 [INF] Configurando la base de datos...
+2026-12-13 14:53:58.505 [INF] Bases de datos configuradas correctamente.
+2026-12-13 14:53:58.631 [INF] Configurando la conexión a Redis...
+2026-12-13 14:53:58.744 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 14:53:58.745 [INF] Configurando servicios...
+2026-12-13 14:53:58.745 [INF] Servicios configurados correctamente.
+2026-12-13 14:53:58.745 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 14:53:58.745 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 14:54:00.989 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 14:54:17.338 [WRN] Failed to determine the https port for redirect.
+2026-12-13 14:54:17.433 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 14:54:17.740 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:54:17.748 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 14:54:17.754 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:54:17.763 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:54:17.926 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:54:22.101 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:54:22.101 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 14:54:22.103 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:54:22.104 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:54:22.111 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:54:25.174 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:54:25.174 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 14:54:25.177 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:54:25.178 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:54:25.181 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:54:26.666 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:54:26.667 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 14:54:26.669 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:54:26.671 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:54:26.673 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:54:27.424 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:54:27.425 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 14:54:27.427 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:54:27.428 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:54:27.429 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:54:28.534 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:54:30.270 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:54:30.270 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 14:54:30.273 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:54:30.274 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:54:30.275 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:54:32.162 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:54:34.247 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:54:34.247 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 14:54:34.249 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:54:34.251 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:54:34.254 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:54:35.326 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:55:06.787 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:55:07.754 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:55:07.754 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 14:55:07.757 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:55:07.759 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:55:07.761 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:55:20.093 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado correctamente.
+2026-12-13 14:55:20.094 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 14:55:20.127 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:55:23.310 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:55:23.310 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 14:55:23.312 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:55:23.313 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:55:23.314 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:56:21.720 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:56:32.305 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:56:43.037 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:56:51.092 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:56:51.092 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 14:56:51.093 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:56:51.094 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:56:51.098 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:56:54.714 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:56:56.014 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:56:56.984 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:56:56.984 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 14:56:56.986 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:56:56.988 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:56:56.989 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:56:58.830 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 14:56:58.830 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 14:56:58.837 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:57:03.915 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 14:57:03.915 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 14:57:03.918 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:57:03.920 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:57:03.980 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:57:22.205 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:57:22.205 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 14:57:22.207 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:57:22.208 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:57:22.210 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:57:25.041 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 14:57:25.042 [INF] [SERVICE-GET] Funko con ID 5 recuperado correctamente.
+2026-12-13 14:57:25.043 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:57:25.045 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:57:25.048 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:57:31.059 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:57:31.059 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 14:57:31.061 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:57:31.062 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:57:31.063 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:57:32.226 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:57:32.228 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:57:32.240 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:59:11.633 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:59:11.637 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:59:11.645 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 14:59:11.647 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:59:11.650 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 14:59:13.012 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 14:59:13.012 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 14:59:13.013 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 14:59:13.018 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 14:59:13.021 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 15:02:46.187 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 15:02:46.187 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 15:02:46.189 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 15:02:46.194 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 15:02:46.252 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 15:12:28.519 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado correctamente.
+2026-12-13 15:12:28.519 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 15:12:28.520 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 15:12:28.522 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 15:12:28.562 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 15:12:41.924 [INF] Registrando repositorios...
+2026-12-13 15:12:41.950 [INF] Repositorios registrados correctamente.
+2026-12-13 15:12:41.954 [INF] Configurando la base de datos...
+2026-12-13 15:12:41.971 [INF] Bases de datos configuradas correctamente.
+2026-12-13 15:12:41.984 [INF] Configurando la conexión a Redis...
+2026-12-13 15:12:42.120 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 15:12:42.120 [INF] Configurando servicios...
+2026-12-13 15:12:42.120 [INF] Servicios configurados correctamente.
+2026-12-13 15:12:42.120 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 15:12:42.120 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 15:12:43.495 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 15:12:59.100 [WRN] Failed to determine the https port for redirect.
+2026-12-13 15:12:59.207 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 15:12:59.338 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 15:12:59.341 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 15:12:59.353 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 15:12:59.531 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 15:12:59.683 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 15:13:43.399 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 15:13:43.399 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 15:13:43.401 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 15:13:43.446 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 15:13:43.454 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 15:13:44.652 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 15:13:44.653 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 15:13:44.653 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 15:13:44.657 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 15:13:44.663 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 15:14:33.718 [INF] Registrando repositorios...
+2026-12-13 15:14:33.750 [INF] Repositorios registrados correctamente.
+2026-12-13 15:14:33.754 [INF] Configurando la base de datos...
+2026-12-13 15:14:33.769 [INF] Bases de datos configuradas correctamente.
+2026-12-13 15:14:33.783 [INF] Configurando la conexión a Redis...
+2026-12-13 15:14:33.894 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 15:14:33.894 [INF] Configurando servicios...
+2026-12-13 15:14:33.894 [INF] Servicios configurados correctamente.
+2026-12-13 15:14:33.894 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 15:14:33.894 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 15:14:35.328 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 15:14:50.787 [WRN] Failed to determine the https port for redirect.
+2026-12-13 15:14:50.902 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 15:14:51.033 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 15:14:51.035 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 15:14:51.046 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 15:14:51.229 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 15:14:51.373 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 15:16:04.604 [INF] Registrando repositorios...
+2026-12-13 15:16:04.633 [INF] Repositorios registrados correctamente.
+2026-12-13 15:16:04.637 [INF] Configurando la base de datos...
+2026-12-13 15:16:04.649 [INF] Bases de datos configuradas correctamente.
+2026-12-13 15:16:04.665 [INF] Configurando la conexión a Redis...
+2026-12-13 15:16:04.774 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 15:16:04.774 [INF] Configurando servicios...
+2026-12-13 15:16:04.774 [INF] Servicios configurados correctamente.
+2026-12-13 15:16:04.775 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 15:16:04.775 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 15:16:06.371 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 15:16:11.082 [WRN] Failed to determine the https port for redirect.
+2026-12-13 15:16:11.187 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 15:16:11.336 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 15:16:11.338 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 15:16:11.351 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 15:16:11.550 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 15:16:11.725 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 15:16:13.550 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 15:16:13.550 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 15:16:13.552 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 15:16:13.599 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 15:16:13.608 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 15:16:14.355 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 15:16:14.355 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 15:16:14.356 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 15:16:14.361 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 15:16:14.365 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 15:16:40.937 [INF] Registrando repositorios...
+2026-12-13 15:16:40.964 [INF] Repositorios registrados correctamente.
+2026-12-13 15:16:40.968 [INF] Configurando la base de datos...
+2026-12-13 15:16:40.981 [INF] Bases de datos configuradas correctamente.
+2026-12-13 15:16:40.992 [INF] Configurando la conexión a Redis...
+2026-12-13 15:16:41.107 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 15:16:41.107 [INF] Configurando servicios...
+2026-12-13 15:16:41.107 [INF] Servicios configurados correctamente.
+2026-12-13 15:16:41.107 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 15:16:41.108 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 15:16:42.500 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 15:19:30.891 [INF] Registrando repositorios...
+2026-12-13 15:19:30.917 [INF] Repositorios registrados correctamente.
+2026-12-13 15:19:30.920 [INF] Configurando la base de datos...
+2026-12-13 15:19:30.934 [INF] Bases de datos configuradas correctamente.
+2026-12-13 15:19:30.945 [INF] Configurando la conexión a Redis...
+2026-12-13 15:19:31.050 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 15:19:31.051 [INF] Configurando servicios...
+2026-12-13 15:19:31.051 [INF] Servicios configurados correctamente.
+2026-12-13 15:19:31.051 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 15:19:31.051 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 15:19:32.369 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 15:20:57.211 [WRN] Failed to determine the https port for redirect.
+2026-12-13 15:20:57.305 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 15:20:57.435 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 15:20:57.437 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 15:20:57.449 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 15:20:57.625 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 15:20:57.771 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 15:22:01.745 [INF] Registrando repositorios...
+2026-12-13 15:22:01.772 [INF] Repositorios registrados correctamente.
+2026-12-13 15:22:01.776 [INF] Configurando la base de datos...
+2026-12-13 15:22:01.787 [INF] Bases de datos configuradas correctamente.
+2026-12-13 15:22:01.797 [INF] Configurando la conexión a Redis...
+2026-12-13 15:22:01.906 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 15:22:01.907 [INF] Configurando servicios...
+2026-12-13 15:22:01.907 [INF] Servicios configurados correctamente.
+2026-12-13 15:22:01.907 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 15:22:01.907 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 15:22:03.239 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 15:22:07.903 [WRN] Failed to determine the https port for redirect.
+2026-12-13 15:22:07.993 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 15:22:08.116 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 15:22:08.118 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 15:22:08.130 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 15:22:08.326 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 15:22:08.490 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 15:23:47.010 [INF] Registrando repositorios...
+2026-12-13 15:23:47.053 [INF] Repositorios registrados correctamente.
+2026-12-13 15:23:47.056 [INF] Configurando la base de datos...
+2026-12-13 15:23:47.068 [INF] Bases de datos configuradas correctamente.
+2026-12-13 15:23:47.081 [INF] Configurando la conexión a Redis...
+2026-12-13 15:23:47.214 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 15:23:47.214 [INF] Configurando servicios...
+2026-12-13 15:23:47.214 [INF] Servicios configurados correctamente.
+2026-12-13 15:23:47.215 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 15:23:47.215 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 15:23:48.632 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 15:23:53.549 [WRN] Failed to determine the https port for redirect.
+2026-12-13 15:23:53.661 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 15:23:54.058 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado correctamente.
+2026-12-13 15:23:54.060 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 15:23:54.074 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 15:23:54.084 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 15:23:54.238 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 15:24:44.586 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 15:24:44.586 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 15:24:44.588 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 15:24:44.633 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 15:24:44.679 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 15:25:02.745 [INF] Registrando repositorios...
+2026-12-13 15:25:02.771 [INF] Repositorios registrados correctamente.
+2026-12-13 15:25:02.775 [INF] Configurando la base de datos...
+2026-12-13 15:25:02.795 [INF] Bases de datos configuradas correctamente.
+2026-12-13 15:25:02.808 [INF] Configurando la conexión a Redis...
+2026-12-13 15:25:02.920 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 15:25:02.920 [INF] Configurando servicios...
+2026-12-13 15:25:02.921 [INF] Servicios configurados correctamente.
+2026-12-13 15:25:02.921 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 15:25:02.921 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 15:25:04.223 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 15:25:14.755 [WRN] Failed to determine the https port for redirect.
+2026-12-13 15:25:14.848 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 15:25:14.998 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 15:25:15.000 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 15:25:15.013 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 15:25:15.191 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 15:25:15.358 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 15:26:22.275 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 15:26:25.780 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 15:26:25.787 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 15:26:25.792 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 15:26:25.794 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 15:26:25.824 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 16:10:32.806 [INF] Registrando repositorios...
+2026-12-13 16:10:32.843 [INF] Repositorios registrados correctamente.
+2026-12-13 16:10:32.850 [INF] Configurando la base de datos...
+2026-12-13 16:10:32.866 [INF] Bases de datos configuradas correctamente.
+2026-12-13 16:10:32.880 [INF] Configurando la conexión a Redis...
+2026-12-13 16:10:33.035 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 16:10:33.036 [INF] Configurando servicios...
+2026-12-13 16:10:33.037 [INF] Servicios configurados correctamente.
+2026-12-13 16:10:33.038 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 16:10:33.039 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 16:10:34.408 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 16:10:44.257 [WRN] Failed to determine the https port for redirect.
+2026-12-13 16:10:44.359 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 16:10:44.642 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 16:10:44.652 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 16:10:44.656 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 16:10:44.665 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 16:11:10.821 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 16:11:10.823 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 16:11:10.827 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 16:11:10.831 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 16:11:13.027 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 16:11:13.028 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 16:11:13.031 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 16:11:13.034 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 16:11:13.828 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 16:11:13.828 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 16:11:13.830 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 16:11:13.832 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 16:13:10.054 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 16:13:10.055 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 16:13:10.058 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 16:13:10.060 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 16:15:10.937 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 16:15:10.952 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 16:15:10.955 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 16:15:10.956 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:07:27.086 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:07:27.111 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:07:27.122 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:07:27.125 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:10:40.284 [INF] Registrando repositorios...
+2026-12-13 17:10:40.310 [INF] Repositorios registrados correctamente.
+2026-12-13 17:10:40.559 [INF] Configurando la base de datos...
+2026-12-13 17:10:40.572 [INF] Bases de datos configuradas correctamente.
+2026-12-13 17:10:40.695 [INF] Configurando la conexión a Redis...
+2026-12-13 17:10:40.806 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 17:10:40.806 [INF] Configurando servicios...
+2026-12-13 17:10:40.806 [INF] Servicios configurados correctamente.
+2026-12-13 17:10:40.806 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 17:10:40.806 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 17:10:42.948 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 17:11:19.247 [WRN] Failed to determine the https port for redirect.
+2026-12-13 17:11:19.324 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 17:11:19.614 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:11:19.622 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:11:19.626 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:11:19.635 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:11:19.790 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 17:11:22.704 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:11:22.704 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:11:22.706 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:11:22.708 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:11:22.715 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 17:11:22.928 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 17:11:23.320 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:11:23.320 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:11:23.322 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:11:23.323 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:11:23.330 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 17:14:33.707 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:14:33.708 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:14:33.711 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:14:33.713 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:14:33.717 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 17:14:33.939 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:14:33.939 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:14:33.941 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:14:33.942 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:14:33.944 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 17:14:34.119 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 17:14:34.381 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:14:34.381 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:14:34.385 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:14:34.389 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:14:34.391 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 17:16:01.719 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:16:01.721 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:16:01.728 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:16:01.728 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:16:01.730 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 17:16:01.948 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:16:01.949 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:16:01.952 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:16:01.953 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:16:01.955 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 17:16:02.116 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 17:16:02.327 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:16:02.327 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:16:02.328 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:16:02.329 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:16:02.331 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 17:32:25.224 [INF] Registrando repositorios...
+2026-12-13 17:32:25.259 [INF] Repositorios registrados correctamente.
+2026-12-13 17:32:25.262 [INF] Configurando la base de datos...
+2026-12-13 17:32:25.277 [INF] Bases de datos configuradas correctamente.
+2026-12-13 17:32:25.291 [INF] Configurando la conexión a Redis...
+2026-12-13 17:32:25.397 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 17:32:25.398 [INF] Configurando servicios...
+2026-12-13 17:32:25.398 [INF] Servicios configurados correctamente.
+2026-12-13 17:32:25.398 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 17:32:25.398 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 17:32:26.840 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 17:32:45.717 [WRN] Failed to determine the https port for redirect.
+2026-12-13 17:32:45.790 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 17:32:46.053 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:32:46.061 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:32:46.064 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:32:46.073 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:32:46.210 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 17:32:49.141 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:32:49.141 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:32:49.143 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:32:49.144 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:32:49.151 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 17:32:49.375 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 17:32:49.697 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:32:49.697 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:32:49.700 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:32:49.702 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:32:49.709 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 17:54:36.852 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:54:36.853 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:54:36.854 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:54:36.855 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:54:36.884 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-12-13 17:55:33.941 [INF] Registrando repositorios...
+2026-12-13 17:55:33.978 [INF] Repositorios registrados correctamente.
+2026-12-13 17:55:33.983 [INF] Configurando la base de datos...
+2026-12-13 17:55:34.001 [INF] Bases de datos configuradas correctamente.
+2026-12-13 17:55:34.012 [INF] Configurando la conexión a Redis...
+2026-12-13 17:55:34.123 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 17:55:34.124 [INF] Configurando servicios...
+2026-12-13 17:55:34.124 [INF] Servicios configurados correctamente.
+2026-12-13 17:55:34.125 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 17:55:34.126 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 17:55:35.613 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 17:55:47.559 [WRN] Failed to determine the https port for redirect.
+2026-12-13 17:55:47.662 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 17:55:47.989 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:55:48.001 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:55:48.006 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:55:48.016 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:55:49.599 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:55:49.600 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:55:49.604 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:55:49.606 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:55:52.105 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:55:52.106 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:55:52.108 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:55:52.110 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:55:54.983 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:55:54.984 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:55:54.986 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:55:54.988 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:55:55.501 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:55:55.502 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:55:55.504 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:55:55.506 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:55:55.640 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:55:55.642 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:56:26.116 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:56:26.117 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:56:26.119 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:56:26.121 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:56:54.944 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:56:54.962 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:56:54.964 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:56:54.966 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:56:55.062 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:56:55.063 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:59:33.526 [INF] Registrando repositorios...
+2026-12-13 17:59:33.558 [INF] Repositorios registrados correctamente.
+2026-12-13 17:59:33.562 [INF] Configurando la base de datos...
+2026-12-13 17:59:33.577 [INF] Bases de datos configuradas correctamente.
+2026-12-13 17:59:33.589 [INF] Configurando la conexión a Redis...
+2026-12-13 17:59:33.702 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 17:59:33.703 [INF] Configurando servicios...
+2026-12-13 17:59:33.704 [INF] Servicios configurados correctamente.
+2026-12-13 17:59:33.704 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 17:59:33.705 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 17:59:35.276 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 17:59:49.136 [WRN] Failed to determine the https port for redirect.
+2026-12-13 17:59:49.213 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 17:59:49.460 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:59:49.468 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:59:49.473 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:59:49.484 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:59:49.862 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:59:49.863 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:59:49.866 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:59:49.869 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:59:50.396 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:59:50.397 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 17:59:50.399 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 17:59:50.401 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:59:50.537 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 17:59:50.539 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:00:21.022 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:00:21.023 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:00:21.027 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:00:21.029 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:01:10.092 [INF] Registrando repositorios...
+2026-12-13 18:01:10.123 [INF] Repositorios registrados correctamente.
+2026-12-13 18:01:10.128 [INF] Configurando la base de datos...
+2026-12-13 18:01:10.144 [INF] Bases de datos configuradas correctamente.
+2026-12-13 18:01:10.154 [INF] Configurando la conexión a Redis...
+2026-12-13 18:01:10.273 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 18:01:10.274 [INF] Configurando servicios...
+2026-12-13 18:01:10.275 [INF] Servicios configurados correctamente.
+2026-12-13 18:01:10.275 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 18:01:10.276 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 18:01:11.659 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 18:01:25.661 [WRN] Failed to determine the https port for redirect.
+2026-12-13 18:01:25.748 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 18:01:25.980 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:01:25.988 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:01:25.993 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:01:26.003 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:01:26.408 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:01:26.409 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:01:26.412 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:01:26.414 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:01:26.903 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:01:26.905 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:01:26.908 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:01:26.910 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:01:27.062 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:01:27.063 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:01:27.249 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:01:27.251 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:01:32.674 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:01:32.675 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:01:32.678 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:01:32.680 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:02:06.202 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:02:06.203 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:02:06.206 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:02:06.208 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:02:06.403 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:02:06.403 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:02:06.407 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:02:06.409 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:02:06.767 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:02:06.768 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:02:06.770 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:02:06.772 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:02:06.869 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:02:06.871 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:02:06.996 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:02:06.998 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:02:12.430 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:02:12.431 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:02:12.433 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:02:12.434 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:04:07.536 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:04:07.555 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:04:07.558 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:04:07.560 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:04:07.765 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:04:07.766 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:04:07.768 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:04:07.769 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:04:08.190 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:04:08.191 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:04:08.193 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:04:08.195 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:04:08.298 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:04:08.300 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:04:08.510 [INF] [SERVICE-GETCATEGORYBYID] Categoría con ID aB3_xY7-kL9 recuperada correctamente.
+2026-12-13 18:04:08.522 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado correctamente.
+2026-12-13 18:04:08.657 [INF] [SERVICE-CREATE] Funko creado correctamente con ID 11.
+2026-12-13 18:04:08.664 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:04:08.665 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:04:08.666 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:04:08.668 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:04:08.966 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:04:08.967 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:04:08.970 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:04:08.973 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:07:55.556 [INF] Registrando repositorios...
+2026-12-13 18:07:55.586 [INF] Repositorios registrados correctamente.
+2026-12-13 18:07:55.591 [INF] Configurando la base de datos...
+2026-12-13 18:07:55.604 [INF] Bases de datos configuradas correctamente.
+2026-12-13 18:07:55.616 [INF] Configurando la conexión a Redis...
+2026-12-13 18:07:55.726 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 18:07:55.727 [INF] Configurando servicios...
+2026-12-13 18:07:55.727 [INF] Servicios configurados correctamente.
+2026-12-13 18:07:55.728 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 18:07:55.729 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 18:07:57.200 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 18:08:16.080 [WRN] Failed to determine the https port for redirect.
+2026-12-13 18:08:16.161 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 18:08:16.459 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:08:16.470 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:08:16.475 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:08:16.485 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:08:16.926 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:08:16.928 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:08:16.930 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:08:16.932 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:08:17.480 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:08:17.481 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:08:17.484 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:08:17.485 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:08:17.618 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:08:17.622 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:08:23.322 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:08:23.323 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:08:23.326 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:08:23.329 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:08:51.014 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:08:51.015 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:08:51.017 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:08:51.019 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:13:06.408 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:13:06.409 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:13:06.411 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:13:06.412 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:13:09.400 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 18:13:09.403 [INF] [SERVICE-GET] Funko con ID 11 recuperado correctamente.
+2026-12-13 18:13:09.406 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:13:09.409 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:13:12.412 [INF] [SERVICE-DELETE] Funko con ID 11 eliminado correctamente.
+2026-12-13 18:13:12.424 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:13:12.426 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:13:12.429 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:13:12.432 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:19:24.495 [INF] Registrando repositorios...
+2026-12-13 18:19:24.530 [INF] Repositorios registrados correctamente.
+2026-12-13 18:19:24.534 [INF] Configurando la base de datos...
+2026-12-13 18:19:24.548 [INF] Bases de datos configuradas correctamente.
+2026-12-13 18:19:24.561 [INF] Configurando la conexión a Redis...
+2026-12-13 18:19:24.717 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 18:19:24.718 [INF] Configurando servicios...
+2026-12-13 18:19:24.719 [INF] Servicios configurados correctamente.
+2026-12-13 18:19:24.720 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 18:19:24.720 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 18:19:26.221 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 18:19:56.228 [WRN] Failed to determine the https port for redirect.
+2026-12-13 18:19:56.350 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 18:19:56.607 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:19:56.618 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:19:56.621 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:19:56.631 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:19:59.682 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:19:59.684 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:19:59.686 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:19:59.688 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:20:00.178 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:20:00.179 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:20:00.182 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:20:00.184 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:20:00.303 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:20:00.305 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:20:00.602 [INF] [SERVICE-GETCATEGORYBYID] Categoría con ID aB3_xY7-kL9 recuperada correctamente.
+2026-12-13 18:20:00.619 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado correctamente.
+2026-12-13 18:20:00.787 [INF] [SERVICE-CREATE] Funko creado correctamente con ID 12.
+2026-12-13 18:20:00.796 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:20:00.798 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:20:00.801 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:20:00.803 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:20:01.128 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:20:01.129 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:20:01.134 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:20:01.136 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:24:58.113 [INF] Registrando repositorios...
+2026-12-13 18:24:58.148 [INF] Repositorios registrados correctamente.
+2026-12-13 18:24:58.151 [INF] Configurando la base de datos...
+2026-12-13 18:24:58.166 [INF] Bases de datos configuradas correctamente.
+2026-12-13 18:24:58.177 [INF] Configurando la conexión a Redis...
+2026-12-13 18:24:58.288 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 18:24:58.289 [INF] Configurando servicios...
+2026-12-13 18:24:58.289 [INF] Servicios configurados correctamente.
+2026-12-13 18:24:58.290 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 18:24:58.290 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 18:24:59.778 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 18:25:11.056 [WRN] Failed to determine the https port for redirect.
+2026-12-13 18:25:11.163 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 18:25:11.416 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:25:11.425 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:25:11.430 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:25:11.440 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:25:11.808 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:25:11.809 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:25:11.812 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:25:11.814 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:25:12.305 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:25:12.306 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:25:12.309 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:25:12.310 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:25:12.438 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:25:12.441 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:25:18.093 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:25:18.094 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:25:18.098 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:25:18.100 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:25:57.998 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:25:57.999 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:25:58.002 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:25:58.004 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:25:59.588 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 18:25:59.590 [INF] [SERVICE-GET] Funko con ID 12 recuperado correctamente.
+2026-12-13 18:25:59.593 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:25:59.598 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:03.746 [INF] [SERVICE-DELETE] Funko con ID 12 eliminado correctamente.
+2026-12-13 18:26:03.756 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:03.758 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:26:03.760 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:03.761 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:26:09.380 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:09.382 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:26:09.385 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:09.387 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:26:09.616 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:09.617 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:26:09.619 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:09.621 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:26:09.959 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:09.960 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:26:09.962 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:09.963 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:26:10.039 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:26:10.041 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:15.579 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:15.580 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:26:15.582 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:15.583 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:26:19.989 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:19.991 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:26:19.993 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:19.995 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:26:20.843 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:20.844 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:26:20.846 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:20.849 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:26:21.616 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:21.618 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:26:21.621 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:26:21.623 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:27:47.635 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:27:47.636 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:27:47.639 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:27:47.640 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:27:47.845 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:27:47.846 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:27:47.848 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:27:47.850 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:27:48.191 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:27:48.192 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:27:48.194 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:27:48.196 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:27:48.269 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:27:48.270 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:27:53.785 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:27:53.786 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:27:53.787 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:27:53.789 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:27:59.311 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:27:59.313 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:27:59.318 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:27:59.320 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:28:00.492 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:00.493 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:28:00.495 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:00.497 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:28:01.110 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:01.111 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:28:01.114 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:01.116 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:28:08.359 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:08.360 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:28:08.363 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:08.365 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:28:33.525 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:33.526 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:28:33.530 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:33.532 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:28:34.262 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:34.263 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:28:34.265 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:34.267 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:28:34.655 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:34.656 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:28:34.658 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:34.660 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:28:34.986 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:34.987 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:28:34.989 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:34.991 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:28:35.244 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:35.245 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:28:35.248 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:35.249 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:28:35.487 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:35.489 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:28:35.491 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:35.492 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:28:35.771 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:35.772 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:28:35.774 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:35.776 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:28:36.043 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:36.044 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:28:36.047 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:36.049 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:28:36.237 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:36.238 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:28:36.240 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:36.242 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:28:36.658 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:36.659 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:28:36.660 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:36.662 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:28:36.819 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:36.820 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:28:36.822 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:36.824 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:28:36.988 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:36.989 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:28:36.991 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:36.992 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:28:37.175 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:37.177 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:28:37.179 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:28:37.180 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:29:49.563 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:29:49.585 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:29:49.587 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:29:49.589 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:29:49.780 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:29:49.780 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:29:49.782 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:29:49.783 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:29:50.115 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:29:50.116 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-13 18:29:50.117 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:29:50.118 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:29:50.198 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:29:50.200 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:29:50.313 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 18:29:50.319 [INF] [SERVICE-GETCATEGORY] Categoria con ID aB3_xY7-kL9 recuperado desde la caché.
+2026-12-13 18:29:50.360 [INF] [SERVICE-CREATE] Funko creado correctamente con ID 13.
+2026-12-13 18:29:50.366 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:29:50.367 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:29:50.369 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:29:50.371 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:29:50.665 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:29:50.666 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:29:50.667 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:29:50.669 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:32:54.755 [INF] Registrando repositorios...
+2026-12-13 18:32:54.788 [INF] Repositorios registrados correctamente.
+2026-12-13 18:32:54.791 [INF] Configurando la base de datos...
+2026-12-13 18:32:54.805 [INF] Bases de datos configuradas correctamente.
+2026-12-13 18:32:54.818 [INF] Configurando la conexión a Redis...
+2026-12-13 18:32:54.934 [INF] Conexión a Redis configurada correctamente.
+2026-12-13 18:32:54.935 [INF] Configurando servicios...
+2026-12-13 18:32:54.936 [INF] Servicios configurados correctamente.
+2026-12-13 18:32:54.936 [INF] Configurando el almacenamiento de archivos...
+2026-12-13 18:32:54.937 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-13 18:32:56.487 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-13 18:33:03.394 [WRN] Failed to determine the https port for redirect.
+2026-12-13 18:33:03.465 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-13 18:33:03.697 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:33:03.705 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:33:03.709 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:33:03.719 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:33:04.387 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:33:04.388 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:33:04.390 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:33:04.392 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:33:04.867 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:33:04.868 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-13 18:33:04.870 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:33:04.872 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:33:04.988 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:33:04.990 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:33:05.221 [INF] [SERVICE-GETCATEGORYBYID] Categoría con ID aB3_xY7-kL9 recuperada correctamente.
+2026-12-13 18:33:05.231 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado correctamente.
+2026-12-13 18:33:05.453 [INF] [SERVICE-CREATE] Funko creado correctamente con ID 14.
+2026-12-13 18:33:05.467 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:33:05.468 [INF] [SERVICE-GETALL] Se recuperaron 12 Funkos.
+2026-12-13 18:33:05.473 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:33:05.476 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:33:05.833 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:33:05.834 [INF] [SERVICE-GETALL] Se recuperaron 12 Funkos.
+2026-12-13 18:33:05.837 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:33:05.839 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:35:48.740 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:35:48.765 [INF] [SERVICE-GETALL] Se recuperaron 12 Funkos.
+2026-12-13 18:35:48.768 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:35:48.771 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:35:49.140 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:35:49.141 [INF] [SERVICE-GETALL] Se recuperaron 12 Funkos.
+2026-12-13 18:35:49.144 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:35:49.147 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:35:49.522 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:35:49.523 [INF] [SERVICE-GETALL] Se recuperaron 12 Funkos.
+2026-12-13 18:35:49.525 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:35:49.527 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:35:49.619 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:35:49.621 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:35:49.737 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 18:35:49.738 [INF] [SERVICE-GETCATEGORY] Categoria con ID aB3_xY7-kL9 recuperado desde la caché.
+2026-12-13 18:35:49.745 [INF] [SERVICE-CREATE] Funko creado correctamente con ID 15.
+2026-12-13 18:35:49.752 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:35:49.754 [INF] [SERVICE-GETALL] Se recuperaron 13 Funkos.
+2026-12-13 18:35:49.756 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:35:49.759 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:35:50.068 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:35:50.069 [INF] [SERVICE-GETALL] Se recuperaron 13 Funkos.
+2026-12-13 18:35:50.071 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:35:50.072 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:35:50.389 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:35:50.389 [INF] [SERVICE-GETALL] Se recuperaron 13 Funkos.
+2026-12-13 18:35:50.392 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:35:50.394 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:35:50.513 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 18:35:50.516 [INF] [SERVICE-GET] Funko con ID 15 recuperado correctamente.
+2026-12-13 18:35:50.519 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:35:50.522 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:36:07.999 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 18:36:08.002 [INF] [SERVICE-GET] Funko con ID 6 recuperado correctamente.
+2026-12-13 18:36:08.005 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:36:08.024 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:36:15.062 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:36:15.063 [INF] [SERVICE-GETALL] Se recuperaron 13 Funkos.
+2026-12-13 18:36:15.065 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-13 18:36:15.066 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:36:16.983 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-13 18:36:16.983 [INF] [SERVICE-GET] Funko con ID 14 recuperado correctamente.
+2026-12-13 18:36:16.985 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-13 18:36:16.988 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.

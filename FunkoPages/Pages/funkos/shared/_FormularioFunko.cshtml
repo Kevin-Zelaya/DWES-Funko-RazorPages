@@ -1,34 +1,36 @@
 ﻿
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResources> localizer
 @model FunkoViewModel
 
 <div class="col-md-6">
-    <label asp-for="Name" class="form-label"></label>
-    <input asp-for="Name" class="form-control" placeholder="Ej: Kenro" data-testid="nombre">
+    <label asp-for="Name" class="form-label">@localizer["labelnombrefunko"]</label>
+    <input data-testid="crear-nombre" asp-for="Name" class="form-control" placeholder="@localizer["placeholdernombrefunko"]" data-testid="nombre">
     <span asp-validation-for="Name" class="text-danger" data-testid="error-nombre"></span>
 </div>
 
 <div class="col-md-6">
-    <label asp-for="Franchise" class="form-label"></label>
-    <input asp-for="Franchise" class="form-control" placeholder="Ej: Marvel Comics" data-testid="franquicia">
+    <label asp-for="Franchise" class="form-label">@localizer["labelfranquiciafunko"]</label>
+    <input data-testid="crear-franquicia" asp-for="Franchise" class="form-control" placeholder="@localizer["placeholderfranquiciafunko"]" data-testid="franquicia">
     <span asp-validation-for="Franchise" class="text-danger" data-testid="error-franquicia"></span>
 </div>
 
 <div class="col-md-6">
-    <label asp-for="Number" class="form-label"></label>
-    <input asp-for="Number" type="number" class="form-control" min="1" data-testid="numero">
+    <label asp-for="Number" class="form-label">@localizer["labelnumerofunko"]</label>
+    <input data-testid="crear-numero" asp-for="Number" type="number" class="form-control" min="1" data-testid="numero">
     <span asp-validation-for="Number" class="text-danger" data-testid="error-numero"></span>
 </div>
 
 <div class="col-md-6">
-    <label asp-for="Price" class="form-label"></label>
-    <input asp-for="Price" type="number" class="form-control" min="0.01" step="0.01" placeholder="0.00" data-testid="precio">
+    <label asp-for="Price" class="form-label">@localizer["labelpreciofunko"]</label>
+    <input data-testid="crear-precio" asp-for="Price" type="number" class="form-control" min="0.01" step="0.01" placeholder="@localizer["placeholderpreciofunko"]" data-testid="precio">
     <span asp-validation-for="Price" class="text-danger" data-testid="error-precio"></span>
 </div>
 
 <div class="col-md-6">
-    <label asp-for="CategoryId" class="form-label"></label>
-    <select asp-for="CategoryId" class="form-select" data-testid="categoria">
-        <option value="">-- categoría --</option>
+    <label asp-for="CategoryId" class="form-label">@localizer["labelcategoriafunko"]</label>
+    <select data-testid="crear-categoria" asp-for="CategoryId" class="form-select" data-testid="categoria">
+        <option value=""> -- @localizer["opcioncategorias"] -- </option>
         @foreach (var category in Model.Categories)
         {
             <option value="@category.Id">@category.Name</option>
@@ -38,9 +40,9 @@
 </div>
 
 <div class="col-md-6">
-    <label asp-for="SupplierId" class="form-label"></label>
-    <select asp-for="SupplierId" class="form-select" data-testid="proveedor">
-        <option value="">-- proveedor --</option>
+    <label asp-for="SupplierId" class="form-label">@localizer["labelproveedorfunko"]</label>
+    <select data-testid="crear-proveedor" asp-for="SupplierId" class="form-select" data-testid="proveedor">
+        <option value=""> -- @localizer["opcionproveedores"] -- </option>
         @foreach (var supplier in Model.Suppliers)
         {
             <option value="@supplier.Id">@supplier.Name</option>
@@ -52,15 +54,15 @@
 @if (!string.IsNullOrWhiteSpace(Model.ImageUrl))
 {
     <div class="col-12">
-        <label class="form-label">Imagen actual</label>
+        <label class="form-label">@localizer["imagenactual"]</label>
         <div>
-            <img src="@Model.ImageUrl" alt="Imagen del Funko" class="img-thumbnail" style="max-width: 180px;">
+            <img src="@Model.ImageUrl" alt="@localizer["altimagenfunko"]" class="img-thumbnail" style="max-width: 180px;">
         </div>
     </div>
 }
 
 <div class="col-12">
-    <label asp-for="ImageFile" class="form-label"></label>
+    <label asp-for="ImageFile" class="form-label">@localizer["labelimagenfunko"]</label>
     <input asp-for="ImageFile" type="file" class="form-control" accept=".jpg,.jpeg,.png,.webp" data-testid="imagen">
     <span asp-validation-for="ImageFile" class="text-danger" data-testid="error-imagen"></span>
 </div>

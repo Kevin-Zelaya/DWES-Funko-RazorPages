@@ -3,12 +3,12 @@ using System.ComponentModel.DataAnnotations;
 
 public class LoginInput
 {
-    [Required(ErrorMessage = "El correo es obligatorio")]
-    [EmailAddress(ErrorMessage = "Introduce un correo válido")]
+    [Required(ErrorMessage = "authemailobligatorioerror")]
+    [EmailAddress(ErrorMessage = "authemailerror")]
     [Display(Name = "Correo electrónico")]
     public string Email { get; set; } = string.Empty;
 
-    [Required(ErrorMessage = "La contraseña es obligatoria")]
+    [Required(ErrorMessage = "authcontrasenaerror")]
     [DataType(DataType.Password)]
     [Display(Name = "Contraseña")]
     public string Password { get; set; } = string.Empty;

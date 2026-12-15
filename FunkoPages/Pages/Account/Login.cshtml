@@ -1,7 +1,8 @@
-﻿
-@page
+﻿@page
+@using Microsoft.Extensions.Localization
 @model LoginModel
 
+@inject IStringLocalizer<SharedResources> localizer
 @{
     ViewData["Title"] = "Iniciar sesión";
 }
@@ -35,15 +36,9 @@
 
                         <!-- Correo electrónico -->
                         <div class="mb-3">
-                            <label asp-for="Input.Email"
-                                   class="form-label fw-semibold">
-                                Correo electrónico
-                            </label>
+                            <label asp-for="Input.Email" class="form-label fw-semibold">Correo electrónico</label>
 
-                            <input asp-for="Input.Email"
-                                   class="form-control form-control-lg"
-                                   placeholder="ejemplo@correo.com"
-                                   autocomplete="username" />
+                            <input asp-for="Input.Email" class="form-control form-control-lg" placeholder="ejemplo@correo.com" autocomplete="username" data-testid="campo-email"/>
 
                             <span asp-validation-for="Input.Email"
                                   class="text-danger small"></span>
@@ -57,40 +52,22 @@
                             </label>
 
                             <div class="input-group input-group-lg">
-                                <input asp-for="Input.Password"
-                                       type="password"
-                                       id="passwordInput"
-                                       class="form-control"
-                                       placeholder="Introduce tu contraseña"
-                                       autocomplete="current-password" />
-
-                                <button class="btn btn-outline-secondary"
-                                        type="button"
-                                        id="togglePassword"
-                                        aria-label="Mostrar contraseña">
+                                <input asp-for="Input.Password" type="password" id="passwordInput" class="form-control" placeholder="Introduce tu contraseña" autocomplete="current-password" data-testid="campo-password"/>
+                                <button class="btn btn-outline-secondary" type="button" id="togglePassword" aria-label="Mostrar contraseña">
                                     <i class="bi bi-password" id="passwordIcon">👁️</i>
                                 </button>
                             </div>
 
-                            <span asp-validation-for="Input.Password"
-                                  class="text-danger small"></span>
+                            <span asp-validation-for="Input.Password" class="text-danger small"></span>
                         </div>
 
                         <!-- Recordarme -->
-                        <div class="form-check mb-4">
-                            <input asp-for="Input.RememberMe"
-                                   class="form-check-input" />
-
-                            <label asp-for="Input.RememberMe"
-                                   class="form-check-label">
-                                Recordarme
-                            </label>
+                        <div class="form-check mb-4"><input asp-for="Input.RememberMe" class="form-check-input" />
+                            <label asp-for="Input.RememberMe" class="form-check-label">Recordarme</label>
                         </div>
-
                         <!-- Acciones -->
                         <div class="d-grid gap-3">
-
-                            <button type="submit"
+                            <button type="submit" data-testid="input-buttom"
                                     class="btn btn-primary btn-lg">
                                 <i class="bi bi-box-arrow-in-right me-2"></i>
                                 Iniciar sesión
