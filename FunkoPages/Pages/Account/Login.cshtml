@@ -4,7 +4,7 @@
 
 @inject IStringLocalizer<SharedResources> localizer
 @{
-    ViewData["Title"] = "Iniciar sesión";
+    ViewData["Title"] = @localizer["Ilogininiciarsesion"];
 }
 
 <div class="container py-5">
@@ -15,10 +15,10 @@
             <div class="text-center mb-4">
                 <i class="bi bi-person-circle display-1 text-primary"></i>
 
-                <h1 class="fw-bold mt-3">Bienvenido de nuevo</h1>
+                <h1 class="fw-bold mt-3">@localizer["loginbienvenida"]</h1>
 
                 <p class="text-secondary">
-                    Inicia sesión para acceder a tu cuenta.
+                    @localizer["logininiciosesionparaacceder"]
                 </p>
             </div>
 
@@ -36,9 +36,9 @@
 
                         <!-- Correo electrónico -->
                         <div class="mb-3">
-                            <label asp-for="Input.Email" class="form-label fw-semibold">Correo electrónico</label>
+                            <label asp-for="Input.Email" class="form-label fw-semibold">@localizer["logincorreo"]</label>
 
-                            <input asp-for="Input.Email" class="form-control form-control-lg" placeholder="ejemplo@correo.com" autocomplete="username" data-testid="campo-email"/>
+                            <input asp-for="Input.Email" class="form-control form-control-lg" placeholder="@localizer["loginejemplocorreo"]" autocomplete="username" data-testid="campo-email"/>
 
                             <span asp-validation-for="Input.Email"
                                   class="text-danger small"></span>
@@ -48,12 +48,12 @@
                         <div class="mb-3">
                             <label asp-for="Input.Password"
                                    class="form-label fw-semibold">
-                                Contraseña
+                                @localizer["logincontrasena"]
                             </label>
 
                             <div class="input-group input-group-lg">
-                                <input asp-for="Input.Password" type="password" id="passwordInput" class="form-control" placeholder="Introduce tu contraseña" autocomplete="current-password" data-testid="campo-password"/>
-                                <button class="btn btn-outline-secondary" type="button" id="togglePassword" aria-label="Mostrar contraseña">
+                                <input asp-for="Input.Password" type="password" id="passwordInput" class="form-control" placeholder="@localizer["loginintroducecontrasena"]" autocomplete="current-password" data-testid="campo-password"/>
+                                <button class="btn btn-outline-secondary" type="button" id="togglePassword" aria-label="@localizer["loginmostrarcontrasena"]">
                                     <i class="bi bi-password" id="passwordIcon">👁️</i>
                                 </button>
                             </div>
@@ -63,24 +63,24 @@
 
                         <!-- Recordarme -->
                         <div class="form-check mb-4"><input asp-for="Input.RememberMe" class="form-check-input" />
-                            <label asp-for="Input.RememberMe" class="form-check-label">Recordarme</label>
+                            <label asp-for="Input.RememberMe" class="form-check-label">@localizer["loginrecordame"]</label>
                         </div>
                         <!-- Acciones -->
                         <div class="d-grid gap-3">
                             <button type="submit" data-testid="input-buttom"
                                     class="btn btn-primary btn-lg">
                                 <i class="bi bi-box-arrow-in-right me-2"></i>
-                                Iniciar sesión
+                                @localizer["logininiciarsesion"]
                             </button>
 
                             <div class="text-center">
                                 <span class="text-secondary small">
-                                    ¿Todavía no tienes una cuenta?
+                                    @localizer["logintodavianohaycuenta"]
                                 </span>
 
                                 <a asp-page="/Account/Registro"
                                    class="text-decoration-none fw-semibold">
-                                    Crear cuenta
+                                    @localizer["logincrearcuenta"]
                                 </a>
                             </div>
 
@@ -92,7 +92,7 @@
 
             <p class="text-center text-secondary small mt-4">
                 <i class="bi bi-shield-lock me-1"></i>
-                Tu cuenta está protegida.
+                @localizer["logincuentaprotegida"]
             </p>
 
         </div>
@@ -117,7 +117,7 @@
 
             togglePassword.setAttribute(
                 "aria-label",
-                mostrar ? "Ocultar contraseña" : "Mostrar contraseña"
+                mostrar ? @localizer["loginocultarcontrasena"] : @localizer["loginmostrarcontrasena"]
             );
         });
     </script>
