@@ -1,19 +1,23 @@
-﻿@page "{id:long}"
+﻿
+@page "{id:long}"
 @model FunkoPages.Pages.funkos.DeleteModel
+
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResources> localizer
+
 @{
-    ViewData["Title"] = "Eliminar funko";
+    ViewData["Title"] = localizer["titulopaginaeliminarfunko"];
 }
 
 <div class="fluid-container">
     <!-- Header -->
     <header class="text-center py-4 mb-3">
         <h2 class="display-5 fw-semibold text-dark mb-0">
-            Eliminar Funko
+            @localizer["titulodeletefunko"]
         </h2>
     </header>
     <main class="col">
         <div asp-validation-summary="All" class="resumen-errores" data-testid="resumen-errores"></div>
-
 
         <form id="" class="row g-3 needs-validation" method="post" data-testid="formulario-crear">
 
@@ -21,8 +25,8 @@
             <input type="hidden" asp-for="Formulario.Id" />
             <input type="hidden" asp-for="Formulario.RowVersion" />
             <div class="acciones">
-                <button id="submit" type="submit" class="boton boton--principal" data-testid="boton-guardar">Eliminar</button>
-                <a class="enlace" asp-page="/Productos/Index">Volver al catálogo</a>
+                <button id="submit" type="submit" class="boton boton--principal" data-testid="boton-guardar">@localizer["botoneliminarfunko"]</button>
+                <a class="enlace" asp-page="/Productos/Index">@localizer["volvercatalogo"]</a>
             </div>
         </form>
 
@@ -30,7 +34,7 @@
     <script>
         var button = document.getElementById("submit")
         button.addEventListener("click", (event)=> {
-            if (!confirm("¿Deseas eliminar este Funko?")) {
+            if (!confirm("@localizer["confirmareliminarfunko"]")) {
                 event.preventDefault();
 
                 }

@@ -1,12 +1,16 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using Microsoft.AspNetCore.OutputCaching;
+using Microsoft.Extensions.Localization;
 
 namespace FunkoPages.Pages.funkos
-{
+{   
+    [OutputCache(PolicyName = "productos")]
     public class CatalogoModel(
         IFunkoService _service,
         ICategoryService _categoryService,
-        ISupplierService _supplierService
+        ISupplierService _supplierService,
+        ICartService _cartService
     ) : PageModel
     {
         [BindProperty(SupportsGet = true)]
@@ -26,7 +30,6 @@ namespace FunkoPages.Pages.funkos
             var sresponse = _supplierService.GetAllSuppliersAsync(); // de forma concurrente ;)
             await Task.WhenAll(response, sresponse);
             var cResponse = await _categoryService.GetAllCategoriesAsync();
-
             // Filtros
             var query = response.Result.Value.AsQueryable();
 
@@ -63,6 +66,33 @@ namespace FunkoPages.Pages.funkos
             Funkos = query.ToList();
             Categorias = cResponse.Value;
             Proveedores = sresponse.Result.Value;
+        }
+
+        public async Task<IActionResult> OnPostAddToCartAsync(long funkoId)
+        {
+            if (User.Identity?.IsAuthenticated != true || !User.IsInRole("user"))
+                return Forbid();
+
+            var response = await _service.GetFunkoByIdAsync(funkoId);
+
+
+            if (response.IsFailure)
+            {
+                TempData["Error"] = "No se ha encontrado el Funko.";
+                return RedirectToPage();
+            }
+
+            if (response.Value is null)
+            {
+                TempData["Error"] = "El Funko devuelto es null.";
+                return RedirectToPage();
+            }
+
+            var linea = _cartService.Add(response.Value);
+
+            TempData["Exito"] = $"Se ha añadido {linea.Nombre} al carrito.";
+
+            return RedirectToPage();
         }
 
     }

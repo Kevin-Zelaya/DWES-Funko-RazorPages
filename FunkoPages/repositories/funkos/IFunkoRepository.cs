@@ -90,27 +90,44 @@ public interface IFunkoRepository
     /// <param name="ct">Token de cancelación</param>
     /// <returns>Funko actualizado</returns>
     public Task<bool> UpdateImageFromFunkoAsync(long id, string image, CancellationToken ct = default);
-    /// <summary>
-    /// Actualizacion parcial, solo
-    /// precio
+   /// <summary>
+    /// Actualizar el precio de un Funko a partir de su id.
     /// </summary>
-    /// <param name="id">Id del funko a actualizar</param>
-    /// <param name="SupplierId">Id del proveedor</param>
-    /// <param name="ct">Token de cancelación</param>
-    /// <returns>Funko actualizado</returns>
+    /// <param name="id">Id del Funko a actualizar.</param>
+    /// <param name="request">Datos del nuevo precio.</param>
+    /// <param name="ct">Token de cancelación.</param>
+    /// <returns>True si se ha actualizado correctamente.</returns>
     public Task<bool> UpdatePriceFromFunkoAsync(long id, FunkoUpdatePriceRequestDto request, CancellationToken ct = default);
 
-    // =========================================================
-    // DELETE / RESTORE
-    // =========================================================
-    Task<bool> DeleteFunkoAsync(long id, CancellationToken ct);
     /// <summary>
-    /// Obtener todos los funkos, incluyen su categoria
-    /// no página
+    /// Eliminar un Funko a partir de su id.
     /// </summary>
-    /// <param name="ct">token de cancelación</param>
-    /// <returns> Lista sin filtrar de funkos </returns>
+    /// <param name="id">Id del Funko a eliminar.</param>
+    /// <param name="ct">Token de cancelación.</param>
+    /// <returns>True si se ha eliminado correctamente.</returns>
+    Task<bool> DeleteFunkoAsync(long id, CancellationToken ct);
+
+    /// <summary>
+    /// Restaurar un Funko eliminado a partir de su id.
+    /// </summary>
+    /// <param name="id">Id del Funko a restaurar.</param>
+    /// <param name="ct">Token de cancelación.</param>
+    /// <returns>Funko restaurado.</returns>
     Task<Funko?> RestoreFunkoAsync(long id, CancellationToken ct);
 
+    /// <summary>
+    /// Actualizar completamente un Funko a partir de su id.
+    /// </summary>
+    /// <param name="id">Id del Funko a actualizar.</param>
+    /// <param name="funko">Datos del Funko.</param>
+    /// <param name="ct">Token de cancelación.</param>
+    /// <returns>Funko actualizado.</returns>
     Task<Funko?> UpdateFunkoCompleteAsync(long id, FunkoUpdateCompleteRequestDto funko, CancellationToken ct = default);
+
+    /// <summary>
+    /// Incrementar el contador de visitas de un Funko a partir de su id.
+    /// </summary>
+    /// <param name="id">Id del Funko.</param>
+    /// <returns>Task que representa la operación asíncrona.</returns>
+    Task IncrementarVisitasAsync(long id);
 }

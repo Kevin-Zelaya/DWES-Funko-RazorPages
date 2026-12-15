@@ -1,10 +1,12 @@
+
+using Microsoft.EntityFrameworkCore;
 using MongoDB.Driver;
 using Serilog;
 using StackExchange.Redis;
 
 public static class InitializationDb
 {
-    // Inicialización normal: conservar datos
+    // Inicialización normal: aplicar migraciones y conservar datos
     public static async Task InitializeDatabasesAsync(
         this WebApplication app)
     {
@@ -16,8 +18,8 @@ public static class InitializationDb
         var mongoContext = scope.ServiceProvider
             .GetRequiredService<AppDbMongoContext>();
 
-        // PostgreSQL
-        await context.Database.EnsureCreatedAsync();
+        // PostgreSQL: crear o actualizar el esquema mediante migraciones
+        await context.Database.MigrateAsync();
 
         // MongoDB
         await mongoContext.Database.EnsureCreatedAsync();
@@ -44,7 +46,7 @@ public static class InitializationDb
 
         // PostgreSQL
         await context.Database.EnsureDeletedAsync();
-        await context.Database.EnsureCreatedAsync();
+        await context.Database.MigrateAsync();
 
         Log.Information("[POSTGRES] Base de datos recreada.");
 
@@ -57,6 +59,6 @@ public static class InitializationDb
         // Redis
         await server.FlushAllDatabasesAsync();
 
-        Log.Information("[REDIS] Caché vaciada");
+        Log.Information("[REDIS] Caché vaciada.");
     }
 }

@@ -1,3 +1,4 @@
+
 using Serilog;
 using StackExchange.Redis;
 
@@ -5,20 +6,46 @@ public static class RedisConnectionConfig
 {
     public static IServiceCollection AddRedisConnection(
         this IServiceCollection services,
-        IConfiguration configuration
-    )
+        IConfiguration configuration)
     {
         Log.Information("Configurando la conexión a Redis...");
 
         var redisConfig = configuration
             .GetSection("Redis")
-            .Get<RedisConfig>();
+            .Get<RedisConfig>()
+            ?? throw new InvalidOperationException(
+                "No se ha encontrado la configuración de Redis.");
 
-        var options = ConfigurationOptions.Parse(
-            redisConfig!.ConnectionString
-        );
+        ConfigurationOptions options;
 
-        options.AllowAdmin = true;
+        if (redisConfig.ConnectionString.StartsWith(
+            "redis://", StringComparison.OrdinalIgnoreCase) ||
+            redisConfig.ConnectionString.StartsWith(
+            "rediss://", StringComparison.OrdinalIgnoreCase))
+        {
+            var uri = new Uri(redisConfig.ConnectionString);
+            var credentials = uri.UserInfo.Split(':', 2);
+
+            options = new ConfigurationOptions
+            {
+                Ssl = uri.Scheme == "rediss",
+                AbortOnConnectFail = false,
+                User = credentials.Length > 0
+                    ? Uri.UnescapeDataString(credentials[0])
+                    : null,
+                Password = credentials.Length > 1
+                    ? Uri.UnescapeDataString(credentials[1])
+                    : null
+            };
+
+            options.EndPoints.Add(uri.Host, uri.Port);
+        }
+        else
+        {
+            // Formato local: localhost:6379,abortConnect=false
+            options = ConfigurationOptions.Parse(
+                redisConfig.ConnectionString);
+        }
 
         var redis = ConnectionMultiplexer.Connect(options);
 
@@ -28,5 +55,4 @@ public static class RedisConnectionConfig
 
         return services;
     }
-    
 }

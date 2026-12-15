@@ -290,6 +290,16 @@ public class FunkoRepository(
         return response;
     }
 
+    public async Task IncrementarVisitasAsync(long id)
+    {
+        await _context.Funkos
+            .Where(f => f.Id == id)
+            .ExecuteUpdateAsync(setters =>
+                setters.SetProperty(
+                    f => f.VisitsNumber,
+                    f => f.VisitsNumber + 1
+                ));
+    }
     
     // =========================================================
     // DELETE / RESTORE

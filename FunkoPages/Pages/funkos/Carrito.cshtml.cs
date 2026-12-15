@@ -5,6 +5,7 @@ namespace FunkoPages.Pages.funkos
 {
     public class CarritoModel(ICartService carrito, IFunkoService servicio) : PageModel
     {
+        
         /// <summary>Líneas que hay ahora en la sesión.</summary>
         public IReadOnlyList<CartLine> Lineas { get; private set; } = [];
 
@@ -26,7 +27,7 @@ namespace FunkoPages.Pages.funkos
             if (funko.IsFailure)
             {
                 TempData["Error"] = funko.Error;
-                return RedirectToPage("/Productos/Index");
+                return RedirectToPage("/funkos/catalogo");
             }
 
             var linea = carrito.Add(funko.Value);
@@ -39,9 +40,13 @@ namespace FunkoPages.Pages.funkos
         /// </summary>
         /// <param name="id">Identificador del producto que se quita.</param>
         /// <returns>Redirect al carrito con el aviso en TempData.</returns>
-        public IActionResult OnPostQuitarAsync(long id)
+        public IActionResult OnPostQuitar(long id)
         {
+            Console.WriteLine($"ID recibido: {id}");
+
             var quitada = carrito.Remove(id);
+
+            Console.WriteLine($"¿Se ha eliminado?: {quitada}");
 
             TempData[quitada ? "Exito" : "Error"] = quitada
                 ? "Producto retirado del carrito"

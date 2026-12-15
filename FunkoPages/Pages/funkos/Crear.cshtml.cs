@@ -1,9 +1,11 @@
 using FluentValidation;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
 namespace FunkoPages.Pages.funkos
 {
+    [Authorize(Roles = "admin")]
     public class CrearModel(
         IFunkoService _funkoService,
         ISupplierService _supplierService,
@@ -32,10 +34,6 @@ namespace FunkoPages.Pages.funkos
         public async Task<IActionResult> OnPostAsync()
         {
             var resultado = await validador.ValidateAsync(Formulario);
-            foreach (var error in resultado.Errors)
-            {
-                ModelState.AddModelError(error.PropertyName, error.ErrorMessage);
-            }
 
             if (!ModelState.IsValid)
             {

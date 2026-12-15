@@ -227,22 +227,21 @@ public abstract class PosgreContextConfiguration
                     Id = "D1sN3y-5QwZ", // para crear desde consulta más rapido
                     Name = "DC Comics",
                     Description = "Figuras Funko de héroes y villanos de DC Comics."
-                },
-                new Category
+                },new Category
                 {
-                    Id = YoutubeIdValueGenerator.GenerateId(),
+                    Id = "D1sN3y-5QwX",
                     Name = "Disney",
                     Description = "Figuras Funko de personajes clásicos y modernos de Disney."
                 },
                 new Category
                 {
-                    Id = YoutubeIdValueGenerator.GenerateId(),
+                    Id = "V1d30G-8KpZ",
                     Name = "Videojuegos",
                     Description = "Figuras Funko de personajes del mundo de los videojuegos."
                 },
                 new Category
                 {
-                    Id = YoutubeIdValueGenerator.GenerateId(),
+                    Id = "P3l1C-7QwZ",
                     Name = "Películas y series",
                     Description = "Figuras Funko de películas y series de televisión."
                 }

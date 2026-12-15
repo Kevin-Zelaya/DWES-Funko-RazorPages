@@ -1,5 +1,7 @@
 ﻿@page "~/"
+@using Microsoft.Extensions.Localization
 @model FunkoPages.Pages.funkos.CatalogoModel
+@inject IStringLocalizer<SharedResources> localizer
 @{
 
 }
@@ -7,8 +9,8 @@
 <div class="fluid-container">
     <!-- Header -->
     <header class="text-center py-4 mb-3">
-        <h2 class="display-5 fw-semibold text-dark mb-0">
-            Crear Funko
+        <h2 class="display-5 fw-semibold text-dark mb-0" data-testid="catalogo-titulo">
+            Catálogo
         </h2>
     </header>
     <!-- Cuerpo de la página -->
@@ -24,7 +26,7 @@
             </div>
             <fieldset class="form-floating col-md-3 col-xl-2">
                 <select class="form-select" id="categoriasselect" asp-for="categoriaId">
-                    <option value="">-- Categoría --</option>
+                    <option value="">-- @localizer["categoriafiltro"] --</option>
                     @{
                         foreach(var categoria in Model.Categorias)
                         {
@@ -37,7 +39,7 @@
             </fieldset>
             <fieldset class="form-floating col-md-3 col-xl-2">
                 <select class="form-select" id="proveedoresselect" asp-for="proveedorId">
-                    <option value="">-- Proveedor --</option>
+                    <option value="">-- @localizer["proveedorfiltro"] --</option>
                     @{
                         foreach(var proveedor in Model.Proveedores)
                         {
@@ -50,34 +52,56 @@
             </fieldset>
             <fieldset class="form-floating col-md-3 col-xl-2">
                 <select class="form-select" id="proveedoresselect" asp-for="ordenar">
-                    <option value="">-- Ordenar por --</option>
-                    <option value="Nombre">Nombre</option>
-                    <option value="Precio">Precio</option>
+                    <option value="">-- @localizer["ordenarfiltro"] --</option>
+                    <option value="Nombre">@localizer["nombreordenarfiltro"]</option>
+                    <option value="Precio">@localizer["precioordenarfiltro"]</option>
                 </select>
             </fieldset>
             <div class="col-md-1 d-flex ">
                 <button type="submit" class="btn btn-primary">
-                    Buscar
+                @localizer["buscarfiltro"]
                 </button>
             </div>
         </form>
 
         <!-- === Lista de funkos === -->
-         <a asp-page="/funkos/Crear"
-                class="btn btn-primary btn-lg shadow position-fixed bottom-0 end-0 m-4 d-flex justify-content-center align-items-center fs-3"
+         @if (User.IsInRole("admin"))
+{
+            <a asp-page="/funkos/Crear" data-testid="crear-enlace"
+                class="btn btn-primary btn-lg shadow position-fixed bottom-0 end-0 m-4
+                        d-flex justify-content-center align-items-center fs-3"
                 style="z-index: 1030; width: 55px; height: 55px; border-radius: 50%;"
                 aria-label="Crear Funko">
                     +
             </a>
+        }
         <div class="row p-4 g-3">
            
-            @if(Model.Funkos.Count == 0){
-                <h1>No hay funkos disponibles</h1>
-            }
+            @if (Model.Funkos.Count == 0)
+                {
+                    <div class="col-12" data-testid="no-funkos-modal">
+                        <div class="text-center py-5 my-4 bg-light rounded-4 shadow-sm">
+                            <i class="bi bi-search display-3 text-secondary mb-3"></i>
+
+                            <h3 class="fw-semibold text-dark">
+                                @localizer["titulonofunkoscatalogo"]
+                            </h3>
+
+                            <p class="text-muted mb-4">
+                                @localizer["descripcionnofunkoscatalogo"]
+                            </p>
+
+                            <a asp-page="./Catalogo" class="btn btn-primary px-4">
+                                <i class="bi bi-arrow-counterclockwise"></i>
+                                @localizer["botonnofunkoscatalogo"]
+                            </a>
+                        </div>
+                    </div>
+                }
             else{
                 foreach(var funko in Model.Funkos)
                 {
-                    <div class="col-12 col-md-4 col-lg-3">
+                    <div class="col-12 col-md-4 col-lg-3" data-testid="funko-@funko.Name">
                         <div class="card shadow">
                             <img src="http://localhost:5135@(funko.Image)" class="card-img-top w-100 h-100" alt="Product Image" style="max-height: 200px;">
                             <div class="card-body">
@@ -90,13 +114,46 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="card-footer d-flex justify-content-between bg-light">
-                                <button asp-page="/" asp-route-id="@funko.Id" class="btn btn-warning btn-sm">
-                                    <a asp-page="/funkos/Update" asp-route-id="@funko.Id">Editar</a>
-                                </button>
-                                <button class="btn text-bg-danger btn-sm">
-                                    <a asp-page="/funkos/Delete" asp-route-id="@funko.Id">Eliminar</a>
-                                </button>
+                            <div class="card-footer d-flex justify-content-between align-items-center bg-light">
+                                <a asp-page="/funkos/Details"
+                                asp-route-id="@funko.Id"
+                                class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-eye"></i> @localizer["detallesfunkocard"]
+                                </a>
+
+                                @if (User.IsInRole("admin"))
+                                {
+                                    <div class="d-flex gap-2">
+                                        <a asp-page="/funkos/Update"
+                                        asp-route-id="@funko.Id"
+                                        class="btn btn-warning btn-sm">
+                                            Editar
+                                        </a>
+
+                                        <a asp-page="/funkos/Delete"
+                                        asp-route-id="@funko.Id"
+                                        class="btn btn-danger btn-sm"
+                                        data-testid="eliminar-button">
+                                            Eliminar
+                                        </a>
+                                    </div>
+                                }
+                                else if (User.IsInRole("user"))
+                                {
+                                    <form method="post" asp-page-handler="AddToCart">
+                                        <input type="hidden" name="funkoId" value="@funko.Id" />
+
+                                        <button type="submit" class="btn btn-primary btn-sm">
+                                            <i class="bi bi-cart-plus"></i> @localizer["añadirfunkocard"]
+                                        </button>
+                                    </form>
+                                }
+                                else
+                                {
+                                    <a asp-page="/Account/Login" class="btn btn-primary btn-sm">
+                                        <i class="bi bi-box-arrow-in-right"></i> @localizer["comprarfunkocard"]
+                                    </a>
+                                }
                             </div>
                         </div>
                     </div>
