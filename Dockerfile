@@ -1,19 +1,26 @@
+
+# ===== BUILD =====
 FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 WORKDIR /src
 
-COPY FunkoApi/MinimalApi.csproj FunkoApi/
-RUN dotnet restore FunkoApi/MinimalApi.csproj
+COPY FunkoPages/FunkoPages.csproj FunkoPages/
+RUN dotnet restore FunkoPages/FunkoPages.csproj
 
 COPY . .
-RUN dotnet publish FunkoApi -c Release -o /app/publish
+RUN dotnet publish FunkoPages/FunkoPages.csproj \
+    -c Release \
+    -o /app/publish \
+    --no-restore
 
+# ===== RUNTIME =====
 FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
 WORKDIR /app
-EXPOSE 8080
 
 COPY --from=build /app/publish .
 
-ENV ASPNETCORE_URLS=http://+:8080
+ENV ASPNETCORE_URLS=http://+:5135
 ENV ASPNETCORE_ENVIRONMENT=Production
 
-ENTRYPOINT ["dotnet", "MinimalApi.dll"]
+EXPOSE 5135
+
+ENTRYPOINT ["dotnet", "FunkoPages.dll"]
