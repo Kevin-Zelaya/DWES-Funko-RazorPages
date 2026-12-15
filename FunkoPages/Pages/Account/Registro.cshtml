@@ -68,7 +68,7 @@
                                         type="button"
                                         id="togglePassword"
                                         aria-label="Mostrar contraseña">
-                                    <i class="bi bi-eye" id="passwordIcon">👁️</i>
+                                    <i class="bi bi-eye" id="passwordIcon"></i>
                                 </button>
                             </div>
 
@@ -95,8 +95,7 @@
                                         type="button"
                                         id="toggleConfirmPassword"
                                         aria-label="Mostrar confirmación">
-                                    <i class="bi bi-eye"
-                                       id="confirmPasswordIcon">👁️</i>
+                                    <i class="bi bi-eye" id="confirmPasswordIcon"></i>
                                 </button>
                             </div>
 
@@ -151,14 +150,17 @@
             button.addEventListener("click", () => {
                 const mostrar = input.type === "password";
 
+                // Cambiar visibilidad
                 input.type = mostrar ? "text" : "password";
 
-                icon.classList.toggle("bi-eye", !mostrar);
-                icon.classList.toggle("bi-eye-slash", mostrar);
+                // Cambiar icono
+                icon.classList.toggle("bi-eye", mostrar);
+                icon.classList.toggle("bi-eye-slash", !mostrar);
 
+                // Cambiar etiqueta accesible
                 button.setAttribute(
                     "aria-label",
-                    mostrar ? @localizer["loginocultarcontrasena"] : @localizer["loginmostrarcontrasena"]
+                    mostrar ? "Ocultar contraseña" : "Mostrar contraseña"
                 );
             });
         }
