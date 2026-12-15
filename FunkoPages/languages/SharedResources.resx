@@ -405,4 +405,104 @@
     <value>Crear cuenta</value>
     <comment/>
   </data>
+  <data name="loginbienvenida" xml:space="preserve">
+    <value>Bienvenido de nuevo</value>
+    <comment/>
+  </data>
+  <data name="logininiciosesionparaacceder" xml:space="preserve">
+    <value>Iniciar sesion para acceder a tu cuenta</value>
+    <comment/>
+  </data>
+  <data name="logincorreo" xml:space="preserve">
+    <value>Correo electrónico</value>
+    <comment/>
+  </data>
+  <data name="loginejemplocorreo" xml:space="preserve">
+    <value>ejemplo@correo.com</value>
+    <comment/>
+  </data>
+  <data name="logincontrasena" xml:space="preserve">
+    <value>Contraseña</value>
+    <comment/>
+  </data>
+  <data name="loginintroducecontrasena" xml:space="preserve">
+    <value>Introduce tu contraseña</value>
+    <comment/>
+  </data>
+  <data name="loginmostrarcontrasena" xml:space="preserve">
+    <value>Mostrar contraseña</value>
+    <comment/>
+  </data>
+  <data name="loginrecordame" xml:space="preserve">
+    <value>Recordame</value>
+    <comment/>
+  </data>
+  <data name="logintodavianohaycuenta" xml:space="preserve">
+    <value>¿Todavía no tienes cuenta?</value>
+    <comment/>
+  </data>
+  <data name="logincrearcuenta" xml:space="preserve">
+    <value>Crear cuenta</value>
+    <comment/>
+  </data>
+  <data name="logincuentaprotegida" xml:space="preserve">
+    <value>Tu cuenta está protegida </value>
+    <comment/>
+  </data>
+  <data name="loginocultarcontrasena" xml:space="preserve">
+    <value>Ocultar contraseña</value>
+    <comment/>
+  </data>
+  <data name="logininiciarsesion" xml:space="preserve">
+    <value>Iniciar sesion</value>
+    <comment/>
+  </data>
+  <data name="logininiciosesion" xml:space="preserve">
+    <value>Iniciar sesión</value>
+    <comment/>
+  </data>
+  <data name="registerregistrateparadisfrutar" xml:space="preserve">
+    <value>Regístrate para disfrutar de FunkoPages</value>
+    <comment/>
+  </data>
+  <data name="registercorreo" xml:space="preserve">
+    <value>Correo electrónico</value>
+    <comment/>
+  </data>
+  <data name="registercontrasena" xml:space="preserve">
+    <value>Contraseña</value>
+    <comment/>
+  </data>
+  <data name="registercrearcontasena" xml:space="preserve">
+    <value>Crea una contraseña</value>
+    <comment/>
+  </data>
+  <data name="registerconfirmarcontrasena" xml:space="preserve">
+    <value>Confirmar contraseña</value>
+    <comment/>
+  </data>
+  <data name="registerrepitecontrasena" xml:space="preserve">
+    <value>Repite tu contraseña</value>
+    <comment/>
+  </data>
+  <data name="registercrearcuenta" xml:space="preserve">
+    <value>Crear cuenta</value>
+    <comment/>
+  </data>
+  <data name="registeryatienescuenta" xml:space="preserve">
+    <value>¿Ya tienes una cuenta?</value>
+    <comment/>
+  </data>
+  <data name="registeriniciarsesion" xml:space="preserve">
+    <value>Iniciar sesión</value>
+    <comment/>
+  </data>
+  <data name="registerdatosprotegidos" xml:space="preserve">
+    <value>Tus datos están protegidos.</value>
+    <comment/>
+  </data>
+  <data name="homecatalogo" xml:space="preserve">
+    <value>Catálogo</value>
+    <comment/>
+  </data>
 </root>
