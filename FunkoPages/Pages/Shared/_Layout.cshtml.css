@@ -46,3 +46,24 @@ button.accept-policy {
   white-space: nowrap;
   line-height: 60px;
 }
+
+.selector-idioma {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.selector-idioma .chiquito {
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+.selector-idioma .dropdown-toggle {
+    font-size: 1rem;
+}
+
+.selector-idioma .dropdown-menu {
+    min-width: 140px;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}

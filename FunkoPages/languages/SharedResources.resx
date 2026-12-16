@@ -505,4 +505,8 @@
     <value>Catálogo</value>
     <comment/>
   </data>
+  <data name="botonidioma" xml:space="preserve">
+    <value>Idioma</value>
+    <comment/>
+  </data>
 </root>

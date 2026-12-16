@@ -460,4 +460,8 @@
     <value>Katalog</value>
     <comment/>
   </data>
+  <data name="botonidioma" xml:space="preserve">
+    <value>Sprache</value>
+    <comment/>
+  </data>
 </root>
