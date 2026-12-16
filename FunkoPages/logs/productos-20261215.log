@@ -1127,3 +1127,182 @@ ORDER BY "MigrationId";
 2026-12-15 13:48:26.273 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
 2026-12-15 13:48:26.297 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
 2026-12-15 13:48:26.343 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:45:06.676 [INF] Registrando repositorios...
+2026-12-15 15:45:06.717 [INF] Repositorios registrados correctamente.
+2026-12-15 15:45:06.732 [INF] Configurando la base de datos...
+2026-12-15 15:45:06.749 [INF] Bases de datos configuradas correctamente.
+2026-12-15 15:45:06.786 [INF] Configurando la conexión a Redis...
+2026-12-15 15:45:15.004 [INF] Conexión a Redis configurada correctamente.
+2026-12-15 15:45:15.007 [INF] Configurando servicios...
+2026-12-15 15:45:15.008 [INF] Servicios configurados correctamente.
+2026-12-15 15:45:15.009 [INF] Configurando el almacenamiento de archivos...
+2026-12-15 15:45:15.011 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-15 15:45:20.053 [ERR] An error occurred using the connection to database 'users_db' on server 'tcp://localhost:5432'.
+2026-12-15 15:46:47.446 [INF] Registrando repositorios...
+2026-12-15 15:46:47.485 [INF] Repositorios registrados correctamente.
+2026-12-15 15:46:47.491 [INF] Configurando la base de datos...
+2026-12-15 15:46:47.508 [INF] Bases de datos configuradas correctamente.
+2026-12-15 15:46:47.522 [INF] Configurando la conexión a Redis...
+2026-12-15 15:46:47.669 [INF] Conexión a Redis configurada correctamente.
+2026-12-15 15:46:47.672 [INF] Configurando servicios...
+2026-12-15 15:46:47.673 [INF] Servicios configurados correctamente.
+2026-12-15 15:46:47.675 [INF] Configurando el almacenamiento de archivos...
+2026-12-15 15:46:47.676 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-15 15:46:49.610 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-15 15:47:07.013 [WRN] Failed to determine the https port for redirect.
+2026-12-15 15:47:07.213 [INF] Storage service inicializado en: C:\Users\sergi\Desktop\Asignaturas-Daw\Entorno-Servicio\DWES-Funko-RazorPages\FunkoPages\wwwroot\uploads
+2026-12-15 15:47:08.028 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:08.063 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:47:08.073 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:08.103 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:47:15.009 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:15.013 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:47:15.019 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:15.024 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:47:17.550 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:17.553 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:47:17.559 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:17.563 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:47:18.375 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:18.378 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:47:18.383 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:18.387 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:47:20.989 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:20.992 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:47:20.996 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:20.999 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:47:21.762 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:21.764 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:47:21.769 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:21.773 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:47:22.570 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:22.571 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:47:22.577 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:22.580 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:47:22.998 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:23.001 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:47:23.004 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:23.008 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:47:23.492 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:23.494 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:47:23.499 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:23.502 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:47:23.887 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:23.889 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:47:23.894 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:23.898 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:47:26.014 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:26.016 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:47:26.021 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:26.025 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:47:26.383 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:26.385 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:47:26.389 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:47:26.393 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:55:09.481 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:09.488 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:09.500 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:55:09.505 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:55:18.045 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:18.047 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:55:18.052 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:18.056 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:55:22.285 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:22.287 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:55:22.293 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:22.297 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:55:22.905 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:22.908 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:55:22.913 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:22.917 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:55:25.185 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado correctamente.
+2026-12-15 15:55:25.191 [INF] [SERVICE-GET] Funko con ID 4 recuperado correctamente.
+2026-12-15 15:55:42.064 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:42.067 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:55:42.071 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:42.075 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:55:43.349 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:43.351 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:55:43.357 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:43.361 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:55:44.412 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:44.413 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:55:44.418 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:44.466 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:55:47.102 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:47.104 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:55:47.109 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:47.112 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:55:49.758 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:49.761 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:55:49.766 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:49.770 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:55:50.243 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:50.245 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:55:50.250 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:50.253 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:55:51.936 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:51.938 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 15:55:51.943 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 15:55:51.946 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 15:58:10.059 [INF] Registrando repositorios...
+2026-12-15 15:58:10.097 [INF] Repositorios registrados correctamente.
+2026-12-15 15:58:10.103 [INF] Configurando la base de datos...
+2026-12-15 15:58:10.119 [INF] Bases de datos configuradas correctamente.
+2026-12-15 15:58:10.135 [INF] Configurando la conexión a Redis...
+2026-12-15 15:58:10.263 [INF] Conexión a Redis configurada correctamente.
+2026-12-15 15:58:10.265 [INF] Configurando servicios...
+2026-12-15 15:58:10.265 [INF] Servicios configurados correctamente.
+2026-12-15 15:58:10.266 [INF] Configurando el almacenamiento de archivos...
+2026-12-15 15:58:10.267 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-15 15:58:11.969 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-15 15:58:23.147 [WRN] Failed to determine the https port for redirect.
+2026-12-15 23:07:08.092 [INF] Registrando repositorios...
+2026-12-15 23:07:08.152 [INF] Repositorios registrados correctamente.
+2026-12-15 23:07:08.162 [INF] Configurando la base de datos...
+2026-12-15 23:07:08.180 [INF] Bases de datos configuradas correctamente.
+2026-12-15 23:07:08.620 [INF] Configurando la conexión a Redis...
+2026-12-15 23:07:08.760 [INF] Conexión a Redis configurada correctamente.
+2026-12-15 23:07:08.762 [INF] Configurando servicios...
+2026-12-15 23:07:08.762 [INF] Servicios configurados correctamente.
+2026-12-15 23:07:08.763 [INF] Configurando el almacenamiento de archivos...
+2026-12-15 23:07:08.764 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-15 23:07:12.256 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-15 23:07:25.713 [WRN] Failed to determine the https port for redirect.
+2026-12-15 23:07:25.888 [INF] Storage service inicializado en: C:\Users\sergi\Desktop\Asignaturas-Daw\Entorno-Servicio\DWES-Funko-RazorPages\FunkoPages\wwwroot\uploads
+2026-12-15 23:07:27.140 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 23:07:27.224 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 23:07:27.261 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 23:07:27.333 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 23:07:32.173 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 23:07:32.186 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 23:07:32.206 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 23:07:32.226 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 23:07:46.382 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado correctamente.
+2026-12-15 23:07:46.388 [INF] [SERVICE-GET] Funko con ID 4 recuperado correctamente.
+2026-12-15 23:08:06.448 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 23:08:06.451 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 23:08:06.456 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 23:08:06.465 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 23:08:07.732 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 23:08:07.734 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 23:08:07.739 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 23:08:07.741 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 23:08:10.692 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-15 23:08:10.694 [INF] [SERVICE-GET] Funko con ID 5 recuperado correctamente.
+2026-12-15 23:08:16.014 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 23:08:16.017 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 23:08:16.022 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 23:08:16.025 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 23:08:40.699 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 23:08:40.701 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 23:08:40.706 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 23:08:40.709 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 23:08:42.237 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 23:08:42.239 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 23:08:42.244 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 23:08:42.246 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-15 23:09:09.169 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 23:09:09.170 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-15 23:09:09.175 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-15 23:09:09.179 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
