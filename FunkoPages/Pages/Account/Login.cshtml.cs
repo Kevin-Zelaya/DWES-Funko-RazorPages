@@ -1,4 +1,4 @@
-
+using FluentValidation;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
@@ -7,7 +7,8 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 [AllowAnonymous]
 public class LoginModel(
     UserManager<AppUser> userManager,
-    SignInManager<AppUser> signInManager) : PageModel
+    SignInManager<AppUser> signInManager,
+    IValidator<LoginInput> validator) : PageModel
 {
     [BindProperty]
     public LoginInput Input { get; set; } = new();
@@ -19,6 +20,7 @@ public class LoginModel(
 
     public async Task<IActionResult> OnPostAsync()
     {
+        var valid = await validator.ValidateAsync(Input);
         if (!ModelState.IsValid)
             return Page();
 

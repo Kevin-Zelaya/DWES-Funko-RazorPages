@@ -8,6 +8,7 @@ public class SupplierServiceTests
 {
     private Mock<ISupplierRepository> _repository = null!;
     private Mock<ILogger<SupplierService>> _logger = null!;
+    private Mock<IFunkoRepository> _funkoRepository = null!;
     private Mock<ICache> _cache = null!;
     private SupplierService _service = null!;
 
@@ -17,9 +18,11 @@ public class SupplierServiceTests
         _repository = new Mock<ISupplierRepository>();
         _logger = new Mock<ILogger<SupplierService>>();
         _cache = new Mock<ICache>();
+        _funkoRepository = new Mock<IFunkoRepository>();
 
         _service = new SupplierService(
             _repository.Object,
+            _funkoRepository.Object,
             _logger.Object,
             _cache.Object
         );
@@ -34,7 +37,6 @@ public class SupplierServiceTests
     // =========================================================
     // CREATE
     // =========================================================
-
     [Test]
     public async Task CreateSupplier_ValidSupplier_Success()
     {
