@@ -1,4 +1,3 @@
-
 name: Tests
 
 on:
@@ -12,64 +11,15 @@ jobs:
     name: Ejecutar tests
     runs-on: ubuntu-latest
 
-    services:
-      postgres:
-        image: postgres:17
-        env:
-          POSTGRES_DB: users_db
-          POSTGRES_USER: admin
-          POSTGRES_PASSWORD: admin123
-        ports:
-          - 5432:5432
-        options: >-
-          --health-cmd "pg_isready -U admin -d users_db"
-          --health-interval 10s
-          --health-timeout 5s
-          --health-retries 5
-
-      mongodb:
-        image: mongo:8
-        env:
-          MONGO_INITDB_ROOT_USERNAME: admin
-          MONGO_INITDB_ROOT_PASSWORD: admin123
-        ports:
-          - 27017:27017
-        options: >-
-          --health-cmd "mongosh --quiet --eval 'db.adminCommand(\"ping\").ok'"
-          --health-interval 10s
-          --health-timeout 5s
-          --health-retries 10
-
-      redis:
-        image: redis:7-alpine
-        ports:
-          - 6379:6379
-        options: >-
-          --health-cmd "redis-cli ping"
-          --health-interval 10s
-          --health-timeout 5s
-          --health-retries 5
-
-      cassandra:
-        image: cassandra:5.0
-        ports:
-          - 9042:9042
-        options: >-
-          --health-cmd "cqlsh 127.0.0.1 9042 -e 'DESCRIBE KEYSPACES' || exit 1"
-          --health-interval 15s
-          --health-timeout 10s
-          --health-retries 20
-          --health-start-period 90s
-
-      mail:
-        image: axllent/mailpit:latest
-        ports:
-          - 1025:1025
-          - 8025:8025
-
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
+
+      - name: Iniciar sesión en Docker Hub
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
 
       - name: Instalar .NET
         uses: actions/setup-dotnet@v4
@@ -86,19 +36,26 @@ jobs:
         run: |
           pwsh ./Funko.tests/bin/Debug/net10.0/playwright.ps1 install --with-deps chromium
 
-      - name: Esperar a Cassandra y crear Keyspace
-        run: |
-          CONTAINER=$(docker ps -q --filter ancestor=cassandra:5.0 | head -n 1)
+      - name: Levantar servicios Docker
+        run: docker compose up -d
 
-          for i in {1..60}; do
-            if docker exec "$CONTAINER" cqlsh 127.0.0.1 9042 -e "DESCRIBE KEYSPACES" >/dev/null 2>&1; then
-              break
+      - name: Esperar a PostgreSQL, MongoDB y Redis
+        run: |
+          for i in {1..30}; do
+            if pg_isready -h localhost -p 5432 -U admin && \
+               docker compose exec -T mongodb mongosh --quiet \
+                 -u admin -p admin123 --authenticationDatabase admin \
+                 --eval "db.adminCommand('ping').ok" | grep -q 1 && \
+               docker compose exec -T redis redis-cli ping | grep -q PONG; then
+              echo "Servicios disponibles"
+              exit 0
             fi
-            sleep 5
+            sleep 2
           done
 
-          docker exec "$CONTAINER" cqlsh 127.0.0.1 9042 -e \
-            "CREATE KEYSPACE IF NOT EXISTS funko_store WITH replication = {'class':'SimpleStrategy','replication_factor':1};"
+          echo "Error: los servicios no están disponibles"
+          docker compose logs
+          exit 1
 
       - name: Detectar proyecto web
         id: web
@@ -143,3 +100,13 @@ jobs:
 
       - name: Ejecutar tests
         run: dotnet test MinimalApi.sln --no-build --verbosity normal
+
+      - name: Mostrar logs si falla
+        if: failure()
+        run: |
+          cat app.log || true
+          docker compose logs || true
+
+      - name: Detener servicios
+        if: always()
+        run: docker compose down -v
