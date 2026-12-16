@@ -24,7 +24,7 @@ public class CategoryService(
                 ConflictError.Duplicate("Categoria", request.Name));
         // Crear categoría
         var response = await _repository.CreateCategoryAsync(request, ct);
-
+        if(response is not null) await _cache.RemoveAsync("CATEGORY:ALL");
         return Result.Success<CategoryDto, DomainError>(response.ToDto())
             .Tap(c => _logger.LogInformation(
                 "[SERVICE-CREATECATEGORY] Categoría creada correctamente con ID {Id}.",
@@ -39,17 +39,35 @@ public class CategoryService(
     public async Task<Result<List<CategoryDto>, DomainError>> GetAllCategoriesAsync(
         CancellationToken ct = default)
     {
-        _logger.LogDebug(
-            "[SERVICE-GETALLCATEGORIES] Recuperando todas las categorías.");
-
+        const string key = "CATEGORY:ALL";
+        _logger.LogDebug("[SERVICE-GETALLCATEGORIES] Recuperando todas las categorías.");
+        // 1. Buscar en caché
+        var cached = await _cache.GetTAsync<List<CategoryDto>>(key);
+        if (cached is not null)
+            return Result.Success<List<CategoryDto>, DomainError>(cached)
+                .Tap(_ => _logger.LogInformation(
+                    "[SERVICE-GETALLCATEGORIES] Se recuperaron {Count} categorías desde caché.",
+                    cached.Count));
+        // 2. Buscar en base de datos
         var response = await _repository.GetAllCategoriesAsync(ct);
-
-        return Result.Success<List<CategoryDto>, DomainError>(
-            response.Select(c => c.ToDto()).ToList())
+        // 3. Convertir a DTO
+        var categories = response.Select(c => c.ToDto()).ToList();
+        // 4. Guardar en caché
+        try
+        {
+            await _cache.SetAsync(key, categories);
+        }
+        catch (Exception ex)
+        {
+            _logger.LogWarning(ex,
+                "[SERVICE-GETALLCATEGORIES] No se pudieron guardar las categorías en caché.");
+        }
+        return Result.Success<List<CategoryDto>, DomainError>(categories)
             .Tap(_ => _logger.LogInformation(
                 "[SERVICE-GETALLCATEGORIES] Se recuperaron {Count} categorías.",
-                response.Count));
+                categories.Count));
     }
+
 
     /// <inheritdoc cref="ICategoryService.GetPaginatedCategoriesAsync(int, int, CancellationToken)"/>
     public async Task<Result<PaginatedResouce<CategoryDto>, DomainError>>
@@ -91,7 +109,6 @@ public class CategoryService(
             response.HasPreviousPage,
             response.HasNextPage
         );
-
         // Guardar en caché solo si es la página 1 y contiene elementos
         if (response.count > 0 && pageNumber == 1)
             await _cache.SetAsync(key, paginatedResponse, TimeSpan.FromSeconds(60));
@@ -171,16 +188,15 @@ public class CategoryService(
     {
         string key = $"CATEGORY:{id}";
 
-        _logger.LogDebug(
-            "[SERVICE-UPDATECATEGORY] Intentando actualizar la categoría con ID {Id}.",
-            id);
-
+        _logger.LogDebug("[SERVICE-UPDATECATEGORY] Intentando actualizar la categoría con ID {Id}.", id);
         // Actualizar en la base de datos
         var response = await _repository.UpdateCategoryAsync(id, request, ct);
 
         if (response is not null) // Invalidar en caché
+        {
             await _cache.RemoveAsync(key);
-
+            await _cache.RemoveAsync("CATEGORY:ALL");
+        }
         return response is not null
             ? Result.Success<CategoryDto, DomainError>(response.ToDto())
                 .Tap(c => _logger.LogInformation(
@@ -188,9 +204,7 @@ public class CategoryService(
                     c.Id))
             : Result.Failure<CategoryDto, DomainError>(
                 NotFoundError.FromResource("Category", id.ToString()))
-                .Tap(_ => _logger.LogWarning(
-                        "[SERVICE-UPDATECATEGORY] No se encontró la categoría con ID {Id}.",
-                        id));
+                .Tap(_ => _logger.LogWarning("[SERVICE-UPDATECATEGORY] No se encontró la categoría con ID {Id}.", id));
     }
 
     // =========================================================
@@ -212,7 +226,10 @@ public class CategoryService(
         var response = await _repository.DeleteCategoryAsync(id, ct);
 
         if (response) // Invalidar en caché
+        {
             await _cache.RemoveAsync(key);
+            await _cache.RemoveAsync("CATEGORY:ALL");
+        }
 
         return response
             ? Result.Success<bool, DomainError>(true)
@@ -240,7 +257,11 @@ public class CategoryService(
             id);
 
         var response = await _repository.RestoreCategoryAsync(id, ct);
-
+        if(response)
+        {
+            await _cache.RemoveAsync($"CATEGORY:{id}");
+            await _cache.RemoveAsync("CATEGORY:ALL");
+        }
         return response
             ? Result.Success<bool, DomainError>(true)
                 .Tap(_ => _logger.LogInformation(

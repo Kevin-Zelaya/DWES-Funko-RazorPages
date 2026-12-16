@@ -102,5 +102,13 @@ public interface IFunkoService
     /// <param name="ct">Token de cancelación.</param>
     /// <returns>True si se ha incrementado correctamente.</returns>
     Task<Result<bool, DomainError>> IncrementarVisitasAsync(long id, CancellationToken ct = default);
+    /// <summary>
+    /// Obtener el contador de visitas de udn funko, se separa del get normal
+    /// ya que este está cacheado
+    /// </summary>
+    /// <param name="id"></param>
+    /// <param name="ct"></param>
+    /// <returns></returns>
+    Task<Result<int, DomainError>> GetVisitasAsync(long id, CancellationToken ct = default);
 
 }

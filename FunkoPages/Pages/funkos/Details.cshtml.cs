@@ -15,8 +15,11 @@ public class DetailsModel(
 
         if (response.IsFailure)
             return false;
-
-        Funko = response.Value;
+        // Contador 
+        var contador = await _service.GetVisitasAsync(id, ct);
+        if (contador.IsFailure)
+            return false;
+        Funko = response.Value with {VisitsNumber = contador.Value};
         return true;
     }
 

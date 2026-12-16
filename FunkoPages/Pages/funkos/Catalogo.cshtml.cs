@@ -26,12 +26,11 @@ namespace FunkoPages.Pages.funkos
         public IReadOnlyList<SupplierDto> Proveedores {get; private set;} = [];
         public async Task OnGetAsync()
         {
-            var response = _service.GetAllFunkos();
-            var sresponse = _supplierService.GetAllSuppliersAsync(); // de forma concurrente ;)
-            await Task.WhenAll(response, sresponse);
-            var cResponse = await _categoryService.GetAllCategoriesAsync();
+            var response = await _service.GetAllFunkos();
+            var sresponse = await _supplierService.GetAllSuppliersAsync(); // ya no es concurrente por que en el all se utiliza
+            var cResponse = await _categoryService.GetAllCategoriesAsync(); // el mismo contexto y da problemás
             // Filtros
-            var query = response.Result.Value.AsQueryable();
+            var query = response.Value.AsQueryable();
 
             if (!string.IsNullOrWhiteSpace(nombre))
             {
@@ -61,11 +60,9 @@ namespace FunkoPages.Pages.funkos
                 default:
                     break;
             }
-                    
-
             Funkos = query.ToList();
             Categorias = cResponse.Value;
-            Proveedores = sresponse.Result.Value;
+            Proveedores = sresponse.Value;
         }
 
         public async Task<IActionResult> OnPostAddToCartAsync(long funkoId)

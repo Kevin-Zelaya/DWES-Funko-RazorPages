@@ -594,3 +594,444 @@
 2026-12-16 09:03:58.679 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
 2026-12-16 09:03:58.681 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
 2026-12-16 09:03:58.683 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-16 13:14:34.356 [INF] Registrando repositorios...
+2026-12-16 13:14:34.395 [INF] Repositorios registrados correctamente.
+2026-12-16 13:14:34.666 [INF] Configurando la base de datos...
+2026-12-16 13:14:34.677 [INF] Bases de datos configuradas correctamente.
+2026-12-16 13:14:34.801 [INF] Configurando la conexión a Redis...
+2026-12-16 13:14:34.912 [INF] Conexión a Redis configurada correctamente.
+2026-12-16 13:14:34.913 [INF] Configurando servicios...
+2026-12-16 13:14:34.913 [INF] Servicios configurados correctamente.
+2026-12-16 13:14:34.914 [INF] Configurando el almacenamiento de archivos...
+2026-12-16 13:14:34.915 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-16 13:18:38.802 [INF] Registrando repositorios...
+2026-12-16 13:18:38.848 [INF] Repositorios registrados correctamente.
+2026-12-16 13:18:38.854 [INF] Configurando la base de datos...
+2026-12-16 13:18:38.875 [INF] Bases de datos configuradas correctamente.
+2026-12-16 13:18:38.896 [INF] Configurando la conexión a Redis...
+2026-12-16 13:18:39.009 [INF] Conexión a Redis configurada correctamente.
+2026-12-16 13:18:39.010 [INF] Configurando servicios...
+2026-12-16 13:18:39.011 [INF] Servicios configurados correctamente.
+2026-12-16 13:18:39.011 [INF] Configurando el almacenamiento de archivos...
+2026-12-16 13:18:39.012 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-16 13:18:40.505 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-16 13:18:40.510 [INF] [DESARROLLO] Preparando directorio de almacenamiento: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-16 13:18:40.513 [INF] Contenido del directorio borrado
+2026-12-16 13:18:40.662 [ERR] An error occurred using the connection to database 'users_db' on server 'tcp://localhost:5432'.
+2026-12-16 13:18:40.983 [INF] [POSTGRES] Base de datos recreada.
+2026-12-16 13:18:41.210 [INF] [MONGO] Base de datos recreada.
+2026-12-16 13:18:41.219 [INF] [REDIS] Caché vaciada.
+2026-12-16 13:19:00.684 [WRN] Failed to determine the https port for redirect.
+2026-12-16 13:19:00.750 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-16 13:19:00.877 [ERR] An exception occurred while iterating over the results of a query for context type 'AppDbMongoContext'.
+System.InvalidOperationException: A second operation was started on this context instance before a previous operation completed. This is usually caused by different threads concurrently using the same instance of DbContext. For more information on how to avoid threading issues with DbContext, see https://go.microsoft.com/fwlink/?linkid=2097913.
+   at Microsoft.EntityFrameworkCore.Infrastructure.Internal.ConcurrencyDetector.EnterCriticalSection()
+   at MongoDB.EntityFrameworkCore.Query.QueryingEnumerable`2.Enumerator.MoveNextAsync()
+System.InvalidOperationException: A second operation was started on this context instance before a previous operation completed. This is usually caused by different threads concurrently using the same instance of DbContext. For more information on how to avoid threading issues with DbContext, see https://go.microsoft.com/fwlink/?linkid=2097913.
+   at Microsoft.EntityFrameworkCore.Infrastructure.Internal.ConcurrencyDetector.EnterCriticalSection()
+   at MongoDB.EntityFrameworkCore.Query.QueryingEnumerable`2.Enumerator.MoveNextAsync()
+2026-12-16 13:19:01.008 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:19:01.014 [ERR] Excepción no manejada. ErrorId: 0dbd0dc1
+System.InvalidOperationException: A second operation was started on this context instance before a previous operation completed. This is usually caused by different threads concurrently using the same instance of DbContext. For more information on how to avoid threading issues with DbContext, see https://go.microsoft.com/fwlink/?linkid=2097913.
+   at Microsoft.EntityFrameworkCore.Infrastructure.Internal.ConcurrencyDetector.EnterCriticalSection()
+   at MongoDB.EntityFrameworkCore.Query.QueryingEnumerable`2.Enumerator.MoveNextAsync()
+   at System.Runtime.CompilerServices.ConfiguredCancelableAsyncEnumerable`1.Enumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at SuppliersRepository.GetAllSuppliersAsync(CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\repositories\suppliers\SupplierRepository.cs:line 33
+   at SupplierService.GetAllSuppliersAsync(CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\services\suppliers\SuppliersService.cs:line 46
+   at FunkoService.GetAllFunkos(CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\services\funkos\FunkoService.cs:line 116
+   at FunkoPages.Pages.funkos.CatalogoModel.OnGetAsync() in F:\DWES-FunkoApi - RazorPages\FunkoPages\Pages\funkos\Catalogo.cshtml.cs:line 31
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.NonGenericTaskHandlerMethod.Execute(Object receiver, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeHandlerMethodAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeNextPageFilterAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Rethrow(PageHandlerExecutedContext context)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GlobalExceptionHandler.InvokeAsync(HttpContext context) in F:\DWES-FunkoApi - RazorPages\FunkoPages\middleware\GlobalExceptionHandler.cs:line 15
+2026-12-16 13:20:36.952 [ERR] An exception occurred while iterating over the results of a query for context type 'AppDbMongoContext'.
+System.InvalidOperationException: A second operation was started on this context instance before a previous operation completed. This is usually caused by different threads concurrently using the same instance of DbContext. For more information on how to avoid threading issues with DbContext, see https://go.microsoft.com/fwlink/?linkid=2097913.
+   at Microsoft.EntityFrameworkCore.Infrastructure.Internal.ConcurrencyDetector.EnterCriticalSection()
+   at MongoDB.EntityFrameworkCore.Query.QueryingEnumerable`2.Enumerator.MoveNextAsync()
+System.InvalidOperationException: A second operation was started on this context instance before a previous operation completed. This is usually caused by different threads concurrently using the same instance of DbContext. For more information on how to avoid threading issues with DbContext, see https://go.microsoft.com/fwlink/?linkid=2097913.
+   at Microsoft.EntityFrameworkCore.Infrastructure.Internal.ConcurrencyDetector.EnterCriticalSection()
+   at MongoDB.EntityFrameworkCore.Query.QueryingEnumerable`2.Enumerator.MoveNextAsync()
+2026-12-16 13:20:36.955 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:20:36.972 [ERR] Excepción no manejada. ErrorId: 87fbe3ad
+System.InvalidOperationException: A second operation was started on this context instance before a previous operation completed. This is usually caused by different threads concurrently using the same instance of DbContext. For more information on how to avoid threading issues with DbContext, see https://go.microsoft.com/fwlink/?linkid=2097913.
+   at Microsoft.EntityFrameworkCore.Infrastructure.Internal.ConcurrencyDetector.EnterCriticalSection()
+   at MongoDB.EntityFrameworkCore.Query.QueryingEnumerable`2.Enumerator.MoveNextAsync()
+   at System.Runtime.CompilerServices.ConfiguredCancelableAsyncEnumerable`1.Enumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at SuppliersRepository.GetAllSuppliersAsync(CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\repositories\suppliers\SupplierRepository.cs:line 33
+   at SupplierService.GetAllSuppliersAsync(CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\services\suppliers\SuppliersService.cs:line 46
+   at FunkoService.GetAllFunkos(CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\services\funkos\FunkoService.cs:line 116
+   at FunkoPages.Pages.funkos.CatalogoModel.OnGetAsync() in F:\DWES-FunkoApi - RazorPages\FunkoPages\Pages\funkos\Catalogo.cshtml.cs:line 31
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.NonGenericTaskHandlerMethod.Execute(Object receiver, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeHandlerMethodAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeNextPageFilterAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Rethrow(PageHandlerExecutedContext context)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GlobalExceptionHandler.InvokeAsync(HttpContext context) in F:\DWES-FunkoApi - RazorPages\FunkoPages\middleware\GlobalExceptionHandler.cs:line 15
+2026-12-16 13:20:37.867 [ERR] An exception occurred while iterating over the results of a query for context type 'AppDbMongoContext'.
+System.InvalidOperationException: A second operation was started on this context instance before a previous operation completed. This is usually caused by different threads concurrently using the same instance of DbContext. For more information on how to avoid threading issues with DbContext, see https://go.microsoft.com/fwlink/?linkid=2097913.
+   at Microsoft.EntityFrameworkCore.Infrastructure.Internal.ConcurrencyDetector.EnterCriticalSection()
+   at MongoDB.EntityFrameworkCore.Query.QueryingEnumerable`2.Enumerator.MoveNextAsync()
+System.InvalidOperationException: A second operation was started on this context instance before a previous operation completed. This is usually caused by different threads concurrently using the same instance of DbContext. For more information on how to avoid threading issues with DbContext, see https://go.microsoft.com/fwlink/?linkid=2097913.
+   at Microsoft.EntityFrameworkCore.Infrastructure.Internal.ConcurrencyDetector.EnterCriticalSection()
+   at MongoDB.EntityFrameworkCore.Query.QueryingEnumerable`2.Enumerator.MoveNextAsync()
+2026-12-16 13:20:37.869 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:20:37.871 [ERR] Excepción no manejada. ErrorId: 6a875e25
+System.InvalidOperationException: A second operation was started on this context instance before a previous operation completed. This is usually caused by different threads concurrently using the same instance of DbContext. For more information on how to avoid threading issues with DbContext, see https://go.microsoft.com/fwlink/?linkid=2097913.
+   at Microsoft.EntityFrameworkCore.Infrastructure.Internal.ConcurrencyDetector.EnterCriticalSection()
+   at MongoDB.EntityFrameworkCore.Query.QueryingEnumerable`2.Enumerator.MoveNextAsync()
+   at System.Runtime.CompilerServices.ConfiguredCancelableAsyncEnumerable`1.Enumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at SuppliersRepository.GetAllSuppliersAsync(CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\repositories\suppliers\SupplierRepository.cs:line 33
+   at SupplierService.GetAllSuppliersAsync(CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\services\suppliers\SuppliersService.cs:line 46
+   at FunkoService.GetAllFunkos(CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\services\funkos\FunkoService.cs:line 116
+   at FunkoPages.Pages.funkos.CatalogoModel.OnGetAsync() in F:\DWES-FunkoApi - RazorPages\FunkoPages\Pages\funkos\Catalogo.cshtml.cs:line 31
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.NonGenericTaskHandlerMethod.Execute(Object receiver, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeHandlerMethodAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeNextPageFilterAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Rethrow(PageHandlerExecutedContext context)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GlobalExceptionHandler.InvokeAsync(HttpContext context) in F:\DWES-FunkoApi - RazorPages\FunkoPages\middleware\GlobalExceptionHandler.cs:line 15
+2026-12-16 13:20:38.061 [ERR] An exception occurred while iterating over the results of a query for context type 'AppDbMongoContext'.
+System.InvalidOperationException: A second operation was started on this context instance before a previous operation completed. This is usually caused by different threads concurrently using the same instance of DbContext. For more information on how to avoid threading issues with DbContext, see https://go.microsoft.com/fwlink/?linkid=2097913.
+   at Microsoft.EntityFrameworkCore.Infrastructure.Internal.ConcurrencyDetector.EnterCriticalSection()
+   at MongoDB.EntityFrameworkCore.Query.QueryingEnumerable`2.Enumerator.MoveNextAsync()
+System.InvalidOperationException: A second operation was started on this context instance before a previous operation completed. This is usually caused by different threads concurrently using the same instance of DbContext. For more information on how to avoid threading issues with DbContext, see https://go.microsoft.com/fwlink/?linkid=2097913.
+   at Microsoft.EntityFrameworkCore.Infrastructure.Internal.ConcurrencyDetector.EnterCriticalSection()
+   at MongoDB.EntityFrameworkCore.Query.QueryingEnumerable`2.Enumerator.MoveNextAsync()
+2026-12-16 13:20:38.062 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:20:38.063 [ERR] Excepción no manejada. ErrorId: c935be81
+System.InvalidOperationException: A second operation was started on this context instance before a previous operation completed. This is usually caused by different threads concurrently using the same instance of DbContext. For more information on how to avoid threading issues with DbContext, see https://go.microsoft.com/fwlink/?linkid=2097913.
+   at Microsoft.EntityFrameworkCore.Infrastructure.Internal.ConcurrencyDetector.EnterCriticalSection()
+   at MongoDB.EntityFrameworkCore.Query.QueryingEnumerable`2.Enumerator.MoveNextAsync()
+   at System.Runtime.CompilerServices.ConfiguredCancelableAsyncEnumerable`1.Enumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at SuppliersRepository.GetAllSuppliersAsync(CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\repositories\suppliers\SupplierRepository.cs:line 33
+   at SupplierService.GetAllSuppliersAsync(CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\services\suppliers\SuppliersService.cs:line 46
+   at FunkoService.GetAllFunkos(CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\services\funkos\FunkoService.cs:line 116
+   at FunkoPages.Pages.funkos.CatalogoModel.OnGetAsync() in F:\DWES-FunkoApi - RazorPages\FunkoPages\Pages\funkos\Catalogo.cshtml.cs:line 31
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.NonGenericTaskHandlerMethod.Execute(Object receiver, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeHandlerMethodAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeNextPageFilterAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Rethrow(PageHandlerExecutedContext context)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GlobalExceptionHandler.InvokeAsync(HttpContext context) in F:\DWES-FunkoApi - RazorPages\FunkoPages\middleware\GlobalExceptionHandler.cs:line 15
+2026-12-16 13:28:04.122 [INF] Registrando repositorios...
+2026-12-16 13:28:04.222 [INF] Repositorios registrados correctamente.
+2026-12-16 13:28:04.226 [INF] Configurando la base de datos...
+2026-12-16 13:28:04.271 [INF] Bases de datos configuradas correctamente.
+2026-12-16 13:28:04.335 [INF] Configurando la conexión a Redis...
+2026-12-16 13:28:04.489 [INF] Conexión a Redis configurada correctamente.
+2026-12-16 13:28:04.490 [INF] Configurando servicios...
+2026-12-16 13:28:04.491 [INF] Servicios configurados correctamente.
+2026-12-16 13:28:04.491 [INF] Configurando el almacenamiento de archivos...
+2026-12-16 13:28:04.492 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-16 13:28:05.925 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-16 13:28:05.930 [INF] [DESARROLLO] Preparando directorio de almacenamiento: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-16 13:28:05.933 [INF] Contenido del directorio borrado
+2026-12-16 13:28:06.038 [ERR] An error occurred using the connection to database 'users_db' on server 'tcp://localhost:5432'.
+2026-12-16 13:28:06.330 [INF] [POSTGRES] Base de datos recreada.
+2026-12-16 13:28:06.658 [INF] [MONGO] Base de datos recreada.
+2026-12-16 13:28:06.671 [INF] [REDIS] Caché vaciada.
+2026-12-16 13:28:16.196 [WRN] Failed to determine the https port for redirect.
+2026-12-16 13:28:16.255 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-16 13:28:16.600 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:28:16.697 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-16 13:28:16.704 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:28:16.714 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-16 13:28:25.336 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos desde caché.
+2026-12-16 13:28:25.341 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:28:25.343 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-16 13:28:31.415 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos desde caché.
+2026-12-16 13:28:31.421 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:28:31.424 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-16 13:29:00.119 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos desde caché.
+2026-12-16 13:29:00.134 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:29:00.138 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-16 13:29:06.233 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado correctamente.
+2026-12-16 13:29:06.238 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-16 13:29:06.242 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:29:10.353 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde la caché.
+2026-12-16 13:29:10.426 [INF] [SERVICE-UPDATE] Funko 6 actualizado correctamente.
+2026-12-16 13:29:10.438 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:29:10.440 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-16 13:29:10.443 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:29:10.445 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-16 13:47:59.683 [INF] Registrando repositorios...
+2026-12-16 13:47:59.712 [INF] Repositorios registrados correctamente.
+2026-12-16 13:47:59.716 [INF] Configurando la base de datos...
+2026-12-16 13:47:59.730 [INF] Bases de datos configuradas correctamente.
+2026-12-16 13:47:59.744 [INF] Configurando la conexión a Redis...
+2026-12-16 13:47:59.922 [INF] Conexión a Redis configurada correctamente.
+2026-12-16 13:47:59.924 [INF] Configurando servicios...
+2026-12-16 13:47:59.924 [INF] Servicios configurados correctamente.
+2026-12-16 13:47:59.925 [INF] Configurando el almacenamiento de archivos...
+2026-12-16 13:47:59.926 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-16 13:48:01.376 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-16 13:48:01.380 [INF] [DESARROLLO] Preparando directorio de almacenamiento: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-16 13:48:01.382 [INF] Contenido del directorio borrado
+2026-12-16 13:48:01.496 [ERR] An error occurred using the connection to database 'users_db' on server 'tcp://localhost:5432'.
+2026-12-16 13:48:01.768 [INF] [POSTGRES] Base de datos recreada.
+2026-12-16 13:48:02.029 [INF] [MONGO] Base de datos recreada.
+2026-12-16 13:48:02.038 [INF] [REDIS] Caché vaciada.
+2026-12-16 13:48:06.357 [WRN] Failed to determine the https port for redirect.
+2026-12-16 13:48:06.417 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-16 13:48:06.781 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado correctamente.
+2026-12-16 13:48:28.570 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:48:28.607 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-16 13:48:28.620 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:48:28.638 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-16 13:48:39.779 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos desde caché.
+2026-12-16 13:48:39.781 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:48:39.783 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías desde caché.
+2026-12-16 13:48:53.081 [INF] [SERVICE-GET] Funko con ID 6 recuperado desde caché.
+2026-12-16 13:48:53.083 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías desde caché.
+2026-12-16 13:48:53.085 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:48:58.237 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde caché.
+2026-12-16 13:48:58.293 [ERR] [REPOSITORY-UPDATE] Error de concurrencia al actualizar el Funko con ID 6
+2026-12-16 13:48:58.306 [ERR] Excepción no manejada. ErrorId: 3d3ebe5b
+Microsoft.EntityFrameworkCore.DbUpdateConcurrencyException: The database operation was expected to affect 1 row(s), but actually affected 0 row(s); data may have been modified or deleted since entities were loaded. See https://go.microsoft.com/fwlink/?LinkId=527962 for information on understanding and handling optimistic concurrency exceptions.
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Update.Internal.NpgsqlModificationCommandBatch.ThrowAggregateUpdateConcurrencyExceptionAsync(RelationalDataReader reader, Int32 commandIndex, Int32 expectedRowsAffected, Int32 rowsAffected, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Update.Internal.NpgsqlModificationCommandBatch.Consume(RelationalDataReader reader, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at FunkoRepository.UpdateFunkoCompleteAsync(Int64 id, FunkoUpdateCompleteRequestDto funko, CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\repositories\funkos\FunkoRepository.cs:line 276
+   at FunkoService.UpdateFunkoCompleteAsync(Int64 id, FunkoUpdateCompleteRequestDto request, CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\services\funkos\FunkoService.cs:line 456
+   at FunkoPages.Pages.funkos.UpdateModel.OnPostAsync(Int64 id) in F:\DWES-FunkoApi - RazorPages\FunkoPages\Pages\funkos\Update.cshtml.cs:line 62
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.GenericTaskHandlerMethod.Convert[T](Object taskAsObject)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.GenericTaskHandlerMethod.Execute(Object receiver, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeHandlerMethodAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeNextPageFilterAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Rethrow(PageHandlerExecutedContext context)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GlobalExceptionHandler.InvokeAsync(HttpContext context) in F:\DWES-FunkoApi - RazorPages\FunkoPages\middleware\GlobalExceptionHandler.cs:line 15
+2026-12-16 13:49:01.633 [INF] [SERVICE-GET] Funko con ID 6 recuperado desde caché.
+2026-12-16 13:49:01.634 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías desde caché.
+2026-12-16 13:49:01.636 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:49:06.854 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde caché.
+2026-12-16 13:49:06.859 [ERR] [REPOSITORY-UPDATE] Error de concurrencia al actualizar el Funko con ID 6
+2026-12-16 13:49:06.860 [ERR] Excepción no manejada. ErrorId: 2d81987e
+Microsoft.EntityFrameworkCore.DbUpdateConcurrencyException: The database operation was expected to affect 1 row(s), but actually affected 0 row(s); data may have been modified or deleted since entities were loaded. See https://go.microsoft.com/fwlink/?LinkId=527962 for information on understanding and handling optimistic concurrency exceptions.
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Update.Internal.NpgsqlModificationCommandBatch.ThrowAggregateUpdateConcurrencyExceptionAsync(RelationalDataReader reader, Int32 commandIndex, Int32 expectedRowsAffected, Int32 rowsAffected, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Update.Internal.NpgsqlModificationCommandBatch.Consume(RelationalDataReader reader, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at FunkoRepository.UpdateFunkoCompleteAsync(Int64 id, FunkoUpdateCompleteRequestDto funko, CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\repositories\funkos\FunkoRepository.cs:line 276
+   at FunkoService.UpdateFunkoCompleteAsync(Int64 id, FunkoUpdateCompleteRequestDto request, CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\services\funkos\FunkoService.cs:line 456
+   at FunkoPages.Pages.funkos.UpdateModel.OnPostAsync(Int64 id) in F:\DWES-FunkoApi - RazorPages\FunkoPages\Pages\funkos\Update.cshtml.cs:line 62
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.GenericTaskHandlerMethod.Convert[T](Object taskAsObject)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.GenericTaskHandlerMethod.Execute(Object receiver, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeHandlerMethodAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeNextPageFilterAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Rethrow(PageHandlerExecutedContext context)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GlobalExceptionHandler.InvokeAsync(HttpContext context) in F:\DWES-FunkoApi - RazorPages\FunkoPages\middleware\GlobalExceptionHandler.cs:line 15
+2026-12-16 13:49:07.943 [INF] [SERVICE-GET] Funko con ID 6 recuperado desde caché.
+2026-12-16 13:49:07.945 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías desde caché.
+2026-12-16 13:49:07.947 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:49:08.951 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos desde caché.
+2026-12-16 13:49:08.952 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:49:08.954 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías desde caché.
+2026-12-16 13:49:10.512 [INF] [SERVICE-GET] Funko con ID 6 recuperado desde caché.
+2026-12-16 13:49:13.718 [INF] [SERVICE-GET] Funko con ID 6 recuperado desde caché.
+2026-12-16 13:49:13.719 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías desde caché.
+2026-12-16 13:49:13.720 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:49:16.243 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde caché.
+2026-12-16 13:49:16.247 [ERR] [REPOSITORY-UPDATE] Error de concurrencia al actualizar el Funko con ID 6
+2026-12-16 13:49:16.248 [ERR] Excepción no manejada. ErrorId: ed966862
+Microsoft.EntityFrameworkCore.DbUpdateConcurrencyException: The database operation was expected to affect 1 row(s), but actually affected 0 row(s); data may have been modified or deleted since entities were loaded. See https://go.microsoft.com/fwlink/?LinkId=527962 for information on understanding and handling optimistic concurrency exceptions.
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Update.Internal.NpgsqlModificationCommandBatch.ThrowAggregateUpdateConcurrencyExceptionAsync(RelationalDataReader reader, Int32 commandIndex, Int32 expectedRowsAffected, Int32 rowsAffected, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Update.Internal.NpgsqlModificationCommandBatch.Consume(RelationalDataReader reader, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at FunkoRepository.UpdateFunkoCompleteAsync(Int64 id, FunkoUpdateCompleteRequestDto funko, CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\repositories\funkos\FunkoRepository.cs:line 276
+   at FunkoService.UpdateFunkoCompleteAsync(Int64 id, FunkoUpdateCompleteRequestDto request, CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\services\funkos\FunkoService.cs:line 456
+   at FunkoPages.Pages.funkos.UpdateModel.OnPostAsync(Int64 id) in F:\DWES-FunkoApi - RazorPages\FunkoPages\Pages\funkos\Update.cshtml.cs:line 62
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.GenericTaskHandlerMethod.Convert[T](Object taskAsObject)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.GenericTaskHandlerMethod.Execute(Object receiver, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeHandlerMethodAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeNextPageFilterAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Rethrow(PageHandlerExecutedContext context)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GlobalExceptionHandler.InvokeAsync(HttpContext context) in F:\DWES-FunkoApi - RazorPages\FunkoPages\middleware\GlobalExceptionHandler.cs:line 15
+2026-12-16 13:49:27.613 [INF] [SERVICE-GET] Funko con ID 6 recuperado desde caché.
+2026-12-16 13:49:27.615 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías desde caché.
+2026-12-16 13:49:27.616 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:49:30.440 [INF] [SERVICE-GET] Funko con ID 6 recuperado desde caché.
+2026-12-16 13:49:31.852 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos desde caché.
+2026-12-16 13:49:31.854 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:49:31.856 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías desde caché.
+2026-12-16 13:49:33.577 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde caché.
+2026-12-16 13:49:33.580 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías desde caché.
+2026-12-16 13:49:33.581 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:49:37.258 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde caché.
+2026-12-16 13:49:37.279 [INF] [SERVICE-UPDATE] Funko 1 actualizado correctamente.
+2026-12-16 13:49:37.294 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:49:37.298 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-16 13:49:37.300 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:49:37.301 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías desde caché.
+2026-12-16 13:49:43.992 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde caché.
+2026-12-16 13:49:43.995 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías desde caché.
+2026-12-16 13:49:43.996 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:49:46.671 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde caché.
+2026-12-16 13:49:46.678 [INF] [SERVICE-UPDATE] Funko 1 actualizado correctamente.
+2026-12-16 13:49:46.688 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:49:46.691 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-16 13:49:46.692 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:49:46.693 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías desde caché.
+2026-12-16 13:49:48.973 [INF] [SERVICE-GET] Funko con ID 6 recuperado desde caché.
+2026-12-16 13:49:48.975 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías desde caché.
+2026-12-16 13:49:48.977 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:49:52.078 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado desde caché.
+2026-12-16 13:49:52.082 [ERR] [REPOSITORY-UPDATE] Error de concurrencia al actualizar el Funko con ID 6
+2026-12-16 13:49:52.083 [ERR] Excepción no manejada. ErrorId: b67f8f71
+Microsoft.EntityFrameworkCore.DbUpdateConcurrencyException: The database operation was expected to affect 1 row(s), but actually affected 0 row(s); data may have been modified or deleted since entities were loaded. See https://go.microsoft.com/fwlink/?LinkId=527962 for information on understanding and handling optimistic concurrency exceptions.
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Update.Internal.NpgsqlModificationCommandBatch.ThrowAggregateUpdateConcurrencyExceptionAsync(RelationalDataReader reader, Int32 commandIndex, Int32 expectedRowsAffected, Int32 rowsAffected, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Update.Internal.NpgsqlModificationCommandBatch.Consume(RelationalDataReader reader, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at FunkoRepository.UpdateFunkoCompleteAsync(Int64 id, FunkoUpdateCompleteRequestDto funko, CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\repositories\funkos\FunkoRepository.cs:line 276
+   at FunkoService.UpdateFunkoCompleteAsync(Int64 id, FunkoUpdateCompleteRequestDto request, CancellationToken ct) in F:\DWES-FunkoApi - RazorPages\FunkoPages\services\funkos\FunkoService.cs:line 456
+   at FunkoPages.Pages.funkos.UpdateModel.OnPostAsync(Int64 id) in F:\DWES-FunkoApi - RazorPages\FunkoPages\Pages\funkos\Update.cshtml.cs:line 62
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.GenericTaskHandlerMethod.Convert[T](Object taskAsObject)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.GenericTaskHandlerMethod.Execute(Object receiver, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeHandlerMethodAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeNextPageFilterAsync()
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Rethrow(PageHandlerExecutedContext context)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeInnerFilterAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at GlobalExceptionHandler.InvokeAsync(HttpContext context) in F:\DWES-FunkoApi - RazorPages\FunkoPages\middleware\GlobalExceptionHandler.cs:line 15
+2026-12-16 13:49:53.597 [INF] [SERVICE-GET] Funko con ID 6 recuperado desde caché.
+2026-12-16 13:49:53.598 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías desde caché.
+2026-12-16 13:49:53.599 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:49:56.681 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos desde caché.
+2026-12-16 13:49:56.682 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores desde caché.
+2026-12-16 13:49:56.683 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías desde caché.
+2026-12-16 13:50:41.729 [INF] Registrando repositorios...
+2026-12-16 13:50:41.777 [INF] Repositorios registrados correctamente.
+2026-12-16 13:50:41.782 [INF] Configurando la base de datos...
+2026-12-16 13:50:41.796 [INF] Bases de datos configuradas correctamente.
+2026-12-16 13:50:41.808 [INF] Configurando la conexión a Redis...
+2026-12-16 13:50:41.918 [INF] Conexión a Redis configurada correctamente.
+2026-12-16 13:50:41.919 [INF] Configurando servicios...
+2026-12-16 13:50:41.920 [INF] Servicios configurados correctamente.
+2026-12-16 13:50:41.920 [INF] Configurando el almacenamiento de archivos...
+2026-12-16 13:50:41.921 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-16 13:50:43.423 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-16 13:50:43.429 [INF] [DESARROLLO] Preparando directorio de almacenamiento: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-16 13:50:43.433 [INF] Contenido del directorio borrado
+2026-12-16 13:50:43.524 [ERR] An error occurred using the connection to database 'users_db' on server 'tcp://localhost:5432'.
+2026-12-16 13:50:43.744 [INF] [POSTGRES] Base de datos recreada.
+2026-12-16 13:50:43.957 [INF] [MONGO] Base de datos recreada.
+2026-12-16 13:50:43.966 [INF] [REDIS] Caché vaciada.
+2026-12-16 13:50:45.280 [WRN] Failed to determine the https port for redirect.
+2026-12-16 13:50:45.339 [INF] Storage service inicializado en: F:\DWES-FunkoApi - RazorPages\FunkoPages\wwwroot\uploads
+2026-12-16 13:50:45.676 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44432 recuperado correctamente.
+2026-12-16 13:50:49.234 [INF] [SERVICE-GET] Funko con ID 1 recuperado desde caché.
+2026-12-16 13:50:52.936 [INF] [SERVICE-GET] Funko con ID 1 recuperado desde caché.
+2026-12-16 13:50:54.149 [INF] [SERVICE-GET] Funko con ID 1 recuperado desde caché.
+2026-12-16 13:50:54.586 [INF] [SERVICE-GET] Funko con ID 1 recuperado desde caché.
+2026-12-16 13:50:54.784 [INF] [SERVICE-GET] Funko con ID 1 recuperado desde caché.
+2026-12-16 13:50:54.955 [INF] [SERVICE-GET] Funko con ID 1 recuperado desde caché.
+2026-12-16 13:50:55.119 [INF] [SERVICE-GET] Funko con ID 1 recuperado desde caché.
+2026-12-16 13:50:55.306 [INF] [SERVICE-GET] Funko con ID 1 recuperado desde caché.
+2026-12-16 13:50:55.630 [INF] [SERVICE-GET] Funko con ID 1 recuperado desde caché.
+2026-12-16 13:50:55.797 [INF] [SERVICE-GET] Funko con ID 1 recuperado desde caché.

@@ -9,7 +9,28 @@ public class SupplierService(
     // =========================================================
     // CREATE
     // =========================================================
-
+    private async Task InvalidarCacheAsync(string? id = null)
+    {
+        if (id is not null)
+        {
+            try
+            {
+                await _cache.RemoveAsync($"SUPPLIER:{id}");
+            }
+            catch (Exception ex)
+            {
+                _logger.LogWarning(ex, "[SERVICE-CACHE] No se pudo invalidar la caché del proveedor {Id}.", id);
+            }
+        }
+        try
+        {
+            await _cache.RemoveAsync("SUPPLIER:ALL");
+        }
+        catch (Exception ex)
+        {
+            _logger.LogWarning(ex, "[SERVICE-CACHE] No se pudo invalidar la caché general de proveedores.");
+        }
+    }
     /// <inheritdoc cref="ISupplierService.CreateSupplierAsync(SupplierCreateRequestDto, CancellationToken)"/>
     public async Task<Result<SupplierDto, DomainError>> CreateSupplierAsync(
         SupplierCreateRequestDto request,
@@ -25,7 +46,7 @@ public class SupplierService(
         // Crear en repositorio
         var response = await _repository.CreateSupplierAsync(
             request, ct);
-
+        await InvalidarCacheAsync();
         return Result.Success<SupplierDto, DomainError>(response.ToDto())
             .Tap(s => _logger.LogInformation(
                 "[SERVICE-CREATESUPPLIER] Proveedor creado correctamente con ID {Id}.",
@@ -40,13 +61,38 @@ public class SupplierService(
     public async Task<Result<List<SupplierDto>, DomainError>> GetAllSuppliersAsync(
         CancellationToken ct = default)
     {
+        const string key = "SUPPLIER:ALL";
         _logger.LogDebug(
             "[SERVICE-GETSUPPLIERS] Recuperando todos los proveedores.");
+        // Buscar en caché
+        try
+        {
+            var cached = await _cache.GetTAsync<List<SupplierDto>>(key);
 
+            if (cached is not null)
+                return Result.Success<List<SupplierDto>, DomainError>(cached)
+                    .Tap(s => _logger.LogInformation(
+                        "[SERVICE-GETSUPPLIERS] Se recuperaron {Count} proveedores desde caché.",
+                        s.Count));
+        }
+        catch (Exception ex)
+        {
+            _logger.LogWarning(ex, "[SERVICE-GETSUPPLIERS] Error al recuperar proveedores de caché.");
+        }
+        // Consultar repositorio
         var response = await _repository.GetAllSuppliersAsync(ct);
-
-        return Result.Success<List<SupplierDto>, DomainError>(
-            response.Select(s => s.ToDto()).ToList())
+        var suppliers = response.Select(s => s.ToDto()).ToList();
+        // Guardar en caché
+        try
+        {
+            await _cache.SetAsync(key, suppliers);
+        }
+        catch (Exception ex)
+        {
+            _logger.LogWarning(ex,
+                "[SERVICE-GETSUPPLIERS] No se pudieron guardar los proveedores en caché.");
+        }
+        return Result.Success<List<SupplierDto>, DomainError>(suppliers)
             .Tap(s => _logger.LogInformation(
                 "[SERVICE-GETSUPPLIERS] Se recuperaron {Count} proveedores.",
                 s.Count));
@@ -99,33 +145,47 @@ public class SupplierService(
         CancellationToken ct = default)
     {
         string key = $"SUPPLIER:{id}";
-
         _logger.LogDebug(
             "[SERVICE-GETSUPPLIER] Buscando proveedor con ID {Id}.", id);
         // Buscar en caché
-        var cached = await _cache.GetTAsync<SupplierDto>(key);
-        if (cached is not null)
-            return Result.Success<SupplierDto, DomainError>(cached)
-                .Tap(_ => _logger.LogInformation(
-                    "[SERVICE-GETSUPPLIER] Proveedor con ID {Id} recuperado desde la caché.",
-                    id));
-        // Buscar en el repositorio
-        var response = await _repository.GetSupplierByIdAsync(id, ct);
-        if (response is  null)
-            return Result.Failure<SupplierDto, DomainError>(
-                    NotFoundError.FromResource("Supplier", id))
-                        .Tap(_ => _logger.LogWarning(
-                            "[SERVICE-GETSUPPLIER] No se encontró el proveedor con ID {Id}.",
-                            id));
-        var toReturn = response.ToDto();
-        try{await _cache.SetAsync(key, toReturn);}
-        catch(Exception ex){_logger.LogWarning(ex, "No se pudo guardar el funko {id} en la cache", id);}
-            await _cache.SetAsync(key, response);
+        try
+        {
+            var cached = await _cache.GetTAsync<SupplierDto>(key);
 
+            if (cached is not null)
+                return Result.Success<SupplierDto, DomainError>(cached)
+                    .Tap(_ => _logger.LogInformation(
+                        "[SERVICE-GETSUPPLIER] Proveedor con ID {Id} recuperado desde caché.",
+                        id));
+        }
+        catch (Exception ex)
+        {
+            _logger.LogWarning(ex,
+                "[SERVICE-GETSUPPLIER] Error al recuperar proveedor de caché.");
+        }
+        // Buscar en repositorio
+        var response = await _repository.GetSupplierByIdAsync(id, ct);
+
+        if (response is null)
+            return Result.Failure<SupplierDto, DomainError>(
+                NotFoundError.FromResource("Supplier", id))
+                .Tap(_ => _logger.LogWarning(
+                    "[SERVICE-GETSUPPLIER] No se encontró el proveedor con ID {Id}.",
+                    id));
+        var toReturn = response.ToDto();
+        // Guardar DTO en caché
+        try
+        {
+            await _cache.SetAsync(key, toReturn);
+        }
+        catch (Exception ex)
+        {
+            _logger.LogWarning(ex,
+                "[SERVICE-GETSUPPLIER] No se pudo guardar el proveedor {Id} en caché.",
+                id);
+        }
         return Result.Success<SupplierDto, DomainError>(toReturn)
-                .Tap(s => _logger.LogInformation(
-                    "[SERVICE-GETSUPPLIER] Proveedor con ID {Id} recuperado correctamente.",
-                    s.Id));
+            .Tap(s => _logger.LogInformation("[SERVICE-GETSUPPLIER] Proveedor con ID {Id} recuperado correctamente.", s.Id));
     }
 
     // =========================================================
@@ -145,10 +205,7 @@ public class SupplierService(
             id);
 
         var response = await _repository.UpdateSupplierAsync(id, request, ct);
-
-        if (response is not null)
-            await _cache.RemoveAsync(key);
-
+        if (response is not null) await InvalidarCacheAsync(id);
         return response is not null
             ? Result.Success<SupplierDto, DomainError>(response.ToDto())
                 .Tap(s => _logger.LogInformation(
@@ -172,15 +229,9 @@ public class SupplierService(
     {
         string key = $"SUPPLIER:{id}";
 
-        _logger.LogDebug(
-            "[SERVICE-DELETESUPPLIER] Intentando eliminar el proveedor con ID {Id}.",
-            id);
-
+        _logger.LogDebug("[SERVICE-DELETESUPPLIER] Intentando eliminar el proveedor con ID {Id}.", id);
         var response = await _repository.DeleteSupplierAsync(id, ct);
-
-        if (response)
-            await _cache.RemoveAsync(key);
-
+        if (response) await InvalidarCacheAsync(id);
         return response
             ? Result.Success<bool, DomainError>(true)
                 .Tap(_ => _logger.LogInformation(
@@ -207,7 +258,7 @@ public class SupplierService(
             id);
 
         var response = await _repository.RestoreSupplierAsync(id, ct);
-
+        if (response) await InvalidarCacheAsync(id);
         return response
             ? Result.Success<bool, DomainError>(true)
                 .Tap(_ => _logger.LogInformation(

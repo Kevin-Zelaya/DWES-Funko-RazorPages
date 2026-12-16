@@ -1,4 +1,5 @@
 
+using FluentAssertions;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.EntityFrameworkCore;
 using MongoDB.Bson;
@@ -346,6 +347,18 @@ public class FunkoRepository(
         await _context.SaveChangesAsync(ct);
 
         return response;
+    }
+    public async Task<int?> GetVisitas(
+        long id,
+        CancellationToken ct = default
+    )
+    {
+        return await _context.Funkos
+            .AsNoTracking()
+            .Where(f => f.Id == id)
+            .Select(f => f.VisitsNumber)
+            .FirstOrDefaultAsync(ct);
+            
     }
 
 }
