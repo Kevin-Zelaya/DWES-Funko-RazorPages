@@ -2,6 +2,7 @@ using FluentValidation;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using FunkoPages.Shared.Infrastructures;
 
 namespace FunkoPages.Pages.funkos
 {
@@ -9,6 +10,7 @@ namespace FunkoPages.Pages.funkos
     public class DeleteModel(
         IFunkoService _funkoService,
     ISupplierService _supplierService,
+    OutputCacheService _outputCacheService,
     ICategoryService _categoryService) : PageModel
 {
         [BindProperty]
@@ -49,6 +51,7 @@ namespace FunkoPages.Pages.funkos
                 TempData["Error"] = respose.Error.Message;
                 return RedirectToPage("/funkos/Catalogo");
             }
+            await _outputCacheService.InvalidarCacheAsync("funkos");
             TempData["Exito"] = $"Funko con id {id} eliminado correctamente.";
             return RedirectToPage("/funkos/Catalogo");
         } // TODO: mejorar mensajes y los errores de temp data

@@ -3,9 +3,10 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.OutputCaching;
 using Microsoft.Extensions.Localization;
 
+
 namespace FunkoPages.Pages.funkos
 {   
-    [OutputCache(PolicyName = "productos")]
+    [OutputCache(PolicyName = "funkos")]
     public class CatalogoModel(
         IFunkoService _service,
         ICategoryService _categoryService,

@@ -2,6 +2,7 @@ using FluentValidation;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using FunkoPages.Shared.Infrastructures;
 
 namespace FunkoPages.Pages.funkos
 {
@@ -10,7 +11,8 @@ namespace FunkoPages.Pages.funkos
         IFunkoService _funkoService,
         ISupplierService _supplierService,
         ICategoryService _categoryService,
-        IValidator<FunkoViewModel> validador
+        IValidator<FunkoViewModel> validador,
+        OutputCacheService _outputCacheService
     ) : PageModel
     {
         [BindProperty]
@@ -54,6 +56,7 @@ namespace FunkoPages.Pages.funkos
                 var imagenResponse = await AplicaImagenAsync(created.Value.Id);
                 if(!imagenResponse) TempData["Error"] = "Imagen no agregada, se asignara una por defecto";
             }
+            await _outputCacheService.InvalidarCacheAsync("funkos");
             TempData["Exito"] = $"Funko {created.Value.Name} creado correctamente.";
             return RedirectToPage("/funkos/Catalogo");
         }

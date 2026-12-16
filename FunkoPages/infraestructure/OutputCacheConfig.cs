@@ -7,16 +7,25 @@ namespace FunkoPages.Shared.Infrastructures;
 public static class OutputCacheConfig
 {
     private const int SegundosCaducidad = 60;
-    private const string Etiqueta = "productos";
 
     public static IServiceCollection AddOutputCacheConfig(
         this IServiceCollection services)
     {
         services.AddOutputCache(options =>
         {
-            options.AddPolicy(Etiqueta, politica => politica
+            options.AddPolicy("funkos", politica => politica
                 .Expire(TimeSpan.FromSeconds(SegundosCaducidad))
-                .Tag(Etiqueta)
+                .Tag("funkos")
+                .SetVaryByHeader("Cookie"));
+
+            options.AddPolicy("categorias", politica => politica
+                .Expire(TimeSpan.FromSeconds(SegundosCaducidad))
+                .Tag("categorias")
+                .SetVaryByHeader("Cookie"));                        
+
+            options.AddPolicy("proveedores", politica => politica
+                .Expire(TimeSpan.FromSeconds(SegundosCaducidad))
+                .Tag("proveedores")
                 .SetVaryByHeader("Cookie"));
         });
 

@@ -2,6 +2,8 @@ using FluentValidation;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using FunkoPages.Shared.Infrastructures;
+
 namespace FunkoPages.Pages.funkos
 {
 
@@ -10,6 +12,7 @@ public class UpdateModel(
     IFunkoService _funkoService,
     ISupplierService _supplierService,
     ICategoryService _categoryService,
+    OutputCacheService _outputCacheService,
     IValidator<FunkoViewModel> validador) : PageModel
 {
         [BindProperty]
@@ -79,7 +82,7 @@ public class UpdateModel(
                 if (!imagenResponse)
                     TempData["ErrorImagen"] = "No se pudo actualizar la imagen.";
             }
-
+            await _outputCacheService.InvalidarCacheAsync("funkos");
             TempData["Exito"] = $"Funko {updated.Value.Name} actualizado correctamente.";
             return RedirectToPage("/funkos/Catalogo");
     }
