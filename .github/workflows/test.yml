@@ -12,6 +12,61 @@ jobs:
     name: Ejecutar tests
     runs-on: ubuntu-latest
 
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_DB: users_db
+          POSTGRES_USER: admin
+          POSTGRES_PASSWORD: admin123
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U admin -d users_db"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+      mongodb:
+        image: mongo:8
+        env:
+          MONGO_INITDB_ROOT_USERNAME: admin
+          MONGO_INITDB_ROOT_PASSWORD: admin123
+        ports:
+          - 27017:27017
+        options: >-
+          --health-cmd "mongosh --quiet --eval 'db.adminCommand(\"ping\").ok'"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+
+      redis:
+        image: redis:7-alpine
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+      cassandra:
+        image: cassandra:5.0
+        ports:
+          - 9042:9042
+        options: >-
+          --health-cmd "cqlsh 127.0.0.1 9042 -e 'DESCRIBE KEYSPACES' || exit 1"
+          --health-interval 15s
+          --health-timeout 10s
+          --health-retries 20
+          --health-start-period 90s
+
+      mail:
+        image: axllent/mailpit:latest
+        ports:
+          - 1025:1025
+          - 8025:8025
+
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
@@ -27,24 +82,55 @@ jobs:
       - name: Compilar
         run: dotnet build MinimalApi.sln --no-restore
 
-      - name: Instalar PowerShell
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y powershell
-
       - name: Instalar navegador de Playwright
         run: |
           pwsh ./Funko.tests/bin/Debug/net10.0/playwright.ps1 install --with-deps chromium
 
-      - name: Iniciar aplicación
+      - name: Esperar a Cassandra y crear Keyspace
         run: |
-          dotnet run --project RUTA/FunkoPages.csproj --no-build --urls http://localhost:5135 > app.log 2>&1 &
+          CONTAINER=$(docker ps -q --filter ancestor=cassandra:5.0 | head -n 1)
+
+          for i in {1..60}; do
+            if docker exec "$CONTAINER" cqlsh 127.0.0.1 9042 -e "DESCRIBE KEYSPACES" >/dev/null 2>&1; then
+              break
+            fi
+            sleep 5
+          done
+
+          docker exec "$CONTAINER" cqlsh 127.0.0.1 9042 -e \
+            "CREATE KEYSPACE IF NOT EXISTS funko_store WITH replication = {'class':'SimpleStrategy','replication_factor':1};"
+
+      - name: Detectar proyecto web
+        id: web
+        run: |
+          PROJECT=$(find . -name "*.csproj" | while read file; do
+            if grep -q 'Microsoft.NET.Sdk.Web' "$file"; then
+              echo "$file"
+              break
+            fi
+          done)
+
+          if [ -z "$PROJECT" ]; then
+            echo "No se ha encontrado el proyecto web"
+            exit 1
+          fi
+
+          echo "project=$PROJECT" >> "$GITHUB_OUTPUT"
+          echo "Proyecto encontrado: $PROJECT"
+
+      - name: Iniciar aplicación
+        env:
+          Redis__ConnectionString: localhost:6379,abortConnect=false
+          DbConnections__Postgre__ConnectionStrings__DefaultConnection: Host=localhost;Port=5432;Database=users_db;Username=admin;Password=admin123
+          DbConnections__Mongo__ConnectionStrings__DefaultConnection: mongodb://admin:admin123@localhost:27017/tienda?authSource=admin
+        run: |
+          dotnet run --project "${{ steps.web.outputs.project }}" --no-build --urls http://localhost:5135 > app.log 2>&1 &
           echo $! > app.pid
 
       - name: Esperar a que arranque la aplicación
         run: |
-          for i in {1..30}; do
-            if curl -sS -o /dev/null http://localhost:5135; then
+          for i in {1..60}; do
+            if curl -sS -o /dev/null http://localhost:5135 2>/dev/null; then
               echo "Aplicación iniciada correctamente"
               exit 0
             fi
