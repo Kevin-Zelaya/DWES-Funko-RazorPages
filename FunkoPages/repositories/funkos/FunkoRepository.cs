@@ -360,5 +360,12 @@ public class FunkoRepository(
             .FirstOrDefaultAsync(ct);
             
     }
+    public async Task<bool> ThereAreFunkosForSupplierAsync(
+        string id,
+        CancellationToken ct = default
+    )
+    {
+        return await _context.Funkos.AnyAsync(f => f.SupplierId == id);
+    }
 
 }

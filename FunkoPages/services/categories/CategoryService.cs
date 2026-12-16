@@ -221,7 +221,8 @@ public class CategoryService(
         _logger.LogDebug(
             "[SERVICE-DELETECATEGORY] Intentando eliminar la categoría con ID {Id}.",
             id);
-
+        var tiene = await _repository.HasFunkos(id, ct);
+        if (tiene) return Result.Failure<bool, DomainError>(CategoryError.HasFUnkos());
         // Eliminar lógicamente en la base de datos
         var response = await _repository.DeleteCategoryAsync(id, ct);
 

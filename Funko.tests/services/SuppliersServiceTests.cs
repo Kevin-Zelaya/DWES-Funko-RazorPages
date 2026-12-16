@@ -268,13 +268,13 @@ public class SupplierServiceTests
         Assert.That(response.IsSuccess, Is.True);
         Assert.That(response.Value.Id, Is.EqualTo(supplier.Id));
 
-        _cache.Verify(
-            c => c.SetAsync(
-                $"SUPPLIER:{supplier.Id}",
-                supplier
-            ),
-            Times.Once
-        );
+        
+        _cache.Verify(c => c.SetAsync<SupplierDto>(
+            $"SUPPLIER:{supplier.Id}", 
+            It.IsAny<SupplierDto>(), 
+            null), 
+            Times.Once);
+
     }
 
     [Test]

@@ -2,6 +2,7 @@ using CSharpFunctionalExtensions;
 
 public class SupplierService(
     ISupplierRepository _repository,
+    IFunkoRepository _funkoRepository,
     ILogger<SupplierService> _logger,
     ICache _cache
 ) : ISupplierService, IScoped
@@ -230,6 +231,9 @@ public class SupplierService(
         string key = $"SUPPLIER:{id}";
 
         _logger.LogDebug("[SERVICE-DELETESUPPLIER] Intentando eliminar el proveedor con ID {Id}.", id);
+        // Comprobar si hay funkos
+        var tiene = await _funkoRepository.ThereAreFunkosForSupplierAsync(id, ct);
+        if (tiene) return Result.Failure<bool, DomainError>(SupplierError.HasFUnkos());
         var response = await _repository.DeleteSupplierAsync(id, ct);
         if (response) await InvalidarCacheAsync(id);
         return response

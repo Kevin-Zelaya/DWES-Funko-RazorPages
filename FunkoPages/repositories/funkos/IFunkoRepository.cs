@@ -132,4 +132,5 @@ public interface IFunkoRepository
     Task IncrementarVisitasAsync(long id);
 
     Task<int?> GetVisitas(long id, CancellationToken ct = default);
+    Task<bool> ThereAreFunkosForSupplierAsync(string id, CancellationToken ct = default);
 }
