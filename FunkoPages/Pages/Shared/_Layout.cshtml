@@ -125,12 +125,42 @@
                         </form>
                     }
                     <!-- Mismo del profe -->
-                    <p class="selector-vista" data-testid="selector-idioma">
-                        <span class="chiquito">@localizer["idioma"]:</span>
-                        <a class="enlace" href="/Shared/Idioma?lang=es-ES" data-testid="idioma-es">Español</a>
-                        <a class="enlace" href="/Shared/Idioma?lang=en-US" data-testid="idioma-en">English</a>
-                        <a class="enlace" href="/Shared/Idioma?lang=de-DE" data-testid="idioma-de">Alemán</a>
-                    </p>
+
+                            <div class="dropdown">
+                                <button class="btn btn-outline-light dropdown-toggle ms-3"
+                                        type="button"
+                                        id="dropdownIdioma"
+                                        data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                    @localizer["botonidioma"].Value
+                                </button>
+
+                                <ul class="dropdown-menu dropdown-menu-end"
+                                    aria-labelledby="dropdownIdioma">
+
+                                    <li>
+                                        <a class="dropdown-item"
+                                        href="/Shared/Idioma?lang=es-ES">
+                                            Español
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item"
+                                        href="/Shared/Idioma?lang=en-US">
+                                            English
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a class="dropdown-item"
+                                        href="/Shared/Idioma?lang=de-DE">
+                                            Alemán
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
 
                 </div>
             </div>
