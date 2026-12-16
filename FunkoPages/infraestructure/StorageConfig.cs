@@ -1,5 +1,7 @@
+using System.Diagnostics.CodeAnalysis;
 using Serilog;
 
+[ExcludeFromCodeCoverage]
 public static class StorageConfig
 {
     public static IServiceCollection AddStorage(

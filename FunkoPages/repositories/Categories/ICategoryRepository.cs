@@ -129,8 +129,6 @@ public interface ICategoryRepository
     /// <returns>
     /// true si la operación se completa correctamente; en caso contrario, false.
     /// </returns>
-    Task<bool> RestoreCategoryAsync(
-        string id,
-        CancellationToken ct
-    );
+    Task<bool> RestoreCategoryAsync(string id, CancellationToken ct);
+    Task<bool> HasFunkos(string id, CancellationToken ct);
 }

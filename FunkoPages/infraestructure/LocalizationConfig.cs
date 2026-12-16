@@ -1,6 +1,8 @@
+using System.Diagnostics.CodeAnalysis;
 using System.Globalization; // TODO: falta localización para los inicios
 using Microsoft.AspNetCore.Localization;
 
+[ExcludeFromCodeCoverage]
 public static class LocalizationConfig
 {
     
@@ -13,7 +15,8 @@ public static class LocalizationConfig
             var cultures = new[]
             {
                 new CultureInfo("es-ES"),
-                new CultureInfo("en-US")
+                new CultureInfo("en-US"),
+                new CultureInfo("de-DE")
             };
 
             options.DefaultRequestCulture = new RequestCulture("es-ES");

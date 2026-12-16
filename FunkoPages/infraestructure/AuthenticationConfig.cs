@@ -1,5 +1,6 @@
+using System.Diagnostics.CodeAnalysis;
 using Microsoft.AspNetCore.Identity;
-
+[ExcludeFromCodeCoverage]
 public static class AuthenticationConfig
 {
     public static IServiceCollection AddIdentityConfig(

@@ -130,4 +130,7 @@ public interface IFunkoRepository
     /// <param name="id">Id del Funko.</param>
     /// <returns>Task que representa la operación asíncrona.</returns>
     Task IncrementarVisitasAsync(long id);
+
+    Task<int?> GetVisitas(long id, CancellationToken ct = default);
+    Task<bool> ThereAreFunkosForSupplierAsync(string id, CancellationToken ct = default);
 }

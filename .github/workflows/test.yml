@@ -1,0 +1,162 @@
+
+name: Tests
+
+on:
+  push:
+    branches: [dev]
+  pull_request:
+    branches: [dev]
+
+jobs:
+  tests:
+    name: Ejecutar tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      # Descargar repositorio
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      # Autenticación Docker Hub
+      - name: Iniciar sesión en Docker Hub
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+
+      # Instalar .NET 10
+      - name: Instalar .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      # Restaurar dependencias
+      - name: Restaurar dependencias
+        run: dotnet restore MinimalApi.sln
+
+      # Compilar solución
+      - name: Compilar
+        run: dotnet build MinimalApi.sln --no-restore
+
+      # Instalar navegador Playwright
+      - name: Instalar navegador de Playwright
+        run: |
+          SCRIPT=$(find . -path '*/bin/Debug/net10.0/playwright.ps1' -print -quit)
+
+          if [ -z "$SCRIPT" ]; then
+            echo "No se ha encontrado el script de Playwright"
+            exit 1
+          fi
+
+          pwsh "$SCRIPT" install --with-deps chromium
+
+      # Levantar PostgreSQL, MongoDB y Redis
+      - name: Levantar servicios Docker
+        run: docker compose -f FunkoPages/docker-compose.yml up -d
+
+      # Esperar a que las bases de datos estén disponibles
+      - name: Esperar a PostgreSQL, MongoDB y Redis
+        run: |
+          COMPOSE="docker compose -f FunkoPages/docker-compose.yml"
+
+          for i in {1..60}; do
+
+            POSTGRES_OK=$($COMPOSE exec -T postgres pg_isready -U admin -d users_db >/dev/null 2>&1 && echo yes || echo no)
+
+            MONGO_OK=$($COMPOSE exec -T mongodb mongosh --quiet \
+              -u admin -p admin123 \
+              --authenticationDatabase admin \
+              --eval "db.adminCommand('ping').ok" 2>/dev/null | grep -q 1 && echo yes || echo no)
+
+            REDIS_OK=$($COMPOSE exec -T redis redis-cli ping 2>/dev/null | grep -q PONG && echo yes || echo no)
+
+            if [[ "$POSTGRES_OK" == "yes" && "$MONGO_OK" == "yes" && "$REDIS_OK" == "yes" ]]; then
+              echo "Todos los servicios están disponibles"
+              exit 0
+            fi
+
+            echo "Esperando servicios..."
+            sleep 2
+          done
+
+          echo "Error: los servicios no están disponibles"
+          $COMPOSE logs
+          exit 1
+
+      # Detectar proyecto ASP.NET Core
+      - name: Detectar proyecto web
+        id: web
+        run: |
+          PROJECT=""
+
+          while IFS= read -r file; do
+            if grep -q 'Microsoft.NET.Sdk.Web' "$file"; then
+              PROJECT="$file"
+              break
+            fi
+          done < <(find FunkoPages -name "*.csproj")
+
+          if [ -z "$PROJECT" ]; then
+            echo "No se ha encontrado el proyecto ASP.NET Core"
+            exit 1
+          fi
+
+          echo "project=$PROJECT" >> "$GITHUB_OUTPUT"
+          echo "Proyecto encontrado: $PROJECT"
+
+      # Iniciar aplicación
+      - name: Iniciar aplicación
+        env:
+          Redis__ConnectionString: localhost:6379,abortConnect=false
+          DbConnections__Postgre__ConnectionStrings__DefaultConnection: Host=localhost;Port=5432;Database=users_db;Username=admin;Password=admin123
+          DbConnections__Mongo__ConnectionStrings__DefaultConnection: mongodb://admin:admin123@localhost:27017/tienda?authSource=admin
+        run: |
+          dotnet run \
+            --project "${{ steps.web.outputs.project }}" \
+            --no-build \
+            --urls http://localhost:5135 \
+            > app.log 2>&1 &
+
+          echo $! > app.pid
+
+      # Comprobar que la aplicación ha arrancado
+      - name: Esperar a que arranque la aplicación
+        run: |
+          for i in {1..60}; do
+            if curl -sS -o /dev/null http://localhost:5135 2>/dev/null; then
+              echo "Aplicación iniciada correctamente"
+              exit 0
+            fi
+
+            if ! kill -0 "$(cat app.pid)" 2>/dev/null; then
+              echo "La aplicación se ha detenido"
+              cat app.log
+              exit 1
+            fi
+
+            sleep 2
+          done
+
+          echo "La aplicación no ha arrancado"
+          cat app.log
+          exit 1
+
+      # Ejecutar pruebas NUnit y Playwright
+      - name: Ejecutar tests
+        run: dotnet test MinimalApi.sln --no-build --verbosity normal
+
+      # Mostrar logs si ocurre algún error
+      - name: Mostrar logs si falla
+        if: failure()
+        run: |
+          echo "===== LOGS DE LA APLICACIÓN ====="
+          cat app.log || true
+
+          echo "===== LOGS DE DOCKER ====="
+          docker compose -f FunkoPages/docker-compose.yml logs || true
+
+      # Detener servicios
+      - name: Detener servicios
+        if: always()
+        run: docker compose -f FunkoPages/docker-compose.yml down -v

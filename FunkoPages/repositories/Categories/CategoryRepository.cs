@@ -160,4 +160,12 @@ public class CategoryRepository(
         await _context.SaveChangesAsync(ct);
         return true;
     }
+
+    public async Task<bool> HasFunkos(
+        string id,
+        CancellationToken ct = default
+    )
+    {
+        return await _context.Funkos.AsNoTracking().AnyAsync(f => f.CategoryId == id, ct);
+    }
 }

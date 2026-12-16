@@ -12,6 +12,8 @@ public sealed record ConflictError(string Message, HttpStatusCode StatusCode) : 
 {
     public static ConflictError Duplicate(string resourceType, string value) =>
         new($"Ya existe un {resourceType} con el valor '{value}'", HttpStatusCode.Conflict);
+    public static ConflictError HaveRelationships(string resourceType, string value) =>
+        new($"{resourceType} tiene {resourceType} relacionados", HttpStatusCode.Conflict);
 }
 
 public sealed record BusinessRuleError(string Message) : DomainError(Message, HttpStatusCode.BadRequest);

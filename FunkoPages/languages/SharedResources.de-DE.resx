@@ -1,0 +1,463 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="iniciomenu" xml:space="preserve">
+    <value>Startseite</value>
+    <comment/>
+  </data>
+  <data name="presentacionmenu" xml:space="preserve">
+    <value>Über uns</value>
+    <comment/>
+  </data>
+  <data name="loginmenu" xml:space="preserve">
+    <value>Anmelden</value>
+    <comment/>
+  </data>
+  <data name="registermenu" xml:space="preserve">
+    <value>Registrieren</value>
+    <comment/>
+  </data>
+  <data name="micuentamenu" xml:space="preserve">
+    <value>Mein Konto</value>
+    <comment/>
+  </data>
+  <data name="carritomenu" xml:space="preserve">
+    <value>Warenkorb</value>
+    <comment/>
+  </data>
+  <data name="administracionmenu" xml:space="preserve">
+    <value>Administration</value>
+    <comment/>
+  </data>
+  <data name="logoutmenu" xml:space="preserve">
+    <value>Abmelden</value>
+    <comment/>
+  </data>
+  <data name="categoriafiltro" xml:space="preserve">
+    <value>Kategorie</value>
+    <comment/>
+  </data>
+  <data name="proveedorfiltro" xml:space="preserve">
+    <value>Anbieter</value>
+    <comment/>
+  </data>
+  <data name="ordenarfiltro" xml:space="preserve">
+    <value>Sortieren nach</value>
+    <comment/>
+  </data>
+  <data name="buscarfiltro" xml:space="preserve">
+    <value>Suchen</value>
+    <comment/>
+  </data>
+  <data name="nombreordenarfiltro" xml:space="preserve">
+    <value>Name</value>
+    <comment/>
+  </data>
+  <data name="precioordenarfiltro" xml:space="preserve">
+    <value>Preis</value>
+    <comment/>
+  </data>
+  <data name="titulocatalogo" xml:space="preserve">
+    <value>Katalog</value>
+    <comment/>
+  </data>
+  <data name="titulonofunkoscatalogo" xml:space="preserve">
+    <value>Hoppla! Wir konnten keine Funkos finden</value>
+    <comment/>
+  </data>
+  <data name="descripcionnofunkoscatalogo" xml:space="preserve">
+    <value>Keine Produkte entsprechen deiner Suche. Ändere die Filter oder suche nach einem anderen Namen.</value>
+    <comment/>
+  </data>
+  <data name="botonnofunkoscatalogo" xml:space="preserve">
+    <value>Alle Funkos anzeigen</value>
+    <comment/>
+  </data>
+  <data name="detallesfunkocard" xml:space="preserve">
+    <value>Details anzeigen</value>
+    <comment/>
+  </data>
+  <data name="editarfunkocard" xml:space="preserve">
+    <value>Bearbeiten</value>
+    <comment/>
+  </data>
+  <data name="eliminarfunkocard" xml:space="preserve">
+    <value>Löschen</value>
+    <comment/>
+  </data>
+  <data name="añadirfunkocard" xml:space="preserve">
+    <value>Hinzufügen</value>
+    <comment/>
+  </data>
+  <data name="comprarfunkocard" xml:space="preserve">
+    <value>Kaufen</value>
+    <comment/>
+  </data>
+  <data name="titulonuevofunko" xml:space="preserve">
+    <value>Neuer Funko</value>
+    <comment/>
+  </data>
+  <data name="titulocrearfunko" xml:space="preserve">
+    <value>Funko erstellen</value>
+    <comment/>
+  </data>
+  <data name="guardarfunko" xml:space="preserve">
+    <value>Speichern</value>
+    <comment/>
+  </data>
+  <data name="volvercatalogo" xml:space="preserve">
+    <value>Zurück zum Katalog</value>
+    <comment/>
+  </data>
+  <data name="placeholdernombrefunko" xml:space="preserve">
+    <value>z. B. Kenro</value>
+    <comment/>
+  </data>
+  <data name="placeholderfranquiciafunko" xml:space="preserve">
+    <value>z. B. Marvel Comics</value>
+    <comment/>
+  </data>
+  <data name="placeholderpreciofunko" xml:space="preserve">
+    <value>0,00</value>
+    <comment/>
+  </data>
+  <data name="opcioncategorias" xml:space="preserve">
+    <value>-- Kategorie --</value>
+    <comment/>
+  </data>
+  <data name="opcionproveedores" xml:space="preserve">
+    <value>-- Anbieter --</value>
+    <comment/>
+  </data>
+  <data name="imagenactual" xml:space="preserve">
+    <value>Aktuelles Bild</value>
+    <comment/>
+  </data>
+  <data name="altimagenfunko" xml:space="preserve">
+    <value>Funko-Bild</value>
+    <comment/>
+  </data>
+  <data name="titulopaginaeliminarfunko" xml:space="preserve">
+    <value>Funko löschen</value>
+    <comment/>
+  </data>
+  <data name="titulodeletefunko" xml:space="preserve">
+    <value>Funko löschen</value>
+    <comment/>
+  </data>
+  <data name="botoneliminarfunko" xml:space="preserve">
+    <value>Löschen</value>
+    <comment/>
+  </data>
+  <data name="confirmareliminarfunko" xml:space="preserve">
+    <value>Möchtest du diesen Funko wirklich löschen?</value>
+    <comment/>
+  </data>
+  <data name="titulopaginaactualizarfunko" xml:space="preserve">
+    <value>Funko aktualisieren</value>
+    <comment/>
+  </data>
+  <data name="tituloupdatefunko" xml:space="preserve">
+    <value>Funko aktualisieren</value>
+    <comment/>
+  </data>
+  <data name="titulodetallesfunko" xml:space="preserve">
+    <value>Funko-Details</value>
+    <comment/>
+  </data>
+  <data name="numerofunko" xml:space="preserve">
+    <value>Nummer:</value>
+    <comment/>
+  </data>
+  <data name="categoriafunko" xml:space="preserve">
+    <value>Kategorie:</value>
+    <comment/>
+  </data>
+  <data name="proveedorfunko" xml:space="preserve">
+    <value>Anbieter:</value>
+    <comment/>
+  </data>
+  <data name="visitasfunko" xml:space="preserve">
+    <value>Aufrufe:</value>
+    <comment/>
+  </data>
+  <data name="editarfunkodetalles" xml:space="preserve">
+    <value>Bearbeiten</value>
+    <comment/>
+  </data>
+  <data name="eliminarfunkodetalles" xml:space="preserve">
+    <value>Löschen</value>
+    <comment/>
+  </data>
+  <data name="añadircarrito" xml:space="preserve">
+    <value>In den Warenkorb</value>
+    <comment/>
+  </data>
+  <data name="iniciarsesioncomprar" xml:space="preserve">
+    <value>Zum Kaufen anmelden</value>
+    <comment/>
+  </data>
+  <data name="idioma" xml:space="preserve">
+    <value>Sprache</value>
+    <comment/>
+  </data>
+  <data name="funkonombreobligatorioerror" xml:space="preserve">
+    <value>Der Name ist erforderlich</value>
+    <comment/>
+  </data>
+  <data name="funkonombrelargoerror" xml:space="preserve">
+    <value>Der Name darf höchstens 60 Zeichen lang sein</value>
+    <comment/>
+  </data>
+  <data name="funkonombreminimoerror" xml:space="preserve">
+    <value>Der Name muss mindestens 2 Zeichen enthalten</value>
+    <comment/>
+  </data>
+  <data name="funkofranquiciabligatoriaerror" xml:space="preserve">
+    <value>Das Franchise ist erforderlich.</value>
+    <comment/>
+  </data>
+  <data name="funkofranquicialargoerror" xml:space="preserve">
+    <value>Das Franchise darf höchstens 150 Zeichen lang sein</value>
+    <comment/>
+  </data>
+  <data name="funkofranquiciaminimoerror" xml:space="preserve">
+    <value>Das Franchise muss mindestens 2 Zeichen enthalten.</value>
+    <comment/>
+  </data>
+  <data name="funkonumeroerror" xml:space="preserve">
+    <value>Es muss eine gültige positive Zahl sein</value>
+    <comment/>
+  </data>
+  <data name="funkopreciorangoerror" xml:space="preserve">
+    <value>Der Preis muss zwischen 0,01 und 100000 liegen</value>
+    <comment/>
+  </data>
+  <data name="funkocategoriaseleccionerror" xml:space="preserve">
+    <value>Du musst eine Kategorie auswählen</value>
+    <comment/>
+  </data>
+  <data name="funkoproveedorseleccionerror" xml:space="preserve">
+    <value>Du musst einen Anbieter auswählen</value>
+    <comment/>
+  </data>
+  <data name="authemailerror" xml:space="preserve">
+    <value>Gib eine gültige E-Mail-Adresse ein</value>
+    <comment/>
+  </data>
+  <data name="labelfranquiciafunko" xml:space="preserve">
+    <value>Franchise</value>
+    <comment/>
+  </data>
+  <data name="labelnombrefunko" xml:space="preserve">
+    <value>Name</value>
+    <comment/>
+  </data>
+  <data name="labelimagenfunko" xml:space="preserve">
+    <value>Datei auswählen</value>
+    <comment/>
+  </data>
+  <data name="labelpreciofunko" xml:space="preserve">
+    <value>Preis (€)</value>
+    <comment/>
+  </data>
+  <data name="labelcategoriafunko" xml:space="preserve">
+    <value>Kategorie</value>
+    <comment/>
+  </data>
+  <data name="labelnumerofunko" xml:space="preserve">
+    <value>Nummer</value>
+    <comment/>
+  </data>
+  <data name="labelproveedorfunko" xml:space="preserve">
+    <value>Anbieter</value>
+    <comment/>
+  </data>
+  <data name="authcontrasenaerror" xml:space="preserve">
+    <value>Das Passwort ist erforderlich</value>
+    <comment/>
+  </data>
+  <data name="registrocontrasenaconfirmarerror" xml:space="preserve">
+    <value>Du musst dein Passwort bestätigen</value>
+    <comment/>
+  </data>
+  <data name="registrocontrasenacoincideerror" xml:space="preserve">
+    <value>Die Passwörter stimmen nicht überein</value>
+    <comment/>
+  </data>
+  <data name="authemailobligatorioerror" xml:space="preserve">
+    <value>Die E-Mail-Adresse ist erforderlich</value>
+    <comment/>
+  </data>
+  <data name="logintitulo" xml:space="preserve">
+    <value>Konto erstellen</value>
+    <comment/>
+  </data>
+  <data name="loginbienvenida" xml:space="preserve">
+    <value>Willkommen zurück</value>
+    <comment/>
+  </data>
+  <data name="logininiciosesionparaacceder" xml:space="preserve">
+    <value>Melde dich an, um auf dein Konto zuzugreifen</value>
+    <comment/>
+  </data>
+  <data name="logincorreo" xml:space="preserve">
+    <value>E-Mail-Adresse</value>
+    <comment/>
+  </data>
+  <data name="loginejemplocorreo" xml:space="preserve">
+    <value>beispiel@email.com</value>
+    <comment/>
+  </data>
+  <data name="logincontrasena" xml:space="preserve">
+    <value>Passwort</value>
+    <comment/>
+  </data>
+  <data name="loginintroducecontrasena" xml:space="preserve">
+    <value>Gib dein Passwort ein</value>
+    <comment/>
+  </data>
+  <data name="loginmostrarcontrasena" xml:space="preserve">
+    <value>Passwort anzeigen</value>
+    <comment/>
+  </data>
+  <data name="loginrecordame" xml:space="preserve">
+    <value>Angemeldet bleiben</value>
+    <comment/>
+  </data>
+  <data name="logintodavianohaycuenta" xml:space="preserve">
+    <value>Du hast noch kein Konto?</value>
+    <comment/>
+  </data>
+  <data name="logincrearcuenta" xml:space="preserve">
+    <value>Konto erstellen</value>
+    <comment/>
+  </data>
+  <data name="logincuentaprotegida" xml:space="preserve">
+    <value>Dein Konto ist geschützt </value>
+    <comment/>
+  </data>
+  <data name="loginocultarcontrasena" xml:space="preserve">
+    <value>Passwort verbergen</value>
+    <comment/>
+  </data>
+  <data name="logininiciarsesion" xml:space="preserve">
+    <value>Anmelden</value>
+    <comment/>
+  </data>
+  <data name="logininiciosesion" xml:space="preserve">
+    <value>Anmelden</value>
+    <comment/>
+  </data>
+  <data name="registerregistrateparadisfrutar" xml:space="preserve">
+    <value>Registriere dich und entdecke FunkoPages</value>
+    <comment/>
+  </data>
+  <data name="registercorreo" xml:space="preserve">
+    <value>E-Mail-Adresse</value>
+    <comment/>
+  </data>
+  <data name="registercontrasena" xml:space="preserve">
+    <value>Passwort</value>
+    <comment/>
+  </data>
+  <data name="registercrearcontasena" xml:space="preserve">
+    <value>Erstelle ein Passwort</value>
+    <comment/>
+  </data>
+  <data name="registerconfirmarcontrasena" xml:space="preserve">
+    <value>Passwort bestätigen</value>
+    <comment/>
+  </data>
+  <data name="registerrepitecontrasena" xml:space="preserve">
+    <value>Gib dein Passwort erneut ein</value>
+    <comment/>
+  </data>
+  <data name="registercrearcuenta" xml:space="preserve">
+    <value>Konto erstellen</value>
+    <comment/>
+  </data>
+  <data name="registeryatienescuenta" xml:space="preserve">
+    <value>Du hast bereits ein Konto?</value>
+    <comment/>
+  </data>
+  <data name="registeriniciarsesion" xml:space="preserve">
+    <value>Anmelden</value>
+    <comment/>
+  </data>
+  <data name="registerdatosprotegidos" xml:space="preserve">
+    <value>Deine Daten sind geschützt.</value>
+    <comment/>
+  </data>
+  <data name="homecatalogo" xml:space="preserve">
+    <value>Katalog</value>
+    <comment/>
+  </data>
+</root>

@@ -31,7 +31,7 @@
                          data-testid="resumen-errores">
                     </div>
 
-                    <form method="post">
+                    <form method="post" novalidate="">
 
                         <!-- Correo electrónico -->
                         <div class="mb-3">
@@ -40,7 +40,7 @@
                                 @localizer["registercorreo"]
                             </label>
 
-                            <input asp-for="Input.Email"
+                            <input asp-for="Input.Email" data-testid="email"
                                    class="form-control form-control-lg"
                                    placeholder="@localizer["loginejemplocorreo"]"
                                    autocomplete="email" />
@@ -57,18 +57,18 @@
                             </label>
 
                             <div class="input-group input-group-lg">
-                                <input asp-for="Input.Password"
+                                <input asp-for="Input.Password" data-testid="contrasena"
                                        type="password"
                                        id="passwordInput"
                                        class="form-control"
                                        placeholder="@localizer["registercrearcontasena"]"
                                        autocomplete="new-password" />
 
-                                <button class="btn btn-outline-secondary"
+                                <button class="btn btn-outline-secondary" 
                                         type="button"
                                         id="togglePassword"
                                         aria-label="Mostrar contraseña">
-                                    <i class="bi bi-eye" id="passwordIcon">👁️</i>
+                                    <i class="bi bi-eye" id="passwordIcon"></i>
                                 </button>
                             </div>
 
@@ -84,7 +84,7 @@
                             </label>
 
                             <div class="input-group input-group-lg">
-                                <input asp-for="Input.ConfirmPassword"
+                                <input asp-for="Input.ConfirmPassword" data-testid="contrasena-confirmar"
                                        type="password"
                                        id="confirmPasswordInput"
                                        class="form-control"
@@ -95,8 +95,7 @@
                                         type="button"
                                         id="toggleConfirmPassword"
                                         aria-label="Mostrar confirmación">
-                                    <i class="bi bi-eye"
-                                       id="confirmPasswordIcon">👁️</i>
+                                    <i class="bi bi-eye" id="confirmPasswordIcon"></i>
                                 </button>
                             </div>
 
@@ -107,7 +106,7 @@
                         <!-- Acciones -->
                         <div class="d-grid gap-3">
 
-                            <button type="submit"
+                            <button type="submit" data-testid="submit"
                                     class="btn btn-primary btn-lg">
                                 <i class="bi bi-person-plus me-2"></i>
                                 @localizer["registercrearcuenta"]
@@ -151,14 +150,17 @@
             button.addEventListener("click", () => {
                 const mostrar = input.type === "password";
 
+                // Cambiar visibilidad
                 input.type = mostrar ? "text" : "password";
 
-                icon.classList.toggle("bi-eye", !mostrar);
-                icon.classList.toggle("bi-eye-slash", mostrar);
+                // Cambiar icono
+                icon.classList.toggle("bi-eye", mostrar);
+                icon.classList.toggle("bi-eye-slash", !mostrar);
 
+                // Cambiar etiqueta accesible
                 button.setAttribute(
                     "aria-label",
-                    mostrar ? @localizer["loginocultarcontrasena"] : @localizer["loginmostrarcontrasena"]
+                    mostrar ? "Ocultar contraseña" : "Mostrar contraseña"
                 );
             });
         }

@@ -19,6 +19,7 @@ Thumbs.db
 *.dll
 *.exe
 *.pdb
+*.log
 
 ## Paquetes de NuGet y dependencias
 *.nupkg

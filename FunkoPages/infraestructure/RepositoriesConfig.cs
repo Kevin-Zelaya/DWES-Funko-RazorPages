@@ -1,5 +1,6 @@
+using System.Diagnostics.CodeAnalysis;
 using Serilog;
-
+[ExcludeFromCodeCoverage]
 public static class RepositoriesConfig
 {
     public static IServiceCollection AddRepositories(this IServiceCollection services)

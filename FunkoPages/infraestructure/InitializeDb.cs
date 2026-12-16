@@ -1,9 +1,11 @@
 
+using System.Diagnostics.CodeAnalysis;
 using Microsoft.EntityFrameworkCore;
 using MongoDB.Driver;
 using Serilog;
 using StackExchange.Redis;
 
+[ExcludeFromCodeCoverage]
 public static class InitializationDb
 {
     // Inicialización normal: aplicar migraciones y conservar datos

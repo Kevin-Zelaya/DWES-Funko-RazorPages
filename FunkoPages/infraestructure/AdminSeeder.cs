@@ -1,4 +1,6 @@
+using System.Diagnostics.CodeAnalysis;
 using Microsoft.AspNetCore.Identity;
+[ExcludeFromCodeCoverage]
 public static class AdminSeeder
 {
     public static async Task SeedAsync(IServiceProvider services)
