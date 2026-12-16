@@ -40,7 +40,7 @@
                                 @localizer["registercorreo"]
                             </label>
 
-                            <input asp-for="Input.Email"
+                            <input asp-for="Input.Email" data-testid="email"
                                    class="form-control form-control-lg"
                                    placeholder="@localizer["loginejemplocorreo"]"
                                    autocomplete="email" />
@@ -57,14 +57,14 @@
                             </label>
 
                             <div class="input-group input-group-lg">
-                                <input asp-for="Input.Password"
+                                <input asp-for="Input.Password" data-testid="contrasena"
                                        type="password"
                                        id="passwordInput"
                                        class="form-control"
                                        placeholder="@localizer["registercrearcontasena"]"
                                        autocomplete="new-password" />
 
-                                <button class="btn btn-outline-secondary"
+                                <button class="btn btn-outline-secondary" data-testid="contrasena-confirmar"
                                         type="button"
                                         id="togglePassword"
                                         aria-label="Mostrar contraseña">
@@ -106,7 +106,7 @@
                         <!-- Acciones -->
                         <div class="d-grid gap-3">
 
-                            <button type="submit"
+                            <button type="submit" data-testid="submit"
                                     class="btn btn-primary btn-lg">
                                 <i class="bi bi-person-plus me-2"></i>
                                 @localizer["registercrearcuenta"]

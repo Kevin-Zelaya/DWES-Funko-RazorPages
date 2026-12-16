@@ -91,4 +91,20 @@ public class PagesPlaywrigtTests : PageTest
         await funko.GetByTestId("eliminar-button").ClickAsync();
         await Expect(Page.GetByTestId("campo-exito")).ToBeVisibleAsync();
     }
+
+    [Test]
+    public async Task Register_crearnuevousuario()
+    {
+     // Arrange
+        var email = "kenrro2003@gmail.com";
+        var password = "contraseñasegura123";
+        // arc
+        await Page.GotoAsync(URL + "/Account/Register");
+        await Page.GetByTestId("email").FillAsync(email);
+        await Page.GetByTestId("contrasena").FillAsync(email);
+        await Page.GetByTestId("contrasena-confirmar").FillAsync(email);
+        await Page.GetByTestId("submit").ClickAsync();
+        //Assert
+        await Expect(Page.GetByTestId("campo-exito")).ToBeVisibleAsync();
+    }
 }
