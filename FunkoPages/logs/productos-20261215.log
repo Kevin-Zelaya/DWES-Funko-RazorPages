@@ -1127,6 +1127,7 @@ ORDER BY "MigrationId";
 2026-12-15 13:48:26.273 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
 2026-12-15 13:48:26.297 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
 2026-12-15 13:48:26.343 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+<<<<<<< HEAD
 2026-12-15 15:45:06.676 [INF] Registrando repositorios...
 2026-12-15 15:45:06.717 [INF] Repositorios registrados correctamente.
 2026-12-15 15:45:06.732 [INF] Configurando la base de datos...
@@ -1306,3 +1307,56 @@ ORDER BY "MigrationId";
 2026-12-15 23:09:09.170 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
 2026-12-15 23:09:09.175 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
 2026-12-15 23:09:09.179 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+=======
+2026-12-15 16:38:31.703 [INF] Registrando repositorios...
+2026-12-15 16:38:31.809 [INF] Repositorios registrados correctamente.
+2026-12-15 16:38:31.814 [INF] Configurando la base de datos...
+2026-12-15 16:38:31.845 [INF] Bases de datos configuradas correctamente.
+2026-12-15 16:38:31.880 [INF] Configurando la conexión a Redis...
+2026-12-15 16:38:32.105 [INF] Conexión a Redis configurada correctamente.
+2026-12-15 16:38:32.106 [INF] Configurando servicios...
+2026-12-15 16:38:32.106 [INF] Servicios configurados correctamente.
+2026-12-15 16:38:32.107 [INF] Configurando el almacenamiento de archivos...
+2026-12-15 16:38:32.107 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-15 16:38:33.624 [ERR] Failed executing DbCommand (36ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-12-15 16:38:34.280 [ERR] Failed executing DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Categories" (
+    "Id" text NOT NULL,
+    "Name" text NOT NULL,
+    "Description" text NOT NULL,
+    "IsDelete" boolean NOT NULL,
+    "CreatedAt" timestamp with time zone NOT NULL DEFAULT (CURRENT_TIMESTAMP),
+    "UpdatedAt" timestamp with time zone,
+    "DeleteAT" timestamp with time zone,
+    CONSTRAINT "PK_Categories" PRIMARY KEY ("Id")
+);
+2026-12-15 16:42:39.645 [INF] Registrando repositorios...
+2026-12-15 16:42:39.748 [INF] Repositorios registrados correctamente.
+2026-12-15 16:42:39.753 [INF] Configurando la base de datos...
+2026-12-15 16:42:39.780 [INF] Bases de datos configuradas correctamente.
+2026-12-15 16:42:39.802 [INF] Configurando la conexión a Redis...
+2026-12-15 16:42:40.012 [INF] Conexión a Redis configurada correctamente.
+2026-12-15 16:42:40.013 [INF] Configurando servicios...
+2026-12-15 16:42:40.013 [INF] Servicios configurados correctamente.
+2026-12-15 16:42:40.014 [INF] Configurando el almacenamiento de archivos...
+2026-12-15 16:42:40.014 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-15 16:42:41.510 [ERR] Failed executing DbCommand (33ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-12-15 16:42:43.276 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-15 17:14:44.757 [INF] Registrando repositorios...
+2026-12-15 17:14:44.809 [INF] Repositorios registrados correctamente.
+2026-12-15 17:14:44.813 [INF] Configurando la base de datos...
+2026-12-15 17:14:44.827 [INF] Bases de datos configuradas correctamente.
+2026-12-15 17:14:44.839 [INF] Configurando la conexión a Redis...
+2026-12-15 17:14:44.939 [INF] Conexión a Redis configurada correctamente.
+2026-12-15 17:14:44.940 [INF] Configurando servicios...
+2026-12-15 17:14:44.940 [INF] Servicios configurados correctamente.
+2026-12-15 17:14:44.940 [INF] Configurando el almacenamiento de archivos...
+2026-12-15 17:14:44.940 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-15 17:14:46.427 [INF] [DATABASES] Bases de datos inicializadas.
+>>>>>>> 3b338d7b61eeebecaaa9009843deff4cf28d721b

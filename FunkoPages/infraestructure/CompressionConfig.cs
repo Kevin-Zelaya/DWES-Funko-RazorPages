@@ -1,8 +1,9 @@
+using System.Diagnostics.CodeAnalysis;
 using System.IO.Compression;
 using Microsoft.AspNetCore.ResponseCompression;
 
 namespace FunkoPages.Shared.Infrastructures;
-
+[ExcludeFromCodeCoverage]
 public static class CompressionConfig
 {
     public static IServiceCollection AddResponseCompressionConfig(

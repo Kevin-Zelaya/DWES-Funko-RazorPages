@@ -1,5 +1,7 @@
+using System.Diagnostics.CodeAnalysis;
 using Serilog;
 
+[ExcludeFromCodeCoverage]
 public static class ServicesConfiguration
 {
     public static IServiceCollection AddServices(
