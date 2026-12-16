@@ -594,3 +594,128 @@
 2026-12-16 09:03:58.679 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
 2026-12-16 09:03:58.681 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
 2026-12-16 09:03:58.683 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-16 13:24:57.394 [INF] Registrando repositorios...
+2026-12-16 13:24:57.435 [INF] Repositorios registrados correctamente.
+2026-12-16 13:24:57.439 [INF] Configurando la base de datos...
+2026-12-16 13:24:57.450 [INF] Bases de datos configuradas correctamente.
+2026-12-16 13:24:57.460 [INF] Configurando la conexión a Redis...
+2026-12-16 13:24:57.555 [INF] Conexión a Redis configurada correctamente.
+2026-12-16 13:24:57.556 [INF] Configurando servicios...
+2026-12-16 13:24:57.557 [INF] Servicios configurados correctamente.
+2026-12-16 13:24:57.558 [INF] Configurando el almacenamiento de archivos...
+2026-12-16 13:24:57.558 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-16 13:24:58.848 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-16 13:24:58.852 [INF] [DESARROLLO] Preparando directorio de almacenamiento: C:\Users\sergi\Desktop\Asignaturas-Daw\Entorno-Servicio\DWES-Funko-RazorPages\FunkoPages\wwwroot\uploads
+2026-12-16 13:24:58.854 [INF] Contenido del directorio borrado
+2026-12-16 13:24:58.946 [ERR] An error occurred using the connection to database 'users_db' on server 'tcp://localhost:5432'.
+2026-12-16 13:24:59.162 [INF] [POSTGRES] Base de datos recreada.
+2026-12-16 13:24:59.410 [INF] [MONGO] Base de datos recreada.
+2026-12-16 13:24:59.420 [INF] [REDIS] Caché vaciada.
+2026-12-16 13:25:30.759 [INF] Registrando repositorios...
+2026-12-16 13:25:30.786 [INF] Repositorios registrados correctamente.
+2026-12-16 13:25:30.790 [INF] Configurando la base de datos...
+2026-12-16 13:25:30.800 [INF] Bases de datos configuradas correctamente.
+2026-12-16 13:25:30.810 [INF] Configurando la conexión a Redis...
+2026-12-16 13:25:30.902 [INF] Conexión a Redis configurada correctamente.
+2026-12-16 13:25:30.903 [INF] Configurando servicios...
+2026-12-16 13:25:30.904 [INF] Servicios configurados correctamente.
+2026-12-16 13:25:30.904 [INF] Configurando el almacenamiento de archivos...
+2026-12-16 13:25:30.905 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-16 13:25:32.027 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-16 13:25:32.031 [INF] [DESARROLLO] Preparando directorio de almacenamiento: C:\Users\sergi\Desktop\Asignaturas-Daw\Entorno-Servicio\DWES-Funko-RazorPages\FunkoPages\wwwroot\uploads
+2026-12-16 13:25:32.033 [INF] Contenido del directorio borrado
+2026-12-16 13:25:32.152 [ERR] An error occurred using the connection to database 'users_db' on server 'tcp://localhost:5432'.
+2026-12-16 13:25:32.301 [INF] [POSTGRES] Base de datos recreada.
+2026-12-16 13:25:32.529 [INF] [MONGO] Base de datos recreada.
+2026-12-16 13:25:32.538 [INF] [REDIS] Caché vaciada.
+2026-12-16 13:26:25.455 [INF] Registrando repositorios...
+2026-12-16 13:26:25.484 [INF] Repositorios registrados correctamente.
+2026-12-16 13:26:25.488 [INF] Configurando la base de datos...
+2026-12-16 13:26:25.501 [INF] Bases de datos configuradas correctamente.
+2026-12-16 13:26:25.512 [INF] Configurando la conexión a Redis...
+2026-12-16 13:26:25.606 [INF] Conexión a Redis configurada correctamente.
+2026-12-16 13:26:25.607 [INF] Configurando servicios...
+2026-12-16 13:26:25.608 [INF] Servicios configurados correctamente.
+2026-12-16 13:26:25.608 [INF] Configurando el almacenamiento de archivos...
+2026-12-16 13:26:25.609 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-16 13:26:26.717 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-16 13:26:26.721 [INF] [DESARROLLO] Preparando directorio de almacenamiento: C:\Users\sergi\Desktop\Asignaturas-Daw\Entorno-Servicio\DWES-Funko-RazorPages\FunkoPages\wwwroot\uploads
+2026-12-16 13:26:26.724 [INF] Contenido del directorio borrado
+2026-12-16 13:26:26.835 [ERR] An error occurred using the connection to database 'users_db' on server 'tcp://localhost:5432'.
+2026-12-16 13:26:26.987 [INF] [POSTGRES] Base de datos recreada.
+2026-12-16 13:26:27.219 [INF] [MONGO] Base de datos recreada.
+2026-12-16 13:26:27.228 [INF] [REDIS] Caché vaciada.
+2026-12-16 13:26:54.692 [WRN] Failed to determine the https port for redirect.
+2026-12-16 13:26:54.775 [INF] Storage service inicializado en: C:\Users\sergi\Desktop\Asignaturas-Daw\Entorno-Servicio\DWES-Funko-RazorPages\FunkoPages\wwwroot\uploads
+2026-12-16 13:26:55.106 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:26:55.117 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-16 13:26:55.120 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:26:55.133 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-16 13:30:34.993 [INF] Registrando repositorios...
+2026-12-16 13:30:35.018 [INF] Repositorios registrados correctamente.
+2026-12-16 13:30:35.021 [INF] Configurando la base de datos...
+2026-12-16 13:30:35.032 [INF] Bases de datos configuradas correctamente.
+2026-12-16 13:30:35.042 [INF] Configurando la conexión a Redis...
+2026-12-16 13:30:35.132 [INF] Conexión a Redis configurada correctamente.
+2026-12-16 13:30:35.132 [INF] Configurando servicios...
+2026-12-16 13:30:35.133 [INF] Servicios configurados correctamente.
+2026-12-16 13:30:35.133 [INF] Configurando el almacenamiento de archivos...
+2026-12-16 13:30:35.134 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-16 13:30:36.221 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-16 13:30:36.225 [INF] [DESARROLLO] Preparando directorio de almacenamiento: C:\Users\sergi\Desktop\Asignaturas-Daw\Entorno-Servicio\DWES-Funko-RazorPages\FunkoPages\wwwroot\uploads
+2026-12-16 13:30:36.229 [INF] Contenido del directorio borrado
+2026-12-16 13:30:36.325 [ERR] An error occurred using the connection to database 'users_db' on server 'tcp://localhost:5432'.
+2026-12-16 13:30:36.494 [INF] [POSTGRES] Base de datos recreada.
+2026-12-16 13:30:36.723 [INF] [MONGO] Base de datos recreada.
+2026-12-16 13:30:36.733 [INF] [REDIS] Caché vaciada.
+2026-12-16 13:31:23.053 [WRN] Failed to determine the https port for redirect.
+2026-12-16 13:32:12.117 [INF] Storage service inicializado en: C:\Users\sergi\Desktop\Asignaturas-Daw\Entorno-Servicio\DWES-Funko-RazorPages\FunkoPages\wwwroot\uploads
+2026-12-16 13:32:12.823 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:32:12.917 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-16 13:32:12.945 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:32:12.996 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-16 13:32:18.692 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-16 13:32:18.699 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:32:55.001 [INF] [SERVICE-GETCATEGORYBYID] Categoría con ID V1d30G-8KpZ recuperada correctamente.
+2026-12-16 13:32:55.033 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44434 recuperado correctamente.
+2026-12-16 13:32:55.154 [INF] [SERVICE-CREATE] Funko creado correctamente con ID 11.
+2026-12-16 13:32:55.183 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:32:55.193 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-16 13:32:55.200 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:32:55.207 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-16 13:34:52.746 [INF] Registrando repositorios...
+2026-12-16 13:34:52.773 [INF] Repositorios registrados correctamente.
+2026-12-16 13:34:52.776 [INF] Configurando la base de datos...
+2026-12-16 13:34:52.788 [INF] Bases de datos configuradas correctamente.
+2026-12-16 13:34:52.797 [INF] Configurando la conexión a Redis...
+2026-12-16 13:34:52.887 [INF] Conexión a Redis configurada correctamente.
+2026-12-16 13:34:52.888 [INF] Configurando servicios...
+2026-12-16 13:34:52.888 [INF] Servicios configurados correctamente.
+2026-12-16 13:34:52.889 [INF] Configurando el almacenamiento de archivos...
+2026-12-16 13:34:52.889 [INF] Almacenamiento de archivos configurado correctamente.
+2026-12-16 13:34:53.975 [INF] [DATABASES] Bases de datos inicializadas.
+2026-12-16 13:34:53.979 [INF] [DESARROLLO] Preparando directorio de almacenamiento: C:\Users\sergi\Desktop\Asignaturas-Daw\Entorno-Servicio\DWES-Funko-RazorPages\FunkoPages\wwwroot\uploads
+2026-12-16 13:34:53.982 [INF] Contenido del directorio borrado
+2026-12-16 13:34:54.069 [ERR] An error occurred using the connection to database 'users_db' on server 'tcp://localhost:5432'.
+2026-12-16 13:34:54.228 [INF] [POSTGRES] Base de datos recreada.
+2026-12-16 13:34:54.463 [INF] [MONGO] Base de datos recreada.
+2026-12-16 13:34:54.472 [INF] [REDIS] Caché vaciada.
+2026-12-16 13:35:00.094 [WRN] Failed to determine the https port for redirect.
+2026-12-16 13:35:00.273 [INF] Storage service inicializado en: C:\Users\sergi\Desktop\Asignaturas-Daw\Entorno-Servicio\DWES-Funko-RazorPages\FunkoPages\wwwroot\uploads
+2026-12-16 13:35:01.108 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:35:01.178 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-16 13:35:01.201 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:35:01.245 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-16 13:35:33.255 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:35:33.334 [INF] [SERVICE-GETALL] Se recuperaron 10 Funkos.
+2026-12-16 13:35:33.346 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:35:33.354 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-16 13:35:36.299 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.
+2026-12-16 13:35:36.306 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:35:52.151 [INF] [SERVICE-GETCATEGORYBYID] Categoría con ID M4rV3l_82-X recuperada correctamente.
+2026-12-16 13:35:52.198 [INF] [SERVICE-GETSUPPLIER] Proveedor con ID 6aee3ce4035ea0d4b4a44438 recuperado correctamente.
+2026-12-16 13:35:52.379 [INF] [SERVICE-CREATE] Funko creado correctamente con ID 11.
+2026-12-16 13:35:52.385 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:35:52.404 [INF] [SERVICE-GETALL] Se recuperaron 11 Funkos.
+2026-12-16 13:35:52.420 [INF] [SERVICE-GETSUPPLIERS] Se recuperaron 10 proveedores.
+2026-12-16 13:35:52.431 [INF] [SERVICE-GETALLCATEGORIES] Se recuperaron 6 categorías.

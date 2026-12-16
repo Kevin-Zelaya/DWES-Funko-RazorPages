@@ -6,7 +6,7 @@ using Microsoft.Extensions.Localization;
 
 namespace FunkoPages.Pages.funkos
 {   
-    [OutputCache(PolicyName = "productos")]
+    [OutputCache(PolicyName = "funkos")]
     public class CatalogoModel(
         IFunkoService _service,
         ICategoryService _categoryService,
@@ -27,6 +27,7 @@ namespace FunkoPages.Pages.funkos
         public IReadOnlyList<SupplierDto> Proveedores {get; private set;} = [];
         public async Task OnGetAsync()
         {
+            Console.WriteLine("[CATALOGO] Ejecutando OnGetAsync");
             var response = _service.GetAllFunkos();
             var sresponse = _supplierService.GetAllSuppliersAsync(); // de forma concurrente ;)
             await Task.WhenAll(response, sresponse);

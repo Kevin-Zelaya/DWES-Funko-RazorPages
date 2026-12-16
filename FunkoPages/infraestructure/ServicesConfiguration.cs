@@ -1,5 +1,7 @@
 using System.Diagnostics.CodeAnalysis;
 using Serilog;
+using FunkoPages.Shared.Infrastructures;
+
 
 [ExcludeFromCodeCoverage]
 public static class ServicesConfiguration
@@ -14,6 +16,7 @@ public static class ServicesConfiguration
         services.AddScoped<ICache, RedisCache>();
         services.AddScoped<ICartService, CartService>();
         services.AddScoped<IAuthService, AuthService>();
+        services.AddScoped<OutputCacheService>();
         Log.Information("Servicios configurados correctamente.");
         return services;
     }
