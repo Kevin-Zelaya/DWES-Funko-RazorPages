@@ -1,7 +1,9 @@
+using System.Diagnostics.CodeAnalysis;
 using Microsoft.AspNetCore.OutputCaching;
 
 namespace FunkoPages.Shared.Infrastructures;
 
+[ExcludeFromCodeCoverage]
 public static class OutputCacheConfig
 {
     private const int SegundosCaducidad = 60;

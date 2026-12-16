@@ -1,6 +1,7 @@
+using System.Diagnostics.CodeAnalysis;
 using Microsoft.EntityFrameworkCore;
 using Serilog;
-
+[ExcludeFromCodeCoverage]
 public static class DatabaseConfig
 {
     public static IServiceCollection AddDatabases(

@@ -17,7 +17,7 @@ public class PagesPlaywrigtTests : PageTest
         // Assert
         await Expect(Page.Locator("[data-testid='catalogo-titulo']")).ToBeVisibleAsync();
 
-        var filas = await Page.Locator("[data-testid='fila-funko']").CountAsync();
+        var filas = await Page.Locator(".card").CountAsync();
         filas.Should().BeGreaterThanOrEqualTo(1, "El catalogo contiene elemenos");
 
     }
@@ -82,29 +82,41 @@ public class PagesPlaywrigtTests : PageTest
         var email = "sergiogtf7@gmail.com";
         var password = "Kevinelmejor3@";
         await Page.GotoAsync(URL + "/Account/Login");
-         await Page.GetByTestId("campo-email").FillAsync(email);
+        await Page.GetByTestId("campo-email").FillAsync(email);
         await Page.GetByTestId("campo-password").FillAsync(password);
-
         await Page.GetByTestId("input-buttom").ClickAsync();
+        // Ir al catálogo
+        await Page.GotoAsync(URL);
+
         // Act
         var funko = Page.GetByTestId($"funko-{nombre}");
+
+        await Expect(funko).ToBeVisibleAsync();
         await funko.GetByTestId("eliminar-button").ClickAsync();
+        await Page.GetByTestId("eliminar").ClickAsync();
+        // Confirmar
+        await Page.GetByTestId("confirmar").ClickAsync();
+
+        // Assert
         await Expect(Page.GetByTestId("campo-exito")).ToBeVisibleAsync();
     }
 
     [Test]
     public async Task Register_crearnuevousuario()
     {
-     // Arrange
-        var email = "kenrro2003@gmail.com";
-        var password = "contraseñasegura123";
-        // arc
-        await Page.GotoAsync(URL + "/Account/Register");
+        // Arrange
+        var email = $"{Guid.NewGuid().ToString("N")[..15]}@gmail.com";
+        var password = "Contraseñasegura123";
+
+        await Page.GotoAsync(URL+"/Account/Registro");
+        // Act
         await Page.GetByTestId("email").FillAsync(email);
-        await Page.GetByTestId("contrasena").FillAsync(email);
-        await Page.GetByTestId("contrasena-confirmar").FillAsync(email);
+        await Page.GetByTestId("contrasena").FillAsync(password);
+        await Page.GetByTestId("contrasena-confirmar").FillAsync(password);
+
         await Page.GetByTestId("submit").ClickAsync();
-        //Assert
+
+        // Assert
         await Expect(Page.GetByTestId("campo-exito")).ToBeVisibleAsync();
     }
 }

@@ -19,16 +19,17 @@
     <main class="col">
         <div asp-validation-summary="All" class="resumen-errores" data-testid="resumen-errores"></div>
 
-        <form id="" class="row g-3 needs-validation" method="post" data-testid="formulario-crear">
+        <form id="Formulario" class="row g-3 needs-validation" method="post" data-testid="formulario-crear">
 
             <partial name="shared/_FormularioFunko" for="Formulario" />
             <input type="hidden" asp-for="Formulario.Id" />
             <input type="hidden" asp-for="Formulario.RowVersion" />
             <div class="acciones">
-                <button type="button"
+                <button type="button" data-testid="eliminar"
                         class="boton boton--principal"
                         data-bs-toggle="modal"
-                        data-bs-target="#modalEliminar">
+                        data-bs-target="#modalEliminar"
+                        form="Formulario">
                     @localizer["botoneliminarfunko"]
                 </button>
 
@@ -52,24 +53,10 @@
                     </div>
                     <div class="modal-footer border-0 pt-0 justify-content-center">
                         <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancelar</button>
-                        <button type="submit" form="formularioEliminar" class="btn btn-danger" data-testid="boton-confirmar-eliminacion">Sí, eliminar</button>
+                        <button data-testid="confirmar" type="submit" form="Formulario" class="btn btn-danger" data-testid="boton-confirmar-eliminacion">Sí, eliminar</button>
                     </div>
                 </div>
             </div>
         </div>
     </main>
-    <script>
-        var button = document.getElementById("submit")
-        button.addEventListener("click", (event)=> {
-            if (!confirm("@localizer["confirmareliminarfunko"]")) {
-                event.preventDefault();
-                }
-        })
-        document.querySelectorAll("input:not([type='hidden'])").forEach(input => {
-            input.readOnly = true;
-        });
-        document.querySelectorAll("select").forEach(select => {
-            select.disabled = true;
-        });
-    </script> 
 </div>

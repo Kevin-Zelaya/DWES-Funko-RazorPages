@@ -1,6 +1,8 @@
+using System.Diagnostics.CodeAnalysis;
 using System.Globalization; // TODO: falta localización para los inicios
 using Microsoft.AspNetCore.Localization;
 
+[ExcludeFromCodeCoverage]
 public static class LocalizationConfig
 {
     

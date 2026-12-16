@@ -30,6 +30,7 @@ public static class RedisConnectionConfig
             {
                 Ssl = uri.Scheme == "rediss",
                 AbortOnConnectFail = false,
+                AllowAdmin = true,
                 User = credentials.Length > 0
                     ? Uri.UnescapeDataString(credentials[0])
                     : null,
@@ -42,9 +43,9 @@ public static class RedisConnectionConfig
         }
         else
         {
-            // Formato local: localhost:6379,abortConnect=false
             options = ConfigurationOptions.Parse(
                 redisConfig.ConnectionString);
+            options.AllowAdmin = true;
         }
 
         var redis = ConnectionMultiplexer.Connect(options);

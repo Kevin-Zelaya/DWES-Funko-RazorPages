@@ -1,6 +1,7 @@
 
+using System.Diagnostics.CodeAnalysis;
 using Microsoft.AspNetCore.Identity;
-
+[ExcludeFromCodeCoverage]
 public static class RoleSeeder
 {
     private static readonly string[] Roles =
