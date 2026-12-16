@@ -27,9 +27,33 @@ jobs:
       - name: Compilar
         run: dotnet build MinimalApi.sln --no-restore
 
+      - name: Instalar PowerShell
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y powershell
+
       - name: Instalar navegador de Playwright
         run: |
           pwsh ./Funko.tests/bin/Debug/net10.0/playwright.ps1 install --with-deps chromium
+
+      - name: Iniciar aplicación
+        run: |
+          dotnet run --project RUTA/FunkoPages.csproj --no-build --urls http://localhost:5135 > app.log 2>&1 &
+          echo $! > app.pid
+
+      - name: Esperar a que arranque la aplicación
+        run: |
+          for i in {1..30}; do
+            if curl -sS -o /dev/null http://localhost:5135; then
+              echo "Aplicación iniciada correctamente"
+              exit 0
+            fi
+            sleep 2
+          done
+
+          echo "La aplicación no ha arrancado"
+          cat app.log
+          exit 1
 
       - name: Ejecutar tests
         run: dotnet test MinimalApi.sln --no-build --verbosity normal
