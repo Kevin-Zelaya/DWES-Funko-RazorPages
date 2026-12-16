@@ -1,3 +1,4 @@
+
 name: Tests
 
 on:
@@ -26,6 +27,32 @@ jobs:
       - name: Compilar
         run: dotnet build --no-restore
 
+      - name: Instalar Chromium para Playwright
+        run: |
+          PLAYWRIGHT_SCRIPT=$(find . -path '*/bin/Debug/net10.0/playwright.sh' -print -quit)
+          if [ -z "$PLAYWRIGHT_SCRIPT" ]; then
+            echo "No se encontró el script de instalación de Playwright"
+            exit 1
+          fi
+          chmod +x "$PLAYWRIGHT_SCRIPT"
+          "$PLAYWRIGHT_SCRIPT" install --with-deps chromium
+
+      - name: Iniciar aplicación
+        run: |
+          dotnet run --project RUTA_DE_TU_PROYECTO.csproj --no-build --urls http://localhost:5135 &
+          echo $! > app.pid
+
+      - name: Esperar a que arranque la aplicación
+        run: |
+          for i in {1..30}; do
+            if curl -fsS http://localhost:5135 > /dev/null; then
+              echo "Aplicación iniciada"
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "La aplicación no ha arrancado"
+          exit 1
+
       - name: Ejecutar tests
         run: dotnet test --no-build --verbosity normal
-#prueba
