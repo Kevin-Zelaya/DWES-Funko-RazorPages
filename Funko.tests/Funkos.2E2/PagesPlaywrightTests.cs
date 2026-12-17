@@ -2,11 +2,55 @@ using FluentAssertions;
 using Microsoft.Playwright;
 using Microsoft.Playwright.NUnit;
 using System.Text.RegularExpressions;
+using System.IO;
+using System.Threading.Tasks;
 
 [TestFixture]
+[NonParallelizable]
 public class PagesPlaywrigtTests : PageTest
 {
     private const string URL = "http://localhost:5135";
+    private string CarpetaEvidencias =>
+    Path.Combine(TestContext.CurrentContext.WorkDirectory, "Evidencias");
+
+    public override BrowserNewContextOptions ContextOptions()
+    {
+        var opciones = base.ContextOptions();
+
+        var carpetaVideos = Path.Combine(CarpetaEvidencias, "Videos");
+        Directory.CreateDirectory(carpetaVideos);
+
+        opciones.RecordVideoDir = carpetaVideos;
+        opciones.RecordVideoSize = new RecordVideoSize
+        {
+            Width = 1280,
+            Height = 720
+        };
+
+        return opciones;
+    }
+
+    private async Task GuardarFoto(string nombre)
+    {
+        var carpetaFotos = Path.Combine(CarpetaEvidencias, "Fotos");
+        Directory.CreateDirectory(carpetaFotos);
+
+        await Page.ScreenshotAsync(new PageScreenshotOptions
+        {
+            Path = Path.Combine(carpetaFotos, $"{nombre}.png"),
+            FullPage = true
+        });
+    }
+
+    [TearDown]
+    public async Task GuardarEvidencias()
+    {
+        if (!Page.IsClosed)
+        {
+            var nombreTest = TestContext.CurrentContext.Test.Name;
+            await GuardarFoto(nombreTest);
+        }
+    }
     private string nombre = $"Funko{Guid.NewGuid().ToString("N")[..15]}";
 
     [Test]
