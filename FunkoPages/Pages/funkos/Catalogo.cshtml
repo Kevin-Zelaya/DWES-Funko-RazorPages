@@ -9,8 +9,11 @@
 <div class="fluid-container">
     <!-- Header -->
     <header class="text-center py-4 mb-3">
-        <h2 class="display-5 fw-semibold text-dark mb-0" data-testid="catalogo-titulo">
-            @localizer["homecatalogo"]
+        <h2 class="display-5 fw-semibold text-dark mb-0"
+            data-testid="catalogo-titulo">
+            @(Model.estado == "Eliminados"
+                ? "Funkos eliminados"
+                : localizer["homecatalogo"])
         </h2>
     </header>
     <!-- Cuerpo de la página -->
@@ -55,8 +58,21 @@
                     <option value="">-- @localizer["ordenarfiltro"] --</option>
                     <option value="Nombre">@localizer["nombreordenarfiltro"]</option>
                     <option value="Precio">@localizer["precioordenarfiltro"]</option>
+                    <option value="views">@localizer["vistasordenarfiltro"]</option>
                 </select>
             </fieldset>
+            @if (User.IsInRole("admin"))
+            {
+                <fieldset class="form-floating col-md-3 col-xl-2">
+                    <select class="form-select" asp-for="estado">
+                        <option value="">Todos</option>
+                        <option value="Activos">Activos</option>
+                        <option value="Eliminados">Eliminados</option>
+                    </select>
+
+                    <label asp-for="estado">Estado</label>
+                </fieldset>
+            }
             <div class="col-md-1 d-flex ">
                 <button type="submit" class="btn btn-primary">
                 @localizer["buscarfiltro"]
@@ -106,6 +122,12 @@
                             <img src=@(funko.Image) class="card-img-top w-100 h-100" alt="Product Image" style="max-height: 200px;">
                             <div class="card-body">
                                 <h5 class="card-title">@funko.Name</h5>
+                                @if (funko.IsDeleted)
+                                {
+                                    <span class="badge bg-danger mb-2">
+                                        Eliminado
+                                    </span>
+                                }
                                 <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
                                 <div class="d-flex justify-content-between align-items-center">
                                     <span class="h5 mb-0">@funko.Price €</span>
@@ -120,22 +142,41 @@
                                 class="btn btn-outline-primary btn-sm">
                                     <i class="bi bi-eye"></i> @localizer["detallesfunkocard"]
                                 </a>
-
                                 @if (User.IsInRole("admin"))
                                 {
                                     <div class="d-flex gap-2">
-                                        <a asp-page="/funkos/Update"
-                                        asp-route-id="@funko.Id"
-                                        class="btn btn-warning btn-sm">
-                                            Editar
-                                        </a>
+                                        @if (funko.IsDeleted)
+                                        {
+                                            <form method="post"
+                                                asp-page-handler="Restore"
+                                                asp-route-id="@funko.Id">
 
-                                        <a asp-page="/funkos/Delete"
-                                        asp-route-id="@funko.Id"
-                                        class="btn btn-danger btn-sm"
-                                        data-testid="eliminar-button">
-                                            Eliminar
-                                        </a>
+                                                <input type="hidden" name="estado" value="@Model.estado" />
+                                                <input type="hidden" name="nombre" value="@Model.nombre" />
+                                                <input type="hidden" name="proveedorId" value="@Model.proveedorId" />
+                                                <input type="hidden" name="categoriaId" value="@Model.categoriaId" />
+                                                <input type="hidden" name="ordenar" value="@Model.ordenar" />
+
+                                                <button type="submit" class="btn btn-success btn-sm">
+                                                    <i class="bi bi-arrow-counterclockwise"></i>
+                                                    @localizer["restaurarfunkocard"]
+                                                </button>
+                                            </form>
+                                        }
+                                        else
+                                        {
+                                            <a asp-page="/funkos/Update"
+                                            asp-route-id="@funko.Id"
+                                            class="btn btn-warning btn-sm">
+                                                @localizer["editarfunkocard"]
+                                            </a>
+
+                                            <a asp-page="/funkos/Delete"
+                                            asp-route-id="@funko.Id"
+                                            class="btn btn-danger btn-sm">
+                                                @localizer["eliminarfunkocard"]
+                                            </a>
+                                        }
                                     </div>
                                 }
                                 else if (User.IsInRole("user"))

@@ -20,7 +20,8 @@ public record FunkoDto(
     string? Image,
     SupplierDto Supplier,
     uint RowVersion,
-    int VisitsNumber
+    int VisitsNumber,
+    bool IsDeleted
 );
 
 

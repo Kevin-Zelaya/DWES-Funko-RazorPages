@@ -105,7 +105,7 @@
                         Cambiar contraseña
                     </button>
 
-                    <div class="collapse mt-4" id="formularioPassword">
+                    <div class="collapse mt-4 @(ViewData.ModelState.IsValid ? "" : "show")" id="formularioPassword">
 
                         <hr />
 
