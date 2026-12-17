@@ -24,6 +24,7 @@ public interface IFunkoRepository
     // =========================================================
 
     Task<List<Funko>> GetAllFunkosAsync(CancellationToken ct = default);
+    Task<List<Funko>> GetAllFunkosForAdminAsync(CancellationToken ct = default);
     /// <summary>
     /// Obtener un funko por id
     /// </summary>

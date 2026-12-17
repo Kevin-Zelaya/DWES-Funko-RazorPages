@@ -57,7 +57,16 @@ public class FunkoRepository(
 
         return funkos;
     }
-
+    public async Task<List<Funko>> GetAllFunkosForAdminAsync(
+        CancellationToken ct = default)
+    {
+        return await _context.Funkos
+            .IgnoreQueryFilters()
+            .AsNoTracking()
+            .Include(f => f.Category)
+            .OrderBy(f => f.Name)
+            .ToListAsync(ct);
+    }
     /// <inheritdoc cref="IFunkoRepository.GetPaginatedFunkosAsync(int, int, CancellationToken)"/>
     public async Task<(
         List<Funko> items,
@@ -319,6 +328,7 @@ public class FunkoRepository(
 
         response.IsDelete = true;
         response.DeleteAT = DateTime.UtcNow;
+        response.Imagen = "/uploads/funkos/default.png";
         response.UpdatedAt = DateTime.UtcNow;
 
         await _context.SaveChangesAsync(ct);

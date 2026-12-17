@@ -509,4 +509,12 @@
     <value>Idioma</value>
     <comment/>
   </data>
+  <data name="restaurarfunkocard" xml:space="preserve">
+    <value>Restaurar</value>
+    <comment/>
+  </data>
+  <data name="vistasordenarfiltro" xml:space="preserve">
+    <value>Vistas</value>
+    <comment/>
+  </data>
 </root>

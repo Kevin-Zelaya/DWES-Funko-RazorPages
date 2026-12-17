@@ -26,9 +26,10 @@
                 <div class="card-body p-4 p-md-5">
 
                     <div asp-validation-summary="All"
-                         class="alert alert-danger d-none"
-                         role="alert"
-                         data-testid="resumen-errores">
+                        class="@(ViewData.ModelState.IsValid
+                            ? "d-none"
+                            : "alert alert-danger")"
+                        role="alert">
                     </div>
 
                     <form method="post" novalidate="">

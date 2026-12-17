@@ -28,3 +28,7 @@ Thumbs.db
 ## Variables de entorno y credenciales
 .env
 appsettings.Secrets.json
+
+# Evidencias de Playwright
+Evidencias/
+**/Evidencias/
