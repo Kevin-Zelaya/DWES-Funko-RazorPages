@@ -328,6 +328,7 @@ public class FunkoRepository(
 
         response.IsDelete = true;
         response.DeleteAT = DateTime.UtcNow;
+        response.Imagen = "/uploads/funkos/default.png";
         response.UpdatedAt = DateTime.UtcNow;
 
         await _context.SaveChangesAsync(ct);

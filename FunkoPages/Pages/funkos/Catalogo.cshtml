@@ -54,7 +54,7 @@
                 </select>
             </fieldset>
             <fieldset class="form-floating col-md-3 col-xl-2">
-                <select class="form-select" id="proveedoresselect" asp-for="ordenar">
+                <select class="form-select" id="ordenarselect" asp-for="ordenar">
                     <option value="">-- @localizer["ordenarfiltro"] --</option>
                     <option value="Nombre">@localizer["nombreordenarfiltro"]</option>
                     <option value="Precio">@localizer["precioordenarfiltro"]</option>
@@ -137,11 +137,15 @@
                                 </div>
                             </div>
                             <div class="card-footer d-flex justify-content-between align-items-center bg-light">
-                                <a asp-page="/funkos/Details"
-                                asp-route-id="@funko.Id"
-                                class="btn btn-outline-primary btn-sm">
-                                    <i class="bi bi-eye"></i> @localizer["detallesfunkocard"]
-                                </a>
+                                @if (!funko.IsDeleted)
+                                {
+                                    
+                                    <a asp-page="/funkos/Details"
+                                        asp-route-id="@funko.Id"
+                                        class="btn btn-outline-primary btn-sm">
+                                            <i class="bi bi-eye"></i> @localizer["detallesfunkocard"]
+                                    </a>
+                                }
                                 @if (User.IsInRole("admin"))
                                 {
                                     <div class="d-flex gap-2">
@@ -166,15 +170,17 @@
                                         else
                                         {
                                             <a asp-page="/funkos/Update"
-                                            asp-route-id="@funko.Id"
-                                            class="btn btn-warning btn-sm">
-                                                @localizer["editarfunkocard"]
+                                                asp-route-id="@funko.Id"
+                                                class="btn btn-warning btn-sm"
+                                                data-testid="editar-button">
+                                                    @localizer["editarfunkocard"]
                                             </a>
 
                                             <a asp-page="/funkos/Delete"
-                                            asp-route-id="@funko.Id"
-                                            class="btn btn-danger btn-sm">
-                                                @localizer["eliminarfunkocard"]
+                                                asp-route-id="@funko.Id"
+                                                class="btn btn-danger btn-sm"
+                                                data-testid="eliminar-button">
+                                                    @localizer["eliminarfunkocard"]
                                             </a>
                                         }
                                     </div>
