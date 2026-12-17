@@ -60,6 +60,7 @@ public interface IFunkoService
     /// <returns></returns>
     public Task<Result<bool, DomainError>> UpdatePriceAsync(long Id, FunkoUpdatePriceRequestDto request, CancellationToken ct = default);
     public Task<Result<List<FunkoDto>, DomainError>> GetAllFunkos(CancellationToken ct = default);
+    public Task<Result<List<FunkoDto>, DomainError>> GetAllFunkosForAdminAsync(CancellationToken ct = default);
     /// <summary>
     /// Obtener lista páginada de funkos
     /// </summary>
@@ -78,7 +79,7 @@ public interface IFunkoService
     /// </summary>
     /// <param name="ct">Token de cancelación</param>
     /// <returns>Funko restaurada</returns>
-    public Task<Result<FunkoDto, DomainError>> RestoreDeletedFunkoAsync(long id, CancellationToken ct);
+    public Task<Result<FunkoDto, DomainError>> RestoreDeletedFunkoAsync(long id, CancellationToken ct = default);
     /// <summary>
     /// Restaurar funko eliminado a partir de su id
     /// </summary>

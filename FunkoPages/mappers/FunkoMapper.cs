@@ -53,7 +53,8 @@ public static class FunkoMapper
             RowVersion: entity.RowVersion
         ),
         RowVersion : entity.RowVersion,
-        VisitsNumber: entity.VisitsNumber
+        VisitsNumber: entity.VisitsNumber,
+        IsDeleted: entity.IsDelete
     );
     public static FunkoDto ToDto(this Funko entity, SupplierDto supplier) => new FunkoDto(
         Id: entity.Id,
@@ -70,8 +71,9 @@ public static class FunkoMapper
         Price: entity.Price,
         Franchise: entity.Franchise,
         Supplier: supplier,
-        RowVersion : entity.RowVersion,
-        VisitsNumber: entity.VisitsNumber
+        RowVersion: entity.RowVersion,
+        VisitsNumber: entity.VisitsNumber,
+        IsDeleted: entity.IsDelete
     );
     // =========================================================
     // Suppliers

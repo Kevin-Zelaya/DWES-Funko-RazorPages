@@ -140,6 +140,47 @@ public class FunkoService(
                 toReturn.Count));
     }
 
+
+    /// <summary>
+    /// Obtiene todos los Funkos, incluidos los eliminados,
+    /// para la administración.
+    /// </summary>
+    public async Task<Result<List<FunkoDto>, DomainError>>
+        GetAllFunkosForAdminAsync(
+            CancellationToken ct = default)
+    {
+        _logger.LogDebug(
+            "[SERVICE-GETALL-ADMIN] Recuperando todos los Funkos para administración.");
+
+        // Obtener Funkos y proveedores simultáneamente.
+        var funkosTask = _repository.GetAllFunkosForAdminAsync(ct);
+        var suppliersTask = _supplierService.GetAllSuppliersAsync(ct);
+
+        await Task.WhenAll(funkosTask, suppliersTask);
+
+        var suppliersResult = await suppliersTask;
+
+        if (suppliersResult.IsFailure)
+        {
+            return Result.Failure<List<FunkoDto>, DomainError>(
+                suppliersResult.Error);
+        }
+        // Crear diccionario de proveedores.
+        var dictionary = suppliersResult.Value.ToDictionary(s => s.Id);
+        // Convertir los Funkos a DTO.
+        var funkos = await funkosTask;
+        var toReturn = funkos.Select(f =>
+        {
+            if (dictionary.TryGetValue(f.SupplierId, out var supplier))
+                return f.ToDto(supplier);
+            return f.ToDto(new Supplier());
+        }).ToList();
+        return Result.Success<List<FunkoDto>, DomainError>(toReturn)
+            .Tap(f => _logger.LogInformation(
+                "[SERVICE-GETALL-ADMIN] Se recuperaron {Count} Funkos para administración.",
+                f.Count));
+    }
+
     /// <inheritdoc cref="IFunkoService.GetPaginatedFunkos(int, int, CancellationToken)"/>
     public async Task<Result<PaginatedResouce<FunkoDto>, DomainError>> GetPaginatedFunkos(
         int pageNumber,
@@ -366,7 +407,7 @@ public class FunkoService(
                     id));
         var supplier = await _supplierService.GetSupplierByIdAsync(response!.SupplierId, ct);
         // Invalidar caché 
-        await InvalidarCacheFunkosAsync();
+        await InvalidarCacheFunkosAsync(id);
         return response is not null
             ? Result.Success<FunkoDto, DomainError>(response.ToDto(supplier.Value))
                 .Tap(f => _logger.LogInformation(

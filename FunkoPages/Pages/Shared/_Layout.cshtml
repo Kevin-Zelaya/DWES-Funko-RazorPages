@@ -1,5 +1,4 @@
 ﻿@using Microsoft.Extensions.Localization
-
 @inject ICartService Carrito
 @inject IStringLocalizer<SharedResources> localizer
 <!DOCTYPE html>
@@ -66,10 +65,9 @@
                                     <i class="bi bi-person-circle me-1"></i> @localizer["micuentamenu"]
                                 </a>
                             </li>
-
                             @if (User.IsInRole("user"))
                             {
-                                <!-- Carrito exclusivo de usuarios normales -->
+                                <!-- Carrito exclusivo de usuarios normles -->
                                 <li class="nav-item">
                                     <a class="nav-link px-3"
                                        asp-page="/funkos/Carrito"
@@ -77,20 +75,6 @@
 
                                         <i class="bi bi-cart3 me-1"></i>
                                         @localizer["carritomenu"]
-
-                                        <span class="badge bg-primary rounded-pill">
-                                            @Carrito.TotalUnits
-                                        </span>
-                                    </a>
-                                </li>
-                            }
-
-                            @if (User.IsInRole("admin"))
-                            {
-                                <!-- Opciones exclusivas del administrador -->
-                                <li class="nav-item">
-                                    <a class="nav-link px-3" asp-page="/Funkos/Crear">
-                                        <i class="bi bi-gear me-1"></i> @localizer["administracionmenu"]
                                     </a>
                                 </li>
                             }
